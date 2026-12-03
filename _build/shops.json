@@ -409,5 +409,203 @@
    "Her attention to detail and the precision of her cuts are truly next level.",
    "She is sharp, professional, always on time, and truly dedicated."
   ]
+ },
+ {
+  "slug": "barbudos-barbershop",
+  "name": "Barbudos Barbershop",
+  "short": "Barbudos",
+  "city": "West Miami",
+  "tagline": "Detail-oriented cuts in West Miami, without the rush.",
+  "about": "Barbudos Barbershop works out of Suite 116 at Mia Salon II on SW 67th Ave. Clients come back for months and years because every cut gets time and attention.",
+  "address": "1180 SW 67th Ave, Suite 116 (inside Mia Salon II), West Miami, FL 33144",
+  "phone": "(305) 922-9043",
+  "rating": "5.0",
+  "reviews": "47",
+  "extra_rating": "",
+  "booking": "https://barbudos-barbershop.square.site/",
+  "booking_label": "Book an appointment",
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "Closed"
+   ],
+   [
+    "Thursday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 7:30 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Sunday",
+    "1:30 PM - 4 PM"
+   ]
+  ],
+  "barbers": [
+   "Norberto"
+  ],
+  "services": [],
+  "services_note": "Haircuts, fades and beard work. See every service and price when you book.",
+  "quotes": [
+   "He\u2019s professional, very detail oriented, punctual, and kind.",
+   "I never feel rushed and I love the end results."
+  ]
+ },
+ {
+  "slug": "legacy-barber",
+  "name": "Legacy Barber",
+  "short": "Legacy",
+  "city": "Fort Myers",
+  "tagline": "Tailored cuts and hot towel shaves in Fort Myers.",
+  "about": "Legacy Barber on Fairway Lakes Dr is where families bring adults and kids alike. Every cut is tailored with precise clipper and scissor work, and the Legacy Experience is the full grooming session.",
+  "address": "11920 Fairway Lakes Dr, Unit 5, Fort Myers, FL 33913",
+  "phone": "(239) 851-0412",
+  "rating": "5.0",
+  "reviews": "71",
+  "extra_rating": "",
+  "booking": "https://legacy-barber.square.site/",
+  "booking_label": "Book an appointment",
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "8 AM - 3 PM"
+   ]
+  ],
+  "barbers": [
+   "Yadian"
+  ],
+  "services": [
+   [
+    "Men's Tailored Haircut",
+    "Fades, tapers and modern styles, clipper and scissor",
+    "$35"
+   ],
+   [
+    "Kids Haircut",
+    "Calm, easy cut with neat detailing",
+    "$30"
+   ],
+   [
+    "Men's Haircut and Beard",
+    "Tailored cut plus precision beard grooming",
+    "$50"
+   ],
+   [
+    "Hot Towel Shave",
+    "Warm towels and a precise razor shave",
+    "$40"
+   ],
+   [
+    "Beard",
+    "Beard trim and shape",
+    "$30"
+   ],
+   [
+    "Sunday Haircut",
+    "",
+    "$45"
+   ],
+   [
+    "The Legacy Experience",
+    "Cut, beard, hot towel shave, brows, wash and styling",
+    "$90"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "Yadi does a great job cutting both mine and my son\u2019s hair.",
+   "He pays attention to detail and makes sure you leave looking your best!"
+  ]
+ },
+ {
+  "slug": "black-diamond-barber-co",
+  "name": "Black Diamond Barber Co",
+  "short": "Black Diamond",
+  "city": "Palm Bay",
+  "tagline": "Sharp, fairly priced cuts in Palm Bay.",
+  "about": "Black Diamond Barber Co on Babcock St is known around Brevard for cuts that are on point, a welcoming crew and prices families can keep coming back for.",
+  "address": "6050 Babcock St SE, Suite 26, Palm Bay, FL 32909",
+  "phone": "(321) 222-0424",
+  "rating": "4.9",
+  "reviews": "69",
+  "extra_rating": "",
+  "booking": "https://black-diamond-barber-co.square.site/",
+  "booking_label": "Book an appointment",
+  "hours": [
+   [
+    "Monday",
+    "11 AM - 7 PM"
+   ],
+   [
+    "Tuesday",
+    "11 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "11 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "11 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "11 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 4 PM"
+   ],
+   [
+    "Sunday",
+    "9 AM - 4 PM"
+   ]
+  ],
+  "barbers": [
+   "Brittany"
+  ],
+  "services": [],
+  "services_note": "Haircuts, fades, beards and kids cuts. See every service and price when you book.",
+  "quotes": [
+   "Very Chill, Great customer experience, haircuts are on point and they pay attention to detail!!",
+   "One of the more fairly priced barbershops I\u2019ve found in Brevard!"
+  ]
  }
 ]
