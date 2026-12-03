@@ -1,0 +1,413 @@
+[
+ {
+  "slug": "windy-city-barber-parlor",
+  "name": "Windy City Barber Parlor",
+  "short": "Windy City",
+  "city": "Brandon",
+  "tagline": "Sharp fades, clean lines and a chair that feels like home.",
+  "about": "A neighborhood barbershop on Brandon Blvd, run by barbers who take their time and care how you leave.",
+  "address": "528 E Brandon Blvd #C, Brandon, FL 33511",
+  "phone": "(813) 651-0798",
+  "rating": "4.9",
+  "reviews": "118",
+  "extra_rating": "5.0 on Booksy from 347 reviews",
+  "booking": "https://booksy.com/en-us/426226_windy-city-barber-parlor_barber-shop_15746_brandon",
+  "booking_label": "Book on Booksy",
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 4:30 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "barbers": [
+   "George Ortiz",
+   "Josh"
+  ],
+  "services": [],
+  "services_note": "Haircuts, fades, beard work and kids cuts. See every service and price when you book.",
+  "quotes": [
+   "They take their time fading you up and genuinely care that you are happy with results.",
+   "Guys are very friendly and George gave me a fantastic cut. Highly recommend.",
+   "My son had a great experience here getting his haircut before his first day of school."
+  ]
+ },
+ {
+  "slug": "groomsmen-barbershop",
+  "name": "Groomsmen Barbershop",
+  "short": "Groomsmen",
+  "city": "Riverview",
+  "tagline": "Riverview's go-to chair, seven days a week.",
+  "about": "A full team of barbers on Bloomingdale Ave, open seven days a week, with 617 Google reviews at 4.8 stars.",
+  "address": "10312 Bloomingdale Ave Ste 104, Riverview, FL 33578",
+  "phone": "(813) 280-2914",
+  "rating": "4.8",
+  "reviews": "617",
+  "extra_rating": "5.0 on Booksy from 580 reviews",
+  "booking": "https://booksy.com/en-us/673580_groomsmen-barbershop_barber-shop_15755_riverview",
+  "booking_label": "Book on Booksy",
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 6:30 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 6:30 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 6:30 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 7:30 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 7:30 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 7:30 PM"
+   ],
+   [
+    "Sunday",
+    "10 AM - 7 PM"
+   ]
+  ],
+  "barbers": [
+   "Pablo",
+   "Hector",
+   "Rory"
+  ],
+  "services": [],
+  "services_note": "Cuts, fades, beards and kids cuts. Pick your barber and see every price when you book.",
+  "quotes": [
+   "We have been coming here for years, and I am extremely satisfied every time!",
+   "He has amazing attention to detail, carries out specific instructions."
+  ]
+ },
+ {
+  "slug": "brians-barbering",
+  "name": "Brian's Barbering Services",
+  "short": "Brian's",
+  "city": "Brandon",
+  "tagline": "Precision cuts and scalp micropigmentation in Brandon.",
+  "about": "U.S. Military Veteran, licensed barber and certified scalp micropigmentation (SMP) specialist with over 12 years of experience, serving Brandon and the Tampa Bay area.",
+  "address": "710 Oakfield Dr, Floor 2, Room 202, Brandon, FL 33511",
+  "phone": "(631) 987-2324",
+  "rating": "5.0",
+  "reviews": "54",
+  "extra_rating": "",
+  "booking": "https://byanza-smp.square.site/",
+  "booking_label": "Book an appointment",
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "Closed"
+   ],
+   [
+    "Thursday",
+    "9:30 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "Closed"
+   ],
+   [
+    "Saturday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "10 AM - 4 PM"
+   ]
+  ],
+  "barbers": [],
+  "services": [
+   [
+    "Regular Haircut",
+    "Clean, classic clipper cut",
+    "$40"
+   ],
+   [
+    "Haircut with Premium Shear Work",
+    "Shear finish for texture and balance",
+    "$45"
+   ],
+   [
+    "Haircut and Beard",
+    "Haircut plus beard trim and shape",
+    "$50"
+   ],
+   [
+    "Haircut, Beard and Eyebrows",
+    "The full head-to-face finish",
+    "$55"
+   ],
+   [
+    "The Presidential",
+    "Cut, beard or straight-razor shave, brows and facial",
+    "See booking"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "He's incredibly patient, especially with little ones who don't always sit still.",
+   "Great atmosphere, professional service, and attention to detail.",
+   "He's been the best barber my son has gone to."
+  ]
+ },
+ {
+  "slug": "hendry-barbershop",
+  "name": "Hendry Barbershop",
+  "short": "Hendry",
+  "city": "Riverview",
+  "tagline": "Clean cuts and sharp details on US-301.",
+  "about": "Hendry is a Riverview barber known for clean cuts, sharp detail and making sure every client leaves looking fresh.",
+  "address": "9403 US-301, Riverview, FL 33578",
+  "phone": "(772) 404-2040",
+  "rating": "5.0",
+  "reviews": "31",
+  "extra_rating": "",
+  "booking": "https://hendry-the-barber.square.site/",
+  "booking_label": "Book an appointment",
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 9 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "10 AM - 5 PM"
+   ]
+  ],
+  "barbers": [],
+  "services": [
+   [
+    "Haircut",
+    "",
+    "$40"
+   ],
+   [
+    "Haircut and Beard",
+    "",
+    "$50"
+   ],
+   [
+    "Haircut, Beard and Eyebrows",
+    "",
+    "$55"
+   ],
+   [
+    "Haircut, shears only",
+    "",
+    "$50"
+   ],
+   [
+    "Kids Haircut",
+    "Under 9 years old",
+    "$30"
+   ],
+   [
+    "Edge / Line Up",
+    "",
+    "$20"
+   ],
+   [
+    "Beard Trim and Shape",
+    "",
+    "$20"
+   ],
+   [
+    "Eyebrows",
+    "",
+    "$10"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "Very professional, clean cuts, and great attention to detail.",
+   "Always makes sure you leave looking fresh and sharp."
+  ]
+ },
+ {
+  "slug": "flawless-blend",
+  "name": "Flawless Blend Barbershop",
+  "short": "Flawless Blend",
+  "city": "Riverview",
+  "tagline": "A family-friendly barbershop on Lincoln Rd.",
+  "about": "A welcoming Riverview shop where regulars keep coming back for years, kids are treated like big boys, and everyone gets greeted at the door.",
+  "address": "13344 Lincoln Rd, Riverview, FL 33578",
+  "phone": "(813) 783-5009",
+  "rating": "4.5",
+  "reviews": "316",
+  "extra_rating": "",
+  "booking": "",
+  "booking_label": "Call to book",
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "barbers": [],
+  "services": [],
+  "services_note": "Haircuts, fades, beards and kids cuts. Call the shop for prices and openings.",
+  "quotes": [
+   "These guys have been excellent for me for years.",
+   "My 5 year old little man was treated like a big boy."
+  ]
+ },
+ {
+  "slug": "kingdom-kutz",
+  "name": "Kingdom Kutz",
+  "short": "Kingdom Kutz",
+  "city": "Brandon",
+  "tagline": "Seven years of sharp lines in Brandon.",
+  "about": "Kingdom Kutz has been in Brandon for over 7 years. Every service comes with a hot towel to make sure you get the sharpest lines possible. Appointments only, no walk-ins.",
+  "address": "102 Mason St, Brandon, FL 33511",
+  "phone": "(813) 409-6637",
+  "rating": "4.9",
+  "reviews": "67",
+  "extra_rating": "5.0 on Booksy from 216 reviews",
+  "booking": "https://booksy.com/en-us/927172_kingdom-kutz-llc_barber-shop_15746_brandon",
+  "booking_label": "Book on Booksy",
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "2 PM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "11 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "barbers": [
+   "Vee"
+  ],
+  "services": [
+   [
+    "Adult Line Up",
+    "Line up and hot towel, no taper or fade",
+    "$30"
+   ],
+   [
+    "Young Man Cut",
+    "Ages 7 to 17, full cut and hot towel",
+    "$45"
+   ],
+   [
+    "Kingdom Special",
+    "Full cut with or without beard, hot towel",
+    "$55"
+   ],
+   [
+    "The Ultimate King Me Experience",
+    "Cut, beard, shampoo, deep conditioning, hot towel",
+    "$75"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "Her attention to detail and the precision of her cuts are truly next level.",
+   "She is sharp, professional, always on time, and truly dedicated."
+  ]
+ }
+]
