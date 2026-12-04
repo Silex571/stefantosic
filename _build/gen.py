@@ -6,7 +6,7 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>{name} | {city}, FL (website preview)</title>
+<title>{name} | {city}, {state} (website preview)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -73,16 +73,16 @@ footer{{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--muted)
 <div class="wrap">
 <nav><div class="logo">{name}</div><div class="navlinks">{nav}</div></nav>
 </div>
-<header class="hero"><div class="stripe" aria-hidden="true"></div><div class="wrap">
-<div class="eyebrow">Barbershop in {city}, Florida</div>
+<header class="hero">{stripe}<div class="wrap">
+<div class="eyebrow">{eyebrow}</div>
 <h1>{name}</h1>
 <p class="lead">{tagline}</p>
-<div class="rating"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><b>{rating}</b> on Google from {reviews} reviews{extra}</span></div>
-<div class="btns">{book_btn}<a class="btn btn-line" href="tel:{tel}">Call {phone}</a></div>
+{rating_pill}
+<div class="btns">{book_btn}{call_btn}</div>
 </div></header>
 
 <section id="about"><div class="wrap">
-<h2>About the shop</h2>
+<h2>{about_title}</h2>
 <p class="sub">{about}</p>
 {barbers}
 </div></section>
@@ -92,30 +92,25 @@ footer{{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--muted)
 {services}
 </div></section>
 
-<section id="reviews"><div class="wrap">
-<h2>What clients say</h2>
-<p class="sub">From real Google reviews.</p>
-<div class="quotes">{quotes}</div>
-</div></section>
-
+{reviews_section}
 <section id="visit"><div class="wrap">
-<h2>Hours and location</h2>
+<h2>{visit_title}</h2>
 <div class="info">
-<div><table id="hours">{hours}</table></div>
+{hours_block}
 <div><p style="margin-top:0">{address}</p>
-<p><a href="tel:{tel}">{phone}</a></p>
-<div class="btns"><a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query={mapq}">Get directions</a></div></div>
+{phone_p}
+{dir_btn}</div>
 </div>
 </div></section>
 
 <section class="cta"><div class="wrap">
-<h2>Ready for a fresh cut?</h2>
+<h2>{cta_title}</h2>
 <p class="sub" style="margin:0 auto 26px">{cta_sub}</p>
 <div class="btns" style="justify-content:center">{book_btn}</div>
 </div></section>
 
 <footer><div class="wrap">{name} &middot; {address}<br>Preview concept by Stefan Tosic. Not affiliated with or published by {name}.</div></footer>
-<div class="mobilebar">{book_btn_m}<a class="btn btn-line" href="tel:{tel}">Call</a></div>
+<div class="mobilebar">{book_btn_m}{call_m}</div>
 <script>
 (function(){{var d=new Date().getDay();var rows=document.querySelectorAll('#hours tr');var i=(d+6)%7;if(rows[i])rows[i].className='today';}})();
 </script>
@@ -126,16 +121,20 @@ footer{{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--muted)
 e = html.escape
 
 def build(s):
-    tel = "+1" + "".join(c for c in s["phone"] if c.isdigit())
+    phone = s.get("phone") or ""
+    tel = "+1" + "".join(c for c in phone if c.isdigit()) if phone else ""
     if s["booking"]:
         book_btn = f'<a class="btn btn-gold" target="_blank" rel="noopener" href="{e(s["booking"])}">{e(s["booking_label"])}</a>'
         book_btn_m = f'<a class="btn btn-gold" target="_blank" rel="noopener" href="{e(s["booking"])}">Book now</a>'
-        cta_sub = "Pick your time online. It takes less than a minute."
+        cta_sub = s.get("cta_sub", "Pick your time online. It takes less than a minute.")
     else:
         book_btn = f'<a class="btn btn-gold" href="tel:{tel}">Call to book</a>'
         book_btn_m = f'<a class="btn btn-gold" href="tel:{tel}">Call to book</a>'
-        cta_sub = "Give the shop a call to grab your spot."
-    nav = '<a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a>'
+        cta_sub = s.get("cta_sub", "Give the shop a call to grab your spot.")
+    call_btn = f'<a class="btn btn-line" href="tel:{tel}">Call {e(phone)}</a>' if phone else ""
+    call_m = f'<a class="btn btn-line" href="tel:{tel}">Call</a>' if phone else ""
+    src = s.get("rating_source", "Google")
+    nav = '<a href="#services">Services</a>' + ('<a href="#reviews">Reviews</a>' if s["quotes"] else "") + '<a href="#visit">Visit</a>'
     if s["services"]:
         items = "".join(
             f'<div class="item"><div><b>{e(n)}</b>{"<small>"+e(dsc)+"</small>" if dsc else ""}</div><div class="price">{e(p)}</div></div>'
@@ -145,14 +144,30 @@ def build(s):
         services = f'<p class="sub">{e(s["services_note"])}</p><div class="btns">{book_btn}</div>'
     barbers = ""
     if s["barbers"]:
-        barbers = '<div class="barbers">' + "".join(f'<span class="chip">&#9986; {e(b)}</span>' for b in s["barbers"]) + "</div>"
-    quotes = "".join(f'<div class="quote"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>&ldquo;{e(q)}&rdquo;</p><span>Google review</span></div>' for q in s["quotes"])
+        icon = s.get("chip_icon", "&#9986;")
+        barbers = '<div class="barbers">' + "".join(f'<span class="chip">{icon} {e(b)}</span>' for b in s["barbers"]) + "</div>"
+    quotes = "".join(f'<div class="quote"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>&ldquo;{e(q)}&rdquo;</p><span>{e(src)} review</span></div>' for q in s["quotes"])
+    reviews_section = (f'<section id="reviews"><div class="wrap">\n<h2>What clients say</h2>\n<p class="sub">From real {e(src)} reviews.</p>\n<div class="quotes">{quotes}</div>\n</div></section>\n') if s["quotes"] else ""
     hours = "".join(f"<tr><td>{e(a)}</td><td>{e(b)}</td></tr>" for a, b in s["hours"])
+    hours_block = f'<div><table id="hours">{hours}</table></div>' if s["hours"] else ""
     extra = f' &middot; {e(s["extra_rating"])}' if s["extra_rating"] else ""
-    return TEMPLATE.format(name=e(s["name"]), city=e(s["city"]), tagline=e(s["tagline"]), about=e(s["about"]),
-        rating=e(s["rating"]), reviews=e(s["reviews"]), extra=extra, book_btn=book_btn, book_btn_m=book_btn_m,
-        tel=tel, phone=e(s["phone"]), nav=nav, services=services, barbers=barbers, quotes=quotes, hours=hours,
-        address=e(s["address"]), mapq=e(s["name"].replace(" ", "+") + "+" + s["address"].replace(" ", "+")), cta_sub=cta_sub)
+    if s.get("rating"):
+        rating_pill = f'<div class="rating"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><b>{e(s["rating"])}</b> on {e(src)} from {e(s["reviews"])} reviews{extra}</span></div>'
+    elif s.get("badge"):
+        rating_pill = f'<div class="rating"><span class="stars">&#9733;</span><span>{e(s["badge"])}</span></div>'
+    else:
+        rating_pill = ""
+    phone_p = f'<p><a href="tel:{tel}">{e(phone)}</a></p>' if phone else ""
+    mapq = e(s["name"].replace(" ", "+") + "+" + s["address"].replace(" ", "+"))
+    dir_btn = f'<div class="btns"><a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query={mapq}">Get directions</a></div>' if s.get("directions", True) else ""
+    stripe = '<div class="stripe" aria-hidden="true"></div>' if s.get("stripe", True) else ""
+    eyebrow = s.get("eyebrow") or f'Barbershop in {s["city"]}, Florida'
+    return TEMPLATE.format(name=e(s["name"]), city=e(s["city"]), state=e(s.get("state", "FL")), tagline=e(s["tagline"]), about=e(s["about"]),
+        book_btn=book_btn, book_btn_m=book_btn_m, call_btn=call_btn, call_m=call_m, rating_pill=rating_pill,
+        nav=nav, services=services, barbers=barbers, reviews_section=reviews_section, hours_block=hours_block,
+        address=e(s["address"]), phone_p=phone_p, dir_btn=dir_btn, cta_sub=e(cta_sub) if "cta_sub" in s else cta_sub,
+        stripe=stripe, eyebrow=e(eyebrow), about_title=e(s.get("about_title", "About the shop")),
+        visit_title=e(s.get("visit_title", "Hours and location")), cta_title=e(s.get("cta_title", "Ready for a fresh cut?")))
 
 out = sys.argv[1]
 for s in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "shops.json"))):

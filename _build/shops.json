@@ -460,7 +460,7 @@
   "services": [],
   "services_note": "Haircuts, fades and beard work. See every service and price when you book.",
   "quotes": [
-   "He\u2019s professional, very detail oriented, punctual, and kind.",
+   "He’s professional, very detail oriented, punctual, and kind.",
    "I never feel rushed and I love the end results."
   ]
  },
@@ -550,7 +550,7 @@
   ],
   "services_note": "",
   "quotes": [
-   "Yadi does a great job cutting both mine and my son\u2019s hair.",
+   "Yadi does a great job cutting both mine and my son’s hair.",
    "He pays attention to detail and makes sure you leave looking your best!"
   ]
  },
@@ -605,7 +605,454 @@
   "services_note": "Haircuts, fades, beards and kids cuts. See every service and price when you book.",
   "quotes": [
    "Very Chill, Great customer experience, haircuts are on point and they pay attention to detail!!",
-   "One of the more fairly priced barbershops I\u2019ve found in Brevard!"
+   "One of the more fairly priced barbershops I’ve found in Brevard!"
   ]
+ },
+ {
+  "slug": "herbs-barber-shop",
+  "name": "Herb's Barber Shop",
+  "short": "Herb's",
+  "city": "Corpus Christi",
+  "state": "TX",
+  "eyebrow": "Barbershop on Padre Island, Corpus Christi, Texas",
+  "tagline": "Classic cuts, hot lather shaves and personal service on Padre Island.",
+  "about": "Herb's Barber Shop on S Padre Island Dr is a clean, family-friendly shop known for classic haircuts, hot towel shaves and close attention to detail. Kids, seniors, military, veterans and first responders all have their own menu.",
+  "rating": "4.9",
+  "reviews": "57",
+  "extra_rating": "",
+  "phone": "(361) 658-8355",
+  "booking": "https://herbsbarbershop.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Herb"
+  ],
+  "services": [
+   [
+    "Mans Haircut",
+    "Haircut, eyebrows, ears and a hot lather shave on the neck",
+    "$30"
+   ],
+   [
+    "Mans Haircut & Beard",
+    "Beard line up with a partial hot lather shave",
+    "$40"
+   ],
+   [
+    "Haircut and full hot towel face shave",
+    "",
+    "$50"
+   ],
+   [
+    "Military, Veterans, First Responders Haircut",
+    "",
+    "$27"
+   ],
+   [
+    "Senior Haircut",
+    "65 or older",
+    "$27"
+   ],
+   [
+    "Kids Haircut",
+    "Up to 8 years old",
+    "$27"
+   ],
+   [
+    "Beard clean up plus",
+    "Hot towel and straight blade",
+    "$30"
+   ],
+   [
+    "Buzz Cut",
+    "",
+    "$25"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "He had a clean shop, great atmosphere, and paid excellent attention to detail.",
+   "Herb is very meticulous about making sure he gives the best haircuts."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "9:30 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "9:30 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "12 - 7 PM"
+   ],
+   [
+    "Thursday",
+    "9:30 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "9:30 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "9:30 AM - 5 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "14725 S Padre Island Dr, Suite 301, Corpus Christi, TX 78418"
+ },
+ {
+  "slug": "midmod-barber",
+  "name": "MidMod Barber",
+  "short": "MidMod",
+  "city": "College Station",
+  "state": "TX",
+  "eyebrow": "Barber in College Station, Texas",
+  "tagline": "One on one cuts by Kevin Swanlund, in a calm private suite.",
+  "about": "MidMod Barber is Kevin Swanlund's private studio inside CS Salon & Spa Suites. Military, classic and modern men's haircuts, Corps of Cadets cuts, men's color and relaxing hot towel shaves, at fair prices in a calm atmosphere.",
+  "about_title": "About Kevin",
+  "rating": "5.0",
+  "reviews": "17",
+  "extra_rating": "",
+  "phone": "(979) 595-5597",
+  "booking": "https://midmodbarber.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Kevin Swanlund"
+  ],
+  "services": [],
+  "services_note": "Military, classic and modern men's haircuts, Corps of Cadets cuts, men's color and hot towel shaves. See every service and price when you book.",
+  "quotes": [
+   "Hands down, the best barber in town.",
+   "Excellent barber who obviously cares about the quality of his work."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 4 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 4 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 2 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "505 University Dr E, Suite 203, Room 4, College Station, TX 77840"
+ },
+ {
+  "slug": "paw-la-la-dog-spa",
+  "name": "Paw La La Dog Spa",
+  "short": "Paw La La",
+  "city": "Columbus",
+  "state": "OH",
+  "eyebrow": "Mobile dog grooming in Columbus, Ohio",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Gentle, stress-free grooming that comes to your door.",
+  "about": "Paw La La Dog Spa is a mobile grooming service run by Brittany, serving Columbus pet parents. Even nervous pups and thick doodle coats get patient, gentle care, and come home clean and smelling great.",
+  "about_title": "About Paw La La",
+  "rating": "4.8",
+  "reviews": "26",
+  "extra_rating": "",
+  "phone": "(614) 205-5175",
+  "booking": "https://paw-la-la-dog-spa.square.site/",
+  "booking_label": "Book a groom",
+  "barbers": [
+   "Brittany"
+  ],
+  "services": [],
+  "services_note": "Baths, full grooms and thick doodle coats, for dogs of every size. See every service and price when you book.",
+  "quotes": [
+   "she is the kindest, most gentle person and treats the pups so good.",
+   "My dogs absolutely loved it and smell so good!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "Mobile service across the Columbus, Ohio area",
+  "directions": false,
+  "visit_title": "Hours and service area",
+  "cta_title": "Ready for a fresh groom?",
+  "cta_sub": "Pick a time online and Paw La La comes to you."
+ },
+ {
+  "slug": "nolan-blendz",
+  "name": "Nolan.blendz",
+  "short": "Nolan",
+  "city": "Orlando",
+  "state": "FL",
+  "eyebrow": "Barber in Orlando, Florida",
+  "tagline": "Fresh blowouts, crispy lineups and clean tapers in Orlando.",
+  "about": "Nolan Santiago is a licensed barber on Sand Lake Rd who specializes in detailed work: sharp angles, smooth blends and a flawless finish every time. All ages welcome and student-friendly.",
+  "about_title": "About Nolan",
+  "rating": "5.0",
+  "reviews": "123",
+  "rating_source": "Booksy",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "https://nrscuts.booksy.com/a/",
+  "booking_label": "Book with Nolan",
+  "barbers": [
+   "Nolan Santiago"
+  ],
+  "services": [
+   [
+    "Haircut",
+    "",
+    "$35"
+   ],
+   [
+    "Haircut and beard",
+    "Hot towel comes with service",
+    "$40"
+   ],
+   [
+    "Shape up",
+    "",
+    "$25"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "Nolan never disappoints.",
+   "Also a great cut, never disappointed, 10/10 everytime"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "11 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "1790 Sand Lake Rd, Unit B130, Orlando, FL 32809"
+ },
+ {
+  "slug": "papo-barber",
+  "name": "Papo Barber",
+  "short": "Papo",
+  "city": "Orlando",
+  "state": "FL",
+  "eyebrow": "Master barber in Orlando, Florida",
+  "tagline": "Papo scissor hands. 25+ years behind the chair.",
+  "about": "Jose 'Papo' Orellano is a master barber and hair stylist with more than 25 years of experience. Men's cuts, beards, kids cuts and women's cuts on S John Young Pkwy.",
+  "about_title": "About Papo",
+  "rating": "5.0",
+  "reviews": "238",
+  "rating_source": "Booksy",
+  "extra_rating": "",
+  "phone": "(939) 644-8188",
+  "booking": "https://papobarber74.booksy.com/a/",
+  "booking_label": "Book with Papo",
+  "barbers": [
+   "Jose 'Papo' Orellano"
+  ],
+  "services": [
+   [
+    "Male Haircut",
+    "",
+    "$35"
+   ],
+   [
+    "Hair cut & beard",
+    "",
+    "$40"
+   ],
+   [
+    "Papo Deluxe",
+    "",
+    "$45"
+   ],
+   [
+    "Hair Experience",
+    "1 hour",
+    "$50"
+   ],
+   [
+    "Kids cut",
+    "Under 12 years old",
+    "$25"
+   ],
+   [
+    "Women's Cut",
+    "",
+    "$35"
+   ],
+   [
+    "Beard Shaping",
+    "",
+    "$20"
+   ],
+   [
+    "Eyebrow",
+    "",
+    "$5"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "El mejor"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "Closed"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 4 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "8355 S John Young Pkwy, Orlando, FL 32819"
+ },
+ {
+  "slug": "cieara-nails",
+  "name": "Cieara Nails",
+  "short": "Cieara",
+  "city": "Houston",
+  "state": "TX",
+  "eyebrow": "Nail tech in Southwest Houston, Texas",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Gel-X, acrylic and custom sets, from extra short to 2X long.",
+  "about": "Cieara is a Southwest Houston nail tech with more than 2,300 followers on Instagram and nearly 600 posts of her work.",
+  "about_title": "About Cieara",
+  "rating": "",
+  "reviews": "",
+  "badge": "2,300+ followers on Instagram",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "https://ciearanails.as.me/",
+  "booking_label": "Book your set",
+  "barbers": [],
+  "services": [],
+  "services_note": "Gel-X, manicures, acrylic overlay, full sets from extra short to 2X long, extendos, add-ons and color changes. See every service and price when you book.",
+  "quotes": [],
+  "hours": [],
+  "address": "Southwest Houston, TX. Exact address shared when you book.",
+  "directions": false,
+  "visit_title": "Location",
+  "cta_title": "Ready for fresh nails?"
+ },
+ {
+  "slug": "gia-bella-nails",
+  "name": "Gia Bella Nails",
+  "short": "Gia Bella",
+  "city": "Pearland",
+  "state": "TX",
+  "eyebrow": "Gel-X and press-on nail tech in Pearland, Texas",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Gel-X sets and custom press-ons in Pearland.",
+  "about": "Gia Bella Nails is a Pearland nail studio serving the Houston area with Gel-X sets and custom press-on nails. Almost 2,500 people follow the work on Instagram.",
+  "about_title": "About Gia",
+  "rating": "",
+  "reviews": "",
+  "badge": "2,400+ followers on Instagram",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "https://www.nailzy.com/book/gia-bella-nails",
+  "booking_label": "Book now",
+  "barbers": [],
+  "services": [],
+  "services_note": "Gel-X sets and custom press-on nails. See every service and price when you book.",
+  "quotes": [],
+  "hours": [],
+  "address": "Pearland, TX. Exact address shared when you book.",
+  "directions": false,
+  "visit_title": "Location",
+  "cta_title": "Ready for fresh nails?"
  }
 ]
