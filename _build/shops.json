@@ -1054,5 +1054,334 @@
   "directions": false,
   "visit_title": "Location",
   "cta_title": "Ready for fresh nails?"
+ },
+ {
+  "slug": "black-ivy-barber-co",
+  "name": "Black Ivy Barber Co",
+  "short": "Black Ivy",
+  "city": "Raleigh",
+  "state": "NC",
+  "eyebrow": "Barbershop in Raleigh, North Carolina",
+  "address": "7486 Creedmoor Rd, Suite 103, Raleigh, NC 27613",
+  "phone": "(919) 760-7397",
+  "rating": "5.0",
+  "reviews": "17",
+  "extra_rating": "",
+  "booking": "https://black-ivy-barber-co.square.site/",
+  "booking_label": "Book an appointment",
+  "tagline": "Clean cuts, beard work and straight razor shaves in North Raleigh.",
+  "about": "Black Ivy Barber Co. is Justine's independent studio inside My Salon Suite on Creedmoor Rd. Clients follow her from shop to shop for precise cuts, curly hair done right and straight razor shaves.",
+  "barbers": [
+   "Justine"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "10 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "Closed"
+   ],
+   [
+    "Friday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 3 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "services": [
+   [
+    "Short Cut",
+    "",
+    "$45"
+   ],
+   [
+    "Short Cut + Shampoo",
+    "",
+    "$53"
+   ],
+   [
+    "Long Cut",
+    "",
+    "$58"
+   ],
+   [
+    "Buzz Cut",
+    "",
+    "$24"
+   ],
+   [
+    "Beard Trim (with clippers)",
+    "",
+    "$25"
+   ],
+   [
+    "Short Cut + Beard Trim",
+    "",
+    "$70"
+   ],
+   [
+    "Straight Razor Shave",
+    "",
+    "$60"
+   ],
+   [
+    "Short Cut + Straight Razor Shave",
+    "",
+    "$103"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "Amazing Barber! Justine has been my barber for 4+ years.",
+   "The consistency and quality have been top notch"
+  ]
+ },
+ {
+  "slug": "market-place-barbershop",
+  "name": "Market Place Barbershop",
+  "short": "Market Place",
+  "city": "Mooresville",
+  "state": "NC",
+  "eyebrow": "Barbershop in Mooresville, North Carolina",
+  "address": "151 Market Place Ave, Mooresville, NC 28117",
+  "phone": "(704) 696-0471",
+  "rating": "4.8",
+  "reviews": "92",
+  "extra_rating": "",
+  "booking": "https://market-place-barbershop.square.site/",
+  "booking_label": "Book an appointment",
+  "tagline": "A classic Lake Norman barbershop since 2006.",
+  "about": "Market Place Barbershop has served Lake Norman since 2006 with classic cuts, fades and beard trims. Eric and Jay run a friendly, veteran-owned shop where many clients have been coming for years, and kids get their very first haircuts.",
+  "barbers": [
+   "Eric",
+   "Jay"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "7 AM - 2 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "services": [],
+  "services_note": "Classic cuts, fades and beard trims. See every service and price when you book.",
+  "quotes": [
+   "Eric and Jay are Highly skilled at their trade.",
+   "He gave both of my boys their very first haircuts."
+  ]
+ },
+ {
+  "slug": "mustvebeenjayy",
+  "name": "Mustvebeenjayy Barber Studio",
+  "short": "Mustvebeenjayy",
+  "city": "Raleigh",
+  "state": "NC",
+  "eyebrow": "Barber studio in Raleigh, North Carolina",
+  "address": "6140 Falls of Neuse Rd, Suite 40, Raleigh, NC 27609",
+  "phone": "(919) 525-7100",
+  "rating": "5.0",
+  "reviews": "21",
+  "extra_rating": "",
+  "booking": "https://mustvebeenjayy.square.site/",
+  "booking_label": "Book with Jayy",
+  "tagline": "Precise cuts, skin fades and a cold one on the house.",
+  "about": "Must've Been Jayy Barber Studio is run by Jayy, also known as Jazmin, born and raised in New Jersey and now based in Raleigh. Every appointment is about precision and detail, with a complimentary beer while you sit back. Everyone is welcome.",
+  "about_title": "About Jayy",
+  "barbers": [
+   "Jayy (Jazmin)"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 1 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "services": [],
+  "services_note": "Haircuts, skin fades, head shaves and beard shaping. See every service and price when you book.",
+  "quotes": [
+   "Jazmin is THE best!",
+   "I've never had a more reliable barber, especially one that is very approachable."
+  ]
+ },
+ {
+  "slug": "aray-the-barber",
+  "name": "A.Ray the Barber",
+  "short": "A.Ray",
+  "city": "Henderson",
+  "state": "NC",
+  "eyebrow": "Barber in Henderson, North Carolina",
+  "address": "105 N Garnett St, Henderson, NC 27536",
+  "phone": "(919) 322-9654",
+  "rating": "5.0",
+  "reviews": "37",
+  "extra_rating": "",
+  "booking": "https://araythebarber.square.site/",
+  "booking_label": "Book an appointment",
+  "tagline": "Precise cuts, on time, in downtown Henderson.",
+  "about": "A.Ray the Barber is Anthony's shop on N Garnett St in downtown Henderson. Clients come back for precise cuts, appointments that start on time and a clean, welcoming shop.",
+  "barbers": [
+   "Anthony"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "Closed"
+   ],
+   [
+    "Wednesday",
+    "Closed"
+   ],
+   [
+    "Thursday",
+    "8 AM - 2 PM, 3 PM - 9 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 2 PM, 3 PM - 9 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "services": [],
+  "services_note": "Haircuts and beard work. See every service and price when you book.",
+  "quotes": [
+   "No haircut like a ARay cut.",
+   "Every cut is perfect and precise."
+  ]
+ },
+ {
+  "slug": "tracys-nail-studio",
+  "name": "Tracys Nail Studio",
+  "short": "Tracys",
+  "city": "West Columbia",
+  "state": "TX",
+  "eyebrow": "Nail studio in West Columbia, Texas",
+  "address": "416 S 17th St, West Columbia, TX 77486",
+  "phone": "(979) 549-2057",
+  "rating": "5.0",
+  "reviews": "79",
+  "extra_rating": "",
+  "booking": "https://tracysnailstudio.square.site/",
+  "booking_label": "Book an appointment",
+  "tagline": "One on one nail care in a calm, unhurried studio.",
+  "about": "Tracys Nail Studio is a one on one studio focused on long-lasting designs and real self-care, without the noise and rush of a busy salon. Clients come for Tracy's detailed nail art and leave relaxed.",
+  "about_title": "About the studio",
+  "visit_title": "Hours and location",
+  "cta_title": "Ready for fresh nails?",
+  "cta_sub": "Pick your time online. It takes less than a minute.",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "barbers": [
+   "Tracy"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8:30 AM - 7 PM"
+   ],
+   [
+    "Tuesday",
+    "8:30 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "8:30 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "8:30 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "8:30 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "8:30 AM - 7 PM"
+   ],
+   [
+    "Sunday",
+    "8:30 AM - 3 PM"
+   ]
+  ],
+  "services": [],
+  "services_note": "Manicures, acrylic sets, basic and deluxe pedicures, and kids services. See every service and price when you book.",
+  "quotes": [
+   "Tracy is absolutely wonderful!",
+   "She does an amazing job, pays attention to every detail, and truly cares about making sure you leave happy."
+  ]
  }
 ]
