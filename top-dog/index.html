@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mobile Detailing</title>
+<meta name="description" content="">
+
+<script>
+/* ==========================================================================
+   ███  BUSINESS DATA  ███   Edit ONLY this block to reuse the template.
+   --------------------------------------------------------------------------
+   - Everything on the page (name, owner, phone, prices, services, areas,
+     FAQ, socials, colours) comes from the SITE object below.
+   - Prices: a number (70) shows "$70". Set price to null to show
+     "Ask for a quote". Never invent prices.
+   - Text fields accept **bold** for emphasis. No other HTML.
+   - Empty lists ([]) hide that part of the page (e.g. no FAQ -> no FAQ
+     section and no FAQ nav link).
+   - Icons available: drop, seat, shine, shield, spark, clock, rain, plug,
+     tap, pin, check, user, car, truck, bike, boat, msg, phone, mail.
+   - Optional blocks: addons (priced), plan, secondService, travel
+     (empty or missing = section hidden).
+   - contact.primary: "text" (default) or "call"; canText:false hides
+     all text links; ctaLabel overrides the main button wording.
+   - Socials types: instagram, tiktok, facebook, youtube.
+   ========================================================================== */
+const SITE = {
+
+  previewBanner: "Website preview built for Top Dog Mobile Detailing South",
+  noindex: true,
+
+  seo: {
+    title: "Top Dog Mobile Detailing South | Land O' Lakes, FL",
+    description: "Mobile detailing for cars, small fleets, motorcycles, boats and RVs in Land O' Lakes, FL and nearby areas. Monday to Sunday, 7:00 AM to 8:00 PM."
+  },
+
+  theme: {},
+
+  business: {
+    name: "Top Dog Mobile Detailing South LLC",
+    logoMark: "TD",
+    logoText: "Top Dog",
+    logoSub: "Mobile Detailing South",
+    tagline: "",
+    kind: "Mobile detailing",
+    region: "Land O' Lakes, FL",
+    footerLocation: "7635 Kickliter Ln, Land O' Lakes, FL 34637"
+  },
+
+  contact: {
+    phone: "(401) 561-7350",
+    email: "upsmar29@gmail.com",
+    primary: "text",
+    textTip: "Your name and best contact number, your location, your vehicle type, and the services you want."
+  },
+
+  socials: [],
+
+  payment: [],
+
+  hero: {
+    headline: ["Cars, boats, RVs,", "motorcycles and small fleets."],
+    lead: "Mobile detailing in Land O' Lakes and nearby areas, at your **home, workplace, storage facility, marina or RV location**, by appointment.",
+    startingPrice: null,
+    facts: [
+      { label: "Hours",       value: "Monday to Sunday, 7:00 AM to 8:00 PM" },
+      { label: "Time window", value: "You can request one" },
+      { label: "Book by",     value: "Call, text or email" }
+    ]
+  },
+
+  policies: [
+    "Open Monday to Sunday",
+    "Request a time window",
+    "Clear communication, punctual arrival"
+  ],
+
+  services: {
+    kicker: "Services",
+    title: "What we detail",
+    intro: "Call, text or email for a quote.",
+    items: [
+      { name: "Mobile Car / Auto Detailing", price: null, icon: "car",
+        text: "Full details, interior and exterior, one-time or maintenance. Interior includes odor removal; exterior includes hand washing, paint protection and gloss enhancement." },
+      { name: "Small Fleet Detailing", price: null, icon: "truck" },
+      { name: "Motorcycle Detailing", price: null, icon: "bike" },
+      { name: "Boat Detailing", price: null, icon: "boat" },
+      { name: "RV Detailing", price: null, icon: "truck" }
+    ],
+    packages: [],
+    extras: [],
+    note: ""
+  },
+
+  how: { steps: [] },
+
+  owner: {
+    kicker: "About",
+    heading: "You'll talk directly with Luis.",
+    about: [
+      "Luis Carlos books the appointments at Top Dog Mobile Detailing South.",
+      "What we stand for: **convenience, quality, care, consistent results**, honest and dependable service, clear communication and punctual arrival."
+    ]
+  },
+
+  areas: {
+    title: "Where we work",
+    list: ["Home", "Workplace", "Storage facility", "Marina", "RV location"],
+    note: "Land O' Lakes, FL and nearby areas, by appointment."
+  },
+
+  faq: [],
+
+  booking: {
+    kicker: "Request a quote",
+    title: "Ready to book?",
+    text: "Call, text or email. Open Monday to Sunday, 7:00 AM to 8:00 PM, and you can request a time window.",
+    tipTitle: "What to include in your request"
+  }
+};
+/* ======================  END OF BUSINESS DATA  ========================== */
+</script>
+
+<meta name="theme-color" content="#0F172A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ===== Design tokens (Automotive palette: slate ink + action red; Outfit / Rubik) ===== */
+  :root{
+    --ink:#0F172A; --ink-2:#1E293B; --ink-3:#334155;
+    --bg:#F8FAFC; --surface:#FFFFFF; --line:#E2E8F0; --line-2:#CBD5E1;
+    --text:#0F172A; --muted:#475569;
+    --accent:#DC2626; --accent-hover:#B91C1C; --accent-soft:#FEF2F2; --accent-on-dark:#F87171;
+    --d-text:#F1F5F9; --d-muted:#A8B4C4; --d-line:rgba(241,245,249,.12);
+    --radius:16px; --wrap:1160px;
+    --head:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --body:"Rubik",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --shadow:0 1px 2px rgba(15,23,42,.05),0 8px 24px -12px rgba(15,23,42,.18);
+    --z-header:20; --z-sticky:30;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+  body{font-family:var(--body);font-size:17px;line-height:1.6;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  ul,ol{list-style:none}
+  .ico{width:20px;height:20px;flex-shrink:0}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;letter-spacing:-.02em}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+  .dark :focus-visible{outline-color:var(--accent-on-dark)}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* ===== Buttons ===== */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;font-family:var(--head);font-weight:600;font-size:17px;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,box-shadow .2s;touch-action:manipulation;white-space:nowrap}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px -8px color-mix(in srgb,var(--accent) 70%,transparent)}
+  .btn-primary:hover{background:var(--accent-hover)}
+  .btn-outline{border:1.5px solid var(--line-2);color:var(--text);background:var(--surface)}
+  .btn-outline:hover{border-color:var(--ink)}
+  .dark .btn-outline{background:transparent;border-color:rgba(241,245,249,.28);color:var(--d-text)}
+  .dark .btn-outline:hover{border-color:var(--d-text)}
+
+  /* ===== Preview banner + header ===== */
+  .preview-bar{background:var(--ink);color:var(--d-text);font-size:13px;font-weight:500;text-align:center;padding:7px 14px;letter-spacing:.02em}
+  .preview-bar i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent-on-dark);margin-right:8px;vertical-align:1px}
+  header{position:sticky;top:0;z-index:var(--z-header);background:rgba(255,255,255,.9);backdrop-filter:saturate(160%) blur(12px);-webkit-backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+  .logo{display:flex;align-items:center;gap:12px;min-height:44px;min-width:0}
+  .logo-mark{font-family:var(--head);font-weight:800;font-size:16px;letter-spacing:.04em;color:#fff;background:var(--ink);height:42px;min-width:42px;padding:0 8px;display:grid;place-items:center;border-radius:10px;position:relative}
+  .logo-mark::after{content:"";position:absolute;right:-3px;bottom:-3px;width:12px;height:12px;border-radius:4px;background:var(--accent);border:2px solid #fff}
+  .logo-text{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+  .logo-text b{font-family:var(--head);font-size:17px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .logo-text small{font-size:12px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+  .nav-links{display:flex;gap:2px;font-size:15px;font-weight:500;color:var(--muted)}
+  .nav-links a{padding:10px 14px;border-radius:8px;transition:color .2s,background-color .2s}
+  .nav-links a:hover{color:var(--text);background:var(--bg)}
+  .nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+  @media(max-width:1040px){.nav-links{display:none}}
+  @media(max-width:440px){.logo-text small{display:none}.nav .btn .lbl{display:none}.nav .btn{padding:0 13px}}
+
+  /* ===== Hero (dark) ===== */
+  .dark{background:var(--ink);color:var(--d-text)}
+  .hero{position:relative;overflow:hidden;padding:76px 0 92px;isolation:isolate}
+  .hero::before{content:"";position:absolute;z-index:-1;inset:0;background:
+      linear-gradient(112deg,transparent 46%,rgba(255,255,255,.055) 52%,transparent 58%),
+      linear-gradient(112deg,transparent 60%,rgba(255,255,255,.03) 63%,transparent 66%),
+      radial-gradient(900px 500px at 10% 110%,color-mix(in srgb,var(--accent) 26%,transparent),transparent 60%),
+      radial-gradient(700px 400px at 100% 0%,rgba(148,163,184,.14),transparent 60%)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--d-text);background:rgba(241,245,249,.07);border:1px solid var(--d-line);padding:7px 14px;border-radius:999px;margin-bottom:24px}
+  .eyebrow .ico{width:16px;height:16px;color:var(--accent-on-dark)}
+  .hero h1{font-size:clamp(44px,7.2vw,84px);font-weight:800;line-height:1;letter-spacing:-.035em}
+  .hero h1 em{font-style:normal;color:var(--accent-on-dark)}
+  .lead{font-size:clamp(17px,2vw,20px);color:var(--d-muted);margin:24px 0 32px;max-width:540px}
+  .lead b{color:var(--d-text);font-weight:500}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+  @media(max-width:480px){.hero-cta .btn{flex:1 1 0;padding:0 12px;font-size:16px}}
+  .trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+  .trust li{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--d-text);background:rgba(241,245,249,.05);border:1px solid var(--d-line);padding:7px 12px 7px 9px;border-radius:10px}
+  .trust .ico{width:18px;height:18px;color:#4ADE80}
+
+  .price-card{position:relative;background:var(--surface);color:var(--text);border-radius:22px;padding:30px 28px 26px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+  .price-card::before{content:"";position:absolute;left:28px;right:28px;top:0;height:4px;border-radius:0 0 4px 4px;background:var(--accent)}
+  .pc-label{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .pc-price{display:flex;align-items:flex-start;gap:2px;font-family:var(--head);font-weight:800;line-height:.9;margin:10px 0 8px;letter-spacing:-.04em}
+  .pc-price .cur{font-size:40px;color:var(--accent);margin-top:8px}
+  .pc-price .num{font-size:104px}
+  .pc-sub{color:var(--muted);font-size:15px}
+  .price-card dl{margin:22px 0 24px;border-top:1px solid var(--line)}
+  .price-card dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .price-card dt{color:var(--muted);white-space:nowrap}
+  .price-card dd{font-weight:500;text-align:right}
+  .price-card .btn{width:100%}
+  @media(max-width:940px){.hero-grid{grid-template-columns:1fr;gap:44px}.hero{padding:52px 0 64px}.price-card{max-width:480px}}
+
+  /* ===== Section scaffolding ===== */
+  section{padding:96px 0}
+  @media(max-width:700px){section{padding:68px 0}}
+  .alt{background:var(--surface)}
+  .head{max-width:680px;margin-bottom:44px}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  .kicker::before{content:"";width:24px;height:2px;background:currentColor;border-radius:2px}
+  .dark .kicker{color:var(--accent-on-dark)}
+  .h2{font-size:clamp(34px,5vw,52px)}
+  .head p{color:var(--muted);margin-top:14px;font-size:18px}
+
+  /* ===== Services ===== */
+  .menu{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .menu > :last-child:nth-child(odd){grid-column:1/-1}
+  .svc{display:flex;gap:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);transition:border-color .2s,box-shadow .2s}
+  .svc:hover{border-color:var(--line-2);box-shadow:0 1px 2px rgba(15,23,42,.05),0 16px 32px -14px rgba(15,23,42,.25)}
+  .svc-icon{width:48px;height:48px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;flex-shrink:0}
+  .svc-icon .ico{width:24px;height:24px}
+  .svc-body{flex:1;min-width:0}
+  .svc-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px 14px;flex-wrap:wrap}
+  .svc h3{font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
+  .price{font-family:var(--head);font-size:28px;font-weight:700;line-height:1;color:var(--text);white-space:nowrap;letter-spacing:-.02em}
+  .price small{font-family:var(--body);font-size:13px;font-weight:500;color:var(--muted);margin-right:5px;text-transform:uppercase;letter-spacing:.06em}
+  .quote{display:inline-block;font-size:14px;font-weight:500;color:var(--ink-3);background:var(--bg);border:1px solid var(--line);padding:5px 11px;border-radius:999px;white-space:nowrap}
+  .svc p{color:var(--muted);font-size:16px;margin-top:8px}
+  .tag{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:13px;font-weight:500;color:var(--ink-3)}
+  .tag .ico{width:15px;height:15px;color:var(--accent)}
+
+  .packages{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+  .packages > :last-child:nth-child(odd){grid-column:1/-1}
+  .pkg{position:relative;border-radius:var(--radius);padding:30px 28px;background:linear-gradient(150deg,var(--ink-2),var(--ink) 70%);color:var(--d-text);overflow:hidden}
+  .pkg.featured{box-shadow:inset 0 0 0 1.5px var(--accent-on-dark)}
+  .pkg-badge{position:absolute;top:18px;right:18px;background:var(--accent);color:#fff;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:6px}
+  .pkg h3{font-size:30px;font-weight:700;padding-right:130px}
+  .pkg-kind{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--d-muted);margin-bottom:6px}
+  .formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 22px}
+  .formula span{font-size:15px;font-weight:500;background:rgba(241,245,249,.07);border:1px solid var(--d-line);padding:6px 12px;border-radius:8px}
+  .formula b{display:inline-flex;align-items:center;gap:8px;font-weight:inherit}
+  .formula i{font-style:normal;color:var(--accent-on-dark);font-weight:700}
+  .pkg-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--d-line)}
+  .pkg .price{color:#fff}
+  .pkg .quote{background:rgba(241,245,249,.07);border-color:var(--d-line);color:var(--d-text)}
+  .pkg-foot a{font-family:var(--head);font-weight:600;color:var(--accent-on-dark);display:inline-flex;align-items:center;gap:6px;min-height:44px;transition:color .2s}
+  .pkg-foot a:hover{color:#fff}
+  .pkg-foot .ico{width:18px;height:18px}
+
+  .extras{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px;padding:18px 22px;background:var(--surface);border:1px dashed var(--line-2);border-radius:var(--radius)}
+  .extras b{font-family:var(--head);font-weight:600;margin-right:6px}
+  .extras span{display:inline-flex;align-items:center;gap:6px;font-size:15px;background:var(--bg);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+  .extras span .ico{width:14px;height:14px;color:var(--accent)}
+  .note{color:var(--muted);font-size:15px;margin-top:16px;display:flex;gap:10px}
+  .note .ico{width:18px;height:18px;color:var(--accent);margin-top:3px}
+  @media(max-width:820px){.menu,.packages{grid-template-columns:1fr}}
+  @media(max-width:480px){.svc{flex-direction:column;gap:14px;padding:20px}.pkg{padding:26px 20px}.pkg h3{padding-right:0;margin-top:22px}.pkg-badge{left:20px;right:auto}}
+
+  /* ===== How it works ===== */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:step;position:relative}
+  .steps::before{content:"";position:absolute;top:23px;left:24px;right:24px;height:2px;background:repeating-linear-gradient(90deg,var(--line-2) 0 8px,transparent 8px 14px)}
+  .step{position:relative}
+  .step-num{position:relative;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:18px;background:var(--surface);color:var(--accent);border:2px solid var(--accent);margin-bottom:18px}
+  .step h3{font-size:20px;font-weight:600;letter-spacing:-.01em;margin-bottom:6px;line-height:1.25}
+  .step p{color:var(--muted);font-size:16px}
+  .needs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:52px}
+  .need{display:flex;gap:14px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .need .ico{width:24px;height:24px;color:var(--accent);margin-top:2px}
+  .need b{display:block;font-family:var(--head);font-weight:600;font-size:17px}
+  .need span{color:var(--muted);font-size:15px}
+  @media(max-width:960px){
+    .steps{grid-template-columns:1fr;gap:26px}
+    .steps::before{top:24px;bottom:24px;left:23px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--line-2) 0 8px,transparent 8px 14px)}
+    .step{display:grid;grid-template-columns:48px 1fr;column-gap:18px}
+    .step-num{grid-row:span 2;margin:0}
+    .needs{grid-template-columns:1fr}
+  }
+
+  /* ===== About + areas ===== */
+  .about{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+  .about-copy p{color:var(--muted);margin-top:16px;font-size:18px;max-width:560px}
+  .about-copy p b{color:var(--text);font-weight:500}
+  .follow{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .follow .btn{font-size:16px}
+  .area-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:32px 28px;box-shadow:var(--shadow)}
+  .area-card h3{font-size:22px;font-weight:600;display:flex;align-items:center;gap:10px}
+  .area-card h3 .ico{color:var(--accent);width:22px;height:22px}
+  .areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .areas li{font-size:15px;border:1px solid var(--line);background:var(--bg);padding:7px 13px;border-radius:999px}
+  .areas-note{color:var(--muted);font-size:15px;margin-top:18px}
+  @media(max-width:880px){.about{grid-template-columns:1fr;gap:36px}}
+  @media(max-width:480px){.area-card{padding:26px 20px}.follow .btn{flex:1 1 auto}}
+
+  /* ===== FAQ ===== */
+  .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+  .faq-aside p{color:var(--muted);margin-top:14px;font-size:18px}
+  .faq-aside a{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-family:var(--head);font-weight:600;color:var(--accent);min-height:44px}
+  .faq-aside a:hover{color:var(--accent-hover);text-decoration:underline;text-underline-offset:3px}
+  .faq-list{display:grid;gap:10px}
+  details{background:var(--bg);border:1px solid var(--line);border-radius:14px;transition:border-color .2s,background-color .2s}
+  details[open]{background:var(--surface);border-color:var(--line-2);box-shadow:var(--shadow)}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 20px;font-family:var(--head);font-weight:600;font-size:18px;min-height:56px}
+  summary::-webkit-details-marker{display:none}
+  summary:hover{color:var(--accent)}
+  .pm{position:relative;width:28px;height:28px;border-radius:50%;background:var(--surface);border:1.5px solid var(--line-2);flex-shrink:0;transition:background-color .2s,border-color .2s}
+  .pm::before,.pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--ink);transform:translate(-50%,-50%);transition:transform .2s}
+  .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+  details[open] .pm{background:var(--accent);border-color:var(--accent)}
+  details[open] .pm::before,details[open] .pm::after{background:#fff}
+  details[open] .pm::after{transform:translate(-50%,-50%) rotate(0)}
+  details p{color:var(--muted);padding:0 20px 20px;font-size:17px;max-width:640px}
+  @media(max-width:880px){.faq-grid{grid-template-columns:1fr;gap:28px}}
+
+  /* ===== Booking ===== */
+  .book{position:relative;overflow:hidden;border-radius:26px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;isolation:isolate}
+  .book::after{content:"";position:absolute;z-index:-1;inset:0;background:
+      linear-gradient(112deg,transparent 50%,rgba(255,255,255,.05) 56%,transparent 62%),
+      radial-gradient(520px 420px at 100% 100%,color-mix(in srgb,var(--accent) 28%,transparent),transparent 65%)}
+  .book p{color:var(--d-muted);margin-top:16px;font-size:18px;max-width:520px}
+  .text-tip{margin-top:22px;background:rgba(241,245,249,.05);border:1px solid var(--d-line);border-radius:14px;padding:16px 18px;font-size:15px;color:var(--d-muted)}
+  .text-tip b{color:var(--d-text);display:block;margin-bottom:4px;font-family:var(--head);font-weight:600}
+  .contact{display:grid;gap:12px}
+  .contact a{display:flex;align-items:center;gap:14px;min-height:66px;padding:12px 18px;border-radius:14px;background:rgba(241,245,249,.05);border:1px solid var(--d-line);transition:border-color .2s,background-color .2s}
+  .contact a:hover{border-color:rgba(241,245,249,.4)}
+  .contact a.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .contact a.primary:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+  .ci{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(241,245,249,.08);flex-shrink:0}
+  .contact a.primary .ci{background:rgba(255,255,255,.18)}
+  .ci .ico{width:22px;height:22px}
+  .contact a > span:last-child{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+  .contact small{font-size:13px;font-weight:500;opacity:.85}
+  .contact b{font-family:var(--head);font-weight:600;font-size:18px;overflow-wrap:anywhere}
+  .pay{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px;font-size:13px;color:var(--d-muted)}
+  .pay span{font-weight:500;color:var(--d-text);border:1px solid var(--d-line);padding:4px 10px;border-radius:6px}
+  @media(max-width:880px){.book{grid-template-columns:1fr;padding:36px 22px;gap:30px}}
+
+  /* ===== Footer ===== */
+  footer{padding:40px 0;background:var(--surface);border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+  .foot b{color:var(--text);font-family:var(--head);font-weight:600}
+  .social{display:flex;gap:10px}
+  .social a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:12px;color:var(--text);transition:border-color .2s,color .2s}
+  .social a:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* ===== Mobile sticky booking bar ===== */
+  .sticky-book{display:none}
+  @media(max-width:760px){
+    .sticky-book{display:flex;gap:10px;position:fixed;z-index:var(--z-sticky);left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:8px;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 40px rgba(15,23,42,.25)}
+    .sticky-book .btn{flex:1;min-height:52px}
+    .sticky-book .call{flex:0 0 52px;padding:0;border:1.5px solid var(--line-2);color:var(--text);background:var(--surface)}
+    footer{padding-bottom:120px}
+  }
+
+  /* ===== Priced add-ons ===== */
+  .addon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .addon{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-height:64px;box-shadow:var(--shadow)}
+  .alt .addon{background:var(--bg);box-shadow:none}
+  .addon span{display:flex;align-items:center;gap:10px;font-weight:500;min-width:0}
+  .addon span .ico{width:18px;height:18px;color:var(--accent)}
+  .addon b{font-family:var(--head);font-weight:700;text-align:right}
+  @media(max-width:960px){.addon-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.addon-grid{grid-template-columns:1fr}}
+
+  /* ===== Plan ===== */
+  .plan{position:relative;overflow:hidden;isolation:isolate;border-radius:26px;padding:52px 56px;display:grid;grid-template-columns:1.3fr .7fr;gap:44px;align-items:center}
+  .plan::after{content:"";position:absolute;z-index:-1;inset:0;background:
+      linear-gradient(112deg,transparent 50%,rgba(255,255,255,.05) 56%,transparent 62%),
+      radial-gradient(520px 420px at 0% 100%,color-mix(in srgb,var(--accent) 26%,transparent),transparent 65%)}
+  .plan p{color:var(--d-muted);margin-top:14px;font-size:18px;max-width:520px}
+  .plan-price{background:var(--surface);color:var(--text);border-radius:20px;padding:26px}
+  .plan-price .pc-price{margin:0 0 6px}
+  .plan-price .per{color:var(--muted);font-size:16px;margin-bottom:20px}
+  .plan-price .btn{width:100%}
+  @media(max-width:880px){.plan{grid-template-columns:1fr;padding:36px 22px;gap:28px}}
+
+  /* ===== Second service line ===== */
+  .ss{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow)}
+  .ss-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid var(--line)}
+  .ss-top h3{display:flex;align-items:center;gap:14px;font-size:22px;font-weight:600;letter-spacing:-.01em}
+  .ss-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:22px 0 24px}
+  .ss-items li{display:flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:500}
+  .ss-items .ico{width:18px;height:18px;color:var(--accent)}
+  @media(max-width:480px){.ss{padding:22px 18px}.ss .btn{width:100%}}
+
+  /* ===== Travel fee table ===== */
+  .travel{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .fee-table{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+  .fee-table th,.fee-table td{padding:16px 22px;text-align:left;border-bottom:1px solid var(--line)}
+  .fee-table thead th{background:var(--ink);color:var(--d-text);font-family:var(--head);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+  .fee-table th:last-child,.fee-table td:last-child{text-align:right}
+  .fee-table td:last-child{font-family:var(--head);font-weight:700;font-size:20px}
+  .fee-table tbody tr:last-child td{border-bottom:0}
+  @media(max-width:880px){.travel{grid-template-columns:1fr;gap:4px}}
+  .about.single{grid-template-columns:1fr}
+
+  .nav-links a{white-space:nowrap}
+
+  /* ===== Scroll reveal (only when motion is allowed) ===== */
+  .motion .reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease-out,transform .5s ease-out}
+  .motion .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+  }
+  noscript p{padding:40px 20px;text-align:center}
+</style>
+</head>
+<body>
+
+<!-- Icon sprite (Lucide-style, 24x24 stroke) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7 17.7 10.8a7 7 0 1 1-11.4 0z"/></symbol>
+    <symbol id="i-seat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h6a2 2 0 0 1 2 2l1 9H8L5 5a2 2 0 0 1 2-2z"/><path d="M8 14h11a2 2 0 0 1 2 2v1a2 2 0 0 1-2 2H8"/><path d="M9 19v2M18 19v2"/></symbol>
+    <symbol id="i-shine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-rain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16.6A5 5 0 0 0 18 7h-1.3A8 8 0 1 0 4 15.3"/><path d="M8 19v2M8 13v2M16 19v2M16 13v2M12 21v2M12 15v2"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8z"/></symbol>
+    <symbol id="i-tap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c-4 0-6-2-6-6v-3M4 13h16v-1a8 8 0 0 0-16 0z"/><path d="M12 4V2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-bike" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></symbol>
+    <symbol id="i-boat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 18H2a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4Z"/><path d="M21 14 10 2 3 14h18Z"/><path d="M10 2v16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.7a2.9 2.9 0 1 1-2-2.7V9.5a6.3 6.3 0 1 0 5.4 6.2V8.8a8.2 8.2 0 0 0 4.8 1.5V6.9l-1-.2z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24 24 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24 24 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+  </defs>
+</svg>
+
+<!-- Page shell: everything below is filled in from SITE by the renderer -->
+<div id="preview"></div>
+<header><div class="wrap nav" id="nav"></div></header>
+<main id="main"></main>
+<footer><div class="wrap foot" id="foot"></div></footer>
+<div class="sticky-book" id="sticky"></div>
+<noscript><p>Please enable JavaScript to view this page.</p></noscript>
+
+<script>
+/* ===== Renderer: no need to edit below this line ===== */
+(function () {
+  const S = SITE, B = S.business || {}, C = S.contact || {};
+
+  // ---- helpers ----
+  const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const md = v => esc(v).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+  const icon = id => `<svg class="ico" aria-hidden="true"><use href="#i-${esc(id)}"/></svg>`;
+  const list = a => Array.isArray(a) ? a.filter(Boolean) : [];
+  const digits = String(C.phone || "").replace(/\D/g, "");
+  const e164 = digits.length === 10 ? "+1" + digits : "+" + digits;
+  const SMS = "sms:" + e164, TEL = "tel:" + e164;
+  const canText = C.canText !== false;
+  const callFirst = C.primary === "call" || !canText;
+  const PRIMARY = callFirst ? TEL : SMS, PICON = callFirst ? "phone" : "msg";
+  const PLABEL = C.ctaLabel || (callFirst ? "Call to schedule" : "Text to book");
+  const PHONE_CTA = (callFirst ? "Call " : "Text ") + (C.phone || "");
+  const money = p => typeof p === "number" ? "$" + p.toLocaleString("en-US") : esc(p);
+  const hasPrice = p => p !== null && p !== undefined && p !== "";
+  const priceTag = (p, from) => hasPrice(p)
+    ? `<div class="price">${from ? "<small>from</small>" : ""}${money(p)}</div>`
+    : `<div class="quote">Ask for a quote</div>`;
+  const head = (kicker, title, text, id) => `
+    <div class="head reveal"><div class="kicker">${esc(kicker)}</div>
+      <h2 id="${id}" class="h2">${esc(title)}</h2>${text ? `<p>${md(text)}</p>` : ""}</div>`;
+  const primaryBtn = (label, cls = "") => `<a href="${PRIMARY}" class="btn btn-primary ${cls}">${icon(PICON)}${esc(label)}</a>`;
+
+  // ---- theme + meta ----
+  const T = S.theme || {}, root = document.documentElement.style;
+  const map = { accent:"--accent", accentHover:"--accent-hover", accentSoft:"--accent-soft", accentOnDark:"--accent-on-dark", ink:"--ink" };
+  for (const k in map) if (T[k]) root.setProperty(map[k], T[k]);
+  document.title = (S.seo && S.seo.title) || B.name;
+  document.querySelector('meta[name="description"]').content = (S.seo && S.seo.description) || "";
+  if (T.ink) document.querySelector('meta[name="theme-color"]').content = T.ink;
+  if (S.noindex) { const m = document.createElement("meta"); m.name = "robots"; m.content = "noindex, nofollow"; document.head.appendChild(m); }
+
+  // ---- sections ----
+  const sections = [];   // [id, navLabel, html]
+  const SV = S.services || {};
+  const hasServices = list(SV.items).length || list(SV.packages).length;
+
+  // HERO
+  const H = S.hero || {};
+  const facts = list(H.facts).concat(list(S.payment).length ? [{ label: "Pay with", value: list(S.payment).join(", ") }] : []);
+  const eyebrow = [B.kind, B.region].filter(Boolean).map(esc).join(" · ");
+  sections.push(["top", null, `
+  <section class="hero dark" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        ${eyebrow ? `<span class="eyebrow">${icon("pin")}${eyebrow}</span>` : ""}
+        <h1 id="hero-title">${esc(list(H.headline)[0])}${list(H.headline)[1] ? `<br><em>${esc(H.headline[1])}</em>` : ""}</h1>
+        ${H.lead ? `<p class="lead">${md(H.lead)}</p>` : ""}
+        <div class="hero-cta">
+          ${primaryBtn(PLABEL)}
+          ${hasServices ? `<a href="#services" class="btn btn-outline">${esc(SV.kicker || "Services & prices")}</a>` : ""}
+        </div>
+        ${list(S.policies).length ? `<ul class="trust">${list(S.policies).map(p => `<li>${icon("check")}${esc(p)}</li>`).join("")}</ul>` : ""}
+      </div>
+      <aside class="price-card reveal" aria-label="Summary">
+        ${hasPrice(H.startingPrice) ? `
+        <div class="pc-label">${esc(H.priceLabel || "Details start at")}</div>
+        <div class="pc-price" aria-label="${esc(H.startingPrice)} dollars"><span class="cur" aria-hidden="true">$</span><span class="num" aria-hidden="true">${esc(H.startingPrice)}</span></div>
+        ${H.startingNote ? `<div class="pc-sub">${esc(H.startingNote)}</div>` : ""}` : `<div class="pc-label">${esc(H.cardLabel || "At a glance")}</div>`}
+        ${facts.length ? `<dl>${facts.map(f => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join("")}</dl>` : ""}
+        ${primaryBtn(PHONE_CTA)}
+      </aside>
+    </div>
+  </section>`]);
+
+  // SERVICES
+  if (hasServices) {
+    sections.push(["services", SV.nav || "Services", `
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      ${head(SV.kicker || "Services & prices", SV.title, SV.intro, "services-title")}
+      ${list(SV.items).length ? `<div class="menu">${list(SV.items).map(s => `
+        <article class="svc reveal">
+          <div class="svc-icon">${icon(s.icon || "spark")}</div>
+          <div class="svc-body">
+            <div class="svc-top"><h3>${esc(s.name)}</h3>${priceTag(s.price, s.from)}</div>
+            ${s.text ? `<p>${md(s.text)}</p>` : ""}
+            ${s.tag ? `<span class="tag">${icon(s.tagIcon || "clock")}${esc(s.tag)}</span>` : ""}
+          </div>
+        </article>`).join("")}</div>` : ""}
+      ${list(SV.packages).length ? `<div class="packages">${list(SV.packages).map(p => `
+        <article class="pkg reveal${p.badge ? " featured" : ""}">
+          ${p.badge ? `<span class="pkg-badge">${esc(p.badge)}</span>` : ""}
+          <div class="pkg-kind">Package</div>
+          <h3>${esc(p.name)}</h3>
+          <div class="formula">${list(p.includes).map((x, i) => `<b>${i ? '<i aria-hidden="true">+</i>' : ""}<span>${esc(x)}</span></b>`).join("")}</div>
+          <div class="pkg-foot">${priceTag(p.price, p.from)}
+            <a href="${PRIMARY}">${hasPrice(p.price) ? esc(PLABEL) : (callFirst ? "Call for a price" : "Text for a price")} ${icon("arrow")}</a></div>
+        </article>`).join("")}</div>` : ""}
+      ${list(SV.extras).length ? `<div class="extras reveal"><b>Add-ons:</b>${list(SV.extras).map(x => `<span>${icon("plus")}${esc(x)}</span>`).join("")}</div>` : ""}
+      ${SV.note ? `<p class="note">${icon("check")}<span>${md(SV.note)}</span></p>` : ""}
+    </div>
+  </section>`]);
+  }
+
+  // PRICED ADD-ONS (optional)
+  const AD = S.addons || {};
+  if (list(AD.items).length) {
+    sections.push(["addons", AD.nav || null, `
+  <section id="addons" aria-labelledby="addons-title">
+    <div class="wrap">
+      ${head(AD.kicker || "Add-ons", AD.title || "Add-ons", AD.intro, "addons-title")}
+      <ul class="addon-grid">${list(AD.items).map(a => `
+        <li class="addon reveal"><span>${icon(a.icon || "plus")}${esc(a.name)}</span><b>${hasPrice(a.price) ? esc(a.price) : "Ask for a quote"}</b></li>`).join("")}
+      </ul>
+    </div>
+  </section>`]);
+  }
+
+  // MONTHLY PLAN (optional)
+  const PL = S.plan;
+  if (PL && PL.title) {
+    sections.push(["plan", PL.nav || null, `
+  <section id="plan" aria-labelledby="plan-title">
+    <div class="wrap">
+      <div class="plan dark reveal">
+        <div>
+          <div class="kicker">${esc(PL.kicker || "Plan")}</div>
+          <h2 id="plan-title" class="h2">${esc(PL.title)}</h2>
+          ${PL.text ? `<p>${md(PL.text)}</p>` : ""}
+        </div>
+        <div class="plan-price">
+          ${hasPrice(PL.price) ? `<div class="pc-price" aria-label="${esc(PL.price)} dollars"><span class="cur" aria-hidden="true">$</span><span class="num" aria-hidden="true">${esc(PL.price)}</span></div>` : `<div class="quote">Ask for a quote</div>`}
+          ${PL.per ? `<div class="per">${esc(PL.per)}</div>` : ""}
+          ${primaryBtn(PL.cta || PLABEL)}
+        </div>
+      </div>
+    </div>
+  </section>`]);
+  }
+
+  // SECOND SERVICE LINE (optional, e.g. pressure washing)
+  const SS = S.secondService;
+  if (SS && SS.title) {
+    sections.push([SS.id || "more", SS.nav || null, `
+  <section id="${esc(SS.id || "more")}" aria-labelledby="ss-title">
+    <div class="wrap">
+      ${head(SS.kicker || "Also available", SS.title, SS.intro, "ss-title")}
+      <div class="ss reveal">
+        <div class="ss-top">
+          <h3><span class="svc-icon">${icon(SS.icon || "drop")}</span>${esc(SS.label || SS.title)}</h3>
+          ${priceTag(SS.price, SS.from)}
+        </div>
+        ${list(SS.items).length ? `<ul class="ss-items">${list(SS.items).map(x => `<li>${icon("check")}${esc(x)}</li>`).join("")}</ul>` : ""}
+        ${primaryBtn(SS.cta || PHONE_CTA)}
+      </div>
+    </div>
+  </section>`]);
+  }
+
+  // TRAVEL FEES (optional)
+  const TR = S.travel || {};
+  if (list(TR.rows).length) {
+    sections.push(["travel", TR.nav || null, `
+  <section id="travel" aria-labelledby="travel-title">
+    <div class="wrap travel">
+      ${head(TR.kicker || "Travel fee", TR.title || "Travel fee", TR.intro, "travel-title")}
+      <table class="fee-table reveal">
+        <caption class="sr-only">${esc(TR.title || "Travel fee")}</caption>
+        <thead><tr><th scope="col">${esc(TR.colA || "Distance")}</th><th scope="col">${esc(TR.colB || "Travel fee")}</th></tr></thead>
+        <tbody>${list(TR.rows).map(r => `<tr><td>${esc(r.distance)}</td><td>${esc(r.fee)}</td></tr>`).join("")}</tbody>
+      </table>
+    </div>
+  </section>`]);
+  }
+
+  // HOW IT WORKS
+  const HW = S.how || {};
+  if (list(HW.steps).length) {
+    sections.push(["how", "How it works", `
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      ${head("How it works", HW.title, HW.intro, "how-title")}
+      <ol class="steps">${list(HW.steps).map((s, i) => `
+        <li class="step reveal"><div class="step-num">${String(i + 1).padStart(2, "0")}</div><h3>${esc(s.title)}</h3><p>${md(s.text)}</p></li>`).join("")}
+      </ol>
+      ${list(HW.requirements).length ? `<div class="needs">${list(HW.requirements).map(r => `
+        <div class="need reveal">${icon(r.icon || "check")}<div><b>${esc(r.title)}</b><span>${md(r.text)}</span></div></div>`).join("")}</div>` : ""}
+    </div>
+  </section>`]);
+  }
+
+  // ABOUT + AREAS
+  const O = S.owner || {}, A = S.areas || {};
+  const hasAbout = list(O.about).length, hasAreas = list(A.list).length;
+  if (hasAbout || hasAreas) {
+    sections.push(["about", O.nav || "About", `
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about${hasAbout && hasAreas ? "" : " single"}">
+      <div class="about-copy reveal">
+        <div class="kicker">${esc(O.kicker || "About")}</div>
+        <h2 id="about-title" class="h2">${esc(O.heading || (O.name ? `Hi, I'm ${O.name}.` : `About ${B.name}`))}</h2>
+        ${list(O.about).map(p => `<p>${md(p)}</p>`).join("")}
+        ${list(S.socials).length ? `<div class="follow">${list(S.socials).map(s => `
+          <a class="btn btn-outline" href="${esc(s.url)}" target="_blank" rel="noopener">${icon(s.type)}${esc(s.handle)}</a>`).join("")}</div>` : ""}
+      </div>
+      ${hasAreas ? `
+      <div class="area-card reveal">
+        <h3>${icon("pin")}${esc(A.title || "Service area")}</h3>
+        <ul class="areas" aria-label="${esc(A.title || "Service area")}">${list(A.list).map(a => `<li>${esc(a)}</li>`).join("")}</ul>
+        ${A.note ? `<p class="areas-note">${md(A.note)}</p>` : ""}
+      </div>` : ""}
+    </div>
+  </section>`]);
+  }
+
+  // FAQ
+  if (list(S.faq).length) {
+    sections.push(["faq", "FAQ", `
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div class="faq-aside reveal">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title" class="h2">${esc(S.faqTitle || "Good to know before you book")}</h2>
+        <p>${esc(callFirst ? "Still have a question? Just call." : "Still have a question? Just ask by text.")}</p>
+        <a href="${PRIMARY}">${icon(PICON)}${esc(PHONE_CTA)}</a>
+      </div>
+      <div class="faq-list">${list(S.faq).map((f, i) => `
+        <details${i === 0 ? " open" : ""}><summary>${esc(f.q)}<span class="pm" aria-hidden="true"></span></summary><p>${md(f.a)}</p></details>`).join("")}
+      </div>
+    </div>
+  </section>`]);
+  }
+
+  // BOOKING
+  const BK = S.booking || {};
+  const textLink = canText ? `<a class="${callFirst ? "" : "primary"}" href="${SMS}"><span class="ci">${icon("msg")}</span><span><small>${esc(BK.textLabel || "Text")}</small><b>${esc(C.phone)}</b></span></a>` : "";
+  const callLink = `<a class="${callFirst ? "primary" : ""}" href="${TEL}"><span class="ci">${icon("phone")}</span><span><small>${esc(BK.callLabel || "Call")}</small><b>${esc(C.phone)}</b></span></a>`;
+  sections.push(["book", null, `
+  <section id="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <div class="book dark reveal">
+        <div>
+          <div class="kicker">${esc(BK.kicker || "Book a detail")}</div>
+          <h2 id="book-title" class="h2">${esc(BK.title || "Ready to book?")}</h2>
+          ${BK.text ? `<p>${md(BK.text)}</p>` : ""}
+          ${C.textTip ? `<div class="text-tip"><b>${esc(BK.tipTitle || "What to include in your text")}</b>${md(C.textTip)}</div>` : ""}
+        </div>
+        <div class="contact">
+          ${callFirst ? callLink + textLink : textLink + callLink}
+          ${C.email ? `<a href="mailto:${esc(C.email)}"><span class="ci">${icon("mail")}</span><span><small>Email</small><b>${esc(C.email)}</b></span></a>` : ""}
+          ${list(S.payment).length ? `<div class="pay" aria-label="Payment methods">Pay with: ${list(S.payment).map(p => `<span>${esc(p)}</span>`).join("")}</div>` : ""}
+        </div>
+      </div>
+    </div>
+  </section>`]);
+
+  // ---- mount ----
+  document.getElementById("main").innerHTML = sections.map(s => s[2]).join("");
+  // alternate light backgrounds between plain sections
+  let n = 0;
+  document.querySelectorAll("#main > section:not(.hero):not(#book)").forEach(sec => { if (n++ % 2) sec.classList.add("alt"); });
+
+  const pv = document.getElementById("preview");
+  if (S.previewBanner) pv.outerHTML = `<div class="preview-bar" role="note"><i aria-hidden="true"></i>${esc(S.previewBanner)}</div>`;
+  else pv.remove();
+
+  document.getElementById("nav").innerHTML = `
+    <a href="#top" class="logo" aria-label="${esc(B.name)}, back to top">
+      <span class="logo-mark" aria-hidden="true">${esc(B.logoMark || B.name.slice(0, 3))}</span>
+      <span class="logo-text"><b>${esc(B.logoText || B.tagline || B.name)}</b>${(B.logoSub ?? B.kind) ? `<small>${esc(B.logoSub ?? B.kind)}</small>` : ""}</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">${sections.filter(s => s[1]).map(s => `<a href="#${s[0]}">${esc(s[1])}</a>`).join("")}</nav>
+    <a href="${PRIMARY}" class="btn btn-primary">${icon(PICON)}<span class="lbl">${esc(PLABEL)}</span><span class="sr-only"> (${esc(C.phone)})</span></a>`;
+
+  document.getElementById("foot").innerHTML = `
+    <div><b>${esc(B.name)}</b>${B.tagline ? ` · ${esc(B.tagline)}` : ""}<br>${esc(B.footerLocation || B.region)}</div>
+    <div class="social">
+      ${list(S.socials).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.type)} ${esc(s.handle)}">${icon(s.type)}</a>`).join("")}
+      ${C.email ? `<a href="mailto:${esc(C.email)}" aria-label="Email ${esc(C.email)}">${icon("mail")}</a>` : ""}
+      <a href="${TEL}" aria-label="Call ${esc(C.phone)}">${icon("phone")}</a>
+    </div>`;
+
+  document.getElementById("sticky").innerHTML = primaryBtn(PLABEL) + (callFirst
+    ? (C.email ? `<a href="mailto:${esc(C.email)}" class="btn call" aria-label="Email ${esc(C.email)}">${icon("mail")}</a>` : "")
+    : `<a href="${TEL}" class="btn call" aria-label="Call ${esc(C.phone)}">${icon("phone")}</a>`);
+
+  // ---- scroll reveal (skipped for reduced motion / old browsers) ----
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.classList.add("motion");
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+  }
+})();
+</script>
+</body>
+</html>
