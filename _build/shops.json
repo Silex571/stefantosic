@@ -1383,5 +1383,300 @@
    "Tracy is absolutely wonderful!",
    "She does an amazing job, pays attention to every detail, and truly cares about making sure you leave happy."
   ]
+ },
+ {
+  "slug": "pura-belleza-studios",
+  "name": "Pura Belleza Studios",
+  "short": "Pura Belleza",
+  "city": "Buford",
+  "state": "GA",
+  "eyebrow": "Lash studio in Buford, Georgia",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Long-lasting, flawless lash extensions by a licensed lash artist.",
+  "about": "Pura Belleza Studios is Stephany's studio on McEver Rd in Buford. She is a licensed cosmetologist with 7 years of experience as a lash artist, and the studio also offers cuts, color and blowouts.",
+  "about_title": "About the studio",
+  "rating": "5.0",
+  "reviews": "50",
+  "extra_rating": "",
+  "phone": "(678) 577-3056",
+  "booking": "https://pura-belleza-studios.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Stephany"
+  ],
+  "services": [
+   [
+    "Classic Full Set",
+    "One extension on each natural lash",
+    "$115"
+   ],
+   [
+    "Angel Full Set",
+    "Soft, wispy mix of classic and volume",
+    "$125"
+   ],
+   [
+    "Volume Full Set",
+    "Lightweight handmade fans",
+    "$129"
+   ],
+   [
+    "Wispy Full Set",
+    "Handmade fans in alternating lengths",
+    "$130"
+   ],
+   [
+    "Mega Volume Set",
+    "Thick, dramatic lash line",
+    "$139"
+   ],
+   [
+    "Mini Set",
+    "A lighter, more natural look",
+    "from $55"
+   ]
+  ],
+  "services_note": "See every service and price when you book.",
+  "quotes": [
+   "Love this Studio! They are all so friendly here and so welcoming",
+   "The place is spotless, relaxing, and beautifully set up"
+  ],
+  "hours": [],
+  "address": "3280 McEver Rd Ste 103, Buford, GA 30518",
+  "visit_title": "Location",
+  "cta_title": "Ready for fresh lashes?"
+ },
+ {
+  "slug": "lb-beauty-lounge",
+  "name": "LB Beauty Lounge",
+  "short": "LB Beauty",
+  "city": "Woodstock",
+  "state": "GA",
+  "eyebrow": "Brow and lash studio in Woodstock, Georgia",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Brows, lamination, lash lifts and lash extensions by Lexi.",
+  "about": "LB Beauty Lounge is Lexi's studio at the Executive Suites of Towne Lake, suite 212. Clients come for brow shaping, tinting and lamination, lash lifts and lash extensions.",
+  "about_title": "About the studio",
+  "rating": "5.0",
+  "reviews": "73",
+  "extra_rating": "",
+  "phone": "(470) 399-9745",
+  "booking": "https://lbbeautyloungellc.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Lexi"
+  ],
+  "services": [],
+  "services_note": "Brow wax, tint and lamination, lash lifts and lash extensions. See every service and price when you book.",
+  "quotes": [
+   "Lexi is so talented and so easy to talk to!",
+   "She took her time, was incredibly patient, and made the whole experience so comfortable."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "Closed"
+   ],
+   [
+    "Wednesday",
+    "Closed"
+   ],
+   [
+    "Thursday",
+    "Closed"
+   ],
+   [
+    "Friday",
+    "10:30 AM - 3 PM"
+   ],
+   [
+    "Saturday",
+    "9:30 AM - 3 PM"
+   ],
+   [
+    "Sunday",
+    "9:30 AM - 3 PM"
+   ]
+  ],
+  "address": "6478 Putnam Ford Dr #212, Woodstock, GA 30189",
+  "cta_title": "Ready for fresh brows?"
+ },
+ {
+  "slug": "lookin-ruff",
+  "name": "Lookin Ruff",
+  "short": "Lookin Ruff",
+  "city": "Garner",
+  "state": "NC",
+  "eyebrow": "Dog grooming in Garner, North Carolina",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Patient, gentle grooming that even anxious dogs and first-time puppies enjoy.",
+  "about": "Lookin Ruff is a dog grooming studio on Artesian Dr in Garner. Owners keep coming back because nervous dogs, puppies on their first groom and special needs pups all leave calm, clean and looking great.",
+  "about_title": "About us",
+  "rating": "4.8",
+  "reviews": "71",
+  "extra_rating": "",
+  "phone": "(919) 264-5813",
+  "booking": "https://lookin-ruff-llc.square.site/",
+  "booking_label": "Book a groom",
+  "barbers": [],
+  "services": [],
+  "services_note": "Full grooms, baths and nail trims. See every service and price when you book.",
+  "quotes": [
+   "Very happy to have found a patient groomer.",
+   "My typically anxious dog Athena is already comfortable with them and comes out looking and smelling amazing."
+  ],
+  "hours": [],
+  "address": "213 Artesian Dr, Garner, NC 27529",
+  "visit_title": "Location",
+  "cta_title": "Ready for a fresh groom?"
+ },
+ {
+  "slug": "flirtatious-flutter",
+  "name": "Flirtatious Flutter Glamour Studio",
+  "short": "Flirtatious Flutter",
+  "city": "Charlotte",
+  "state": "NC",
+  "eyebrow": "Lash tech in Charlotte, North Carolina",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Classic, wispy and cat eye lash sets, made for you.",
+  "about": "Flirtatious Flutter Glamour Studio is a Charlotte lash studio run by a certified lash technician, with more than 5,000 followers on Instagram and over 1,200 posts of her work.",
+  "about_title": "About the studio",
+  "rating": "",
+  "reviews": "",
+  "badge": "5,000+ followers on Instagram",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "https://flirtatiousflutterglamour.glossgenius.com/",
+  "booking_label": "Book your set",
+  "barbers": [],
+  "services": [],
+  "services_note": "New client special, Allure and Dazzling lash sets, two and three week touchups and strip lashes for events. See every service and price when you book.",
+  "quotes": [],
+  "hours": [],
+  "address": "Charlotte, NC",
+  "directions": false,
+  "visit_title": "Location",
+  "cta_title": "Ready for fresh lashes?"
+ },
+ {
+  "slug": "blade-and-barrel",
+  "name": "Blade & Barrel Barber Co.",
+  "short": "Blade & Barrel",
+  "city": "Rogersville",
+  "state": "TN",
+  "eyebrow": "Barbershop in Rogersville, Tennessee",
+  "tagline": "Custom cuts and beard work from a master barber, with the coffee always hot.",
+  "about": "Blade & Barrel is run by Todd Reeves, a Hawkins County native and master barber with 15 years in the trade. Clients come for precise cuts, beard trims and honest advice on styling.",
+  "rating": "4.7",
+  "reviews": "84",
+  "extra_rating": "",
+  "phone": "(423) 306-2590",
+  "booking": "https://blade-barrel-barber-co.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Todd"
+  ],
+  "services": [],
+  "services_note": "Haircuts, beard trims and styling. See every service and price when you book.",
+  "quotes": [
+   "This is the nicest barber shop I have ever stepped foot in.",
+   "The shop's atmosphere is very welcoming and the coffee is always hot."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "By appointment"
+   ],
+   [
+    "Tuesday",
+    "6 AM - 4:30 PM"
+   ],
+   [
+    "Wednesday",
+    "6 AM - 4:30 PM"
+   ],
+   [
+    "Thursday",
+    "6 AM - 4:30 PM"
+   ],
+   [
+    "Friday",
+    "6 AM - 4:30 PM"
+   ],
+   [
+    "Saturday",
+    "6 AM - 12 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "125 Stapleton Ln Ste 3, Rogersville, TN 37857"
+ },
+ {
+  "slug": "gs-barbershop",
+  "name": "G's Barbershop",
+  "short": "G's",
+  "city": "Knoxville",
+  "state": "TN",
+  "eyebrow": "Barbershop on N Broadway, Knoxville, Tennessee",
+  "tagline": "Sharp cuts, good energy. Appointments and walk-ins welcome.",
+  "about": "G's Barbershop on N Broadway is a Knoxville shop known for fast, professional cuts and a great atmosphere. Appointments and walk-ins are both welcome.",
+  "rating": "5.0",
+  "reviews": "133",
+  "extra_rating": "",
+  "phone": "(865) 441-7498",
+  "booking": "https://gs-barbershop-104270.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Chuck",
+   "Marley"
+  ],
+  "services": [],
+  "services_note": "Haircuts, fades and beard work. See every service and price when you book.",
+  "quotes": [
+   "Best cut I've had in a very long time.",
+   "The energy in there is unmatched. Very professional, very fast"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "11 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "11 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "2001 N Broadway Suite D, Knoxville, TN 37917"
  }
 ]
