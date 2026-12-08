@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ELD Mobile Detailing | Mobile Car Detailing in Seminole County, FL</title>
+<meta name="description" content="Every Little Detail: mobile interior and exterior car detailing that comes to you. Winter Springs, Oviedo, Casselberry, Lake Mary, Longwood, Altamonte Springs, Sanford and Winter Park. From $70.">
+<meta name="theme-color" content="#0a0e13">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== Design tokens ===== */
+  :root{
+    --bg:#0a0e13; --surface:#11171f; --surface-2:#161e28; --line:#243140;
+    --text:#e7edf3; --muted:#a3b1bf;
+    --accent:#22d3ee; --accent-hover:#67e8f9; --accent-ink:#04222a;
+    --paper:#f3f6f9; --paper-ink:#0f172a; --paper-muted:#475569; --paper-line:#dbe3ea; --accent-dark:#0e7490;
+    --radius:16px; --wrap:1140px;
+    --display:"Bebas Neue",Impact,"Arial Narrow",sans-serif;
+    --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --z-header:20; --z-sticky:30;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+  body{font-family:var(--body);font-size:17px;line-height:1.6;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  svg{flex-shrink:0}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-weight:400;line-height:1}
+  .display{font-family:var(--display);letter-spacing:.01em}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .light :focus-visible{outline-color:var(--accent-dark)}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* ===== Buttons ===== */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;font-weight:700;font-size:17px;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s;touch-action:manipulation}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-primary:hover{background:var(--accent-hover)}
+  .btn-ghost{border:1.5px solid var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--accent);color:#fff}
+  .btn svg{width:20px;height:20px}
+
+  /* ===== Preview banner + header ===== */
+  .preview-bar{background:#e7edf3;color:#0f172a;font-size:13px;font-weight:600;text-align:center;padding:7px 14px;letter-spacing:.02em}
+  .preview-bar span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#0e7490;margin-right:8px;vertical-align:1px}
+  header{position:sticky;top:0;z-index:var(--z-header);background:rgba(10,14,19,.86);backdrop-filter:saturate(150%) blur(12px);-webkit-backdrop-filter:saturate(150%) blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+  .logo{display:flex;align-items:center;gap:12px;min-height:44px}
+  .logo-mark{font-family:var(--display);font-size:26px;line-height:1;color:var(--accent-ink);background:var(--accent);padding:6px 8px 3px;border-radius:8px}
+  .logo-text{display:flex;flex-direction:column;line-height:1.15}
+  .logo-text b{font-size:16px;font-weight:700}
+  .logo-text small{font-size:12px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+  .nav-links{display:flex;gap:4px;font-size:15px;font-weight:600;color:var(--muted)}
+  .nav-links a{padding:10px 14px;border-radius:8px;transition:color .2s}
+  .nav-links a:hover{color:var(--text)}
+  .nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+  @media(max-width:880px){.nav-links{display:none}}
+  @media(max-width:420px){.logo-text small{display:none}.nav .btn span{display:none}.nav .btn{padding:0 14px}}
+
+  /* ===== Hero ===== */
+  .hero{position:relative;overflow:hidden;padding:72px 0 88px;isolation:isolate}
+  .hero::before{content:"";position:absolute;z-index:-1;top:-260px;right:-220px;width:760px;height:760px;background:radial-gradient(circle,rgba(34,211,238,.18),transparent 62%)}
+  .hero::after{content:"";position:absolute;z-index:-1;inset:0;background-image:radial-gradient(rgba(231,237,243,.07) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%)}
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--accent);background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.28);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+  .eyebrow svg{width:16px;height:16px}
+  .hero h1{font-family:var(--display);font-size:clamp(58px,9.5vw,112px);line-height:.92;letter-spacing:.005em}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .lead{font-size:clamp(17px,2vw,20px);color:var(--muted);margin:24px 0 32px;max-width:540px}
+  .lead b{color:var(--text);font-weight:600}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap}
+  @media(max-width:480px){.hero-cta .btn{flex:1 1 0;padding:0 14px;font-size:16px;white-space:nowrap}}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-size:15px;color:var(--muted)}
+  .trust div{display:flex;align-items:center;gap:8px}
+  .trust svg{width:18px;height:18px;color:var(--accent)}
+
+  .ticket{position:relative;background:linear-gradient(180deg,var(--surface-2),var(--surface));border:1px solid var(--line);border-radius:22px;padding:30px 28px 26px;box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
+  .ticket::before{content:"";position:absolute;inset:-1px;border-radius:22px;padding:1px;background:linear-gradient(160deg,rgba(34,211,238,.7),transparent 40%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+  .ticket-label{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .ticket-price{display:flex;align-items:flex-start;gap:4px;font-family:var(--display);line-height:.85;margin:12px 0 6px}
+  .ticket-price .cur{font-size:40px;color:var(--accent);margin-top:6px}
+  .ticket-price .num{font-size:120px}
+  .ticket-sub{color:var(--muted);font-size:15px}
+  .ticket dl{margin:22px 0 24px;border-top:1px dashed var(--line)}
+  .ticket dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:15px}
+  .ticket dt{color:var(--muted);white-space:nowrap}
+  .ticket dd{font-weight:600;text-align:right}
+  .ticket .btn{width:100%}
+  @media(max-width:920px){.hero-grid{grid-template-columns:1fr;gap:44px}.hero{padding:52px 0 64px}.ticket{max-width:480px}}
+
+  /* ===== Sections ===== */
+  section{padding:96px 0}
+  @media(max-width:700px){section{padding:68px 0}}
+  .head{max-width:660px;margin-bottom:44px}
+  .kicker{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+  .kicker::before{content:"";width:28px;height:2px;background:currentColor}
+  .head h2,.h2{font-family:var(--display);font-size:clamp(42px,6vw,64px);letter-spacing:.01em}
+  .head p{color:var(--muted);margin-top:14px;font-size:18px}
+  .light{background:var(--paper);color:var(--paper-ink)}
+  .light .kicker{color:var(--accent-dark)}
+  .light .head p{color:var(--paper-muted)}
+
+  /* ===== Services ===== */
+  .menu{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .svc{display:flex;gap:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:border-color .2s}
+  .svc:hover{border-color:rgba(34,211,238,.45)}
+  .svc-icon{width:48px;height:48px;border-radius:12px;background:rgba(34,211,238,.1);color:var(--accent);display:grid;place-items:center}
+  .svc-icon svg{width:24px;height:24px}
+  .svc-body{flex:1;min-width:0}
+  .svc-top{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .svc h3{font-size:20px;font-weight:700;line-height:1.25}
+  .price{font-family:var(--display);font-size:30px;line-height:1;color:var(--accent);white-space:nowrap}
+  .price small{font-family:var(--body);font-size:13px;font-weight:600;color:var(--muted);margin-right:4px;text-transform:uppercase;letter-spacing:.06em}
+  .price.quote{font-family:var(--body);font-size:14px;font-weight:700;color:var(--text);border:1px solid var(--line);padding:5px 10px;border-radius:999px}
+  .svc p{color:var(--muted);font-size:16px;margin-top:8px}
+  .tag{display:inline-block;margin-top:12px;font-size:13px;font-weight:600;color:var(--text);background:var(--surface-2);border:1px solid var(--line);padding:3px 10px;border-radius:6px}
+
+  .packages{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+  .pkg{position:relative;border-radius:var(--radius);padding:28px;border:1px solid var(--line);background:linear-gradient(150deg,#0f2a31 0%,var(--surface) 60%)}
+  .pkg.plus{border-color:rgba(34,211,238,.5)}
+  .pkg-badge{position:absolute;top:-12px;right:22px;background:var(--accent);color:var(--accent-ink);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+  .pkg h3{font-family:var(--display);font-size:40px;letter-spacing:.01em}
+  .pkg .formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 18px}
+  .pkg .formula span{font-size:15px;font-weight:600;background:rgba(231,237,243,.06);border:1px solid var(--line);padding:6px 12px;border-radius:8px}
+  .pkg .formula i{font-style:normal;color:var(--accent);font-weight:700}
+  .pkg-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .pkg-foot a{font-weight:700;color:var(--accent);display:inline-flex;align-items:center;gap:6px;min-height:44px}
+  .pkg-foot a:hover{color:var(--accent-hover)}
+  .pkg-foot a svg{width:18px;height:18px}
+
+  .extras{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px;padding:20px 22px;border:1px dashed var(--line);border-radius:var(--radius)}
+  .extras b{margin-right:6px}
+  .extras span{font-size:15px;background:var(--surface);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+  .note{color:var(--muted);font-size:15px;margin-top:16px;display:flex;gap:10px}
+  .note svg{width:18px;height:18px;color:var(--accent);margin-top:3px}
+  @media(max-width:820px){.menu,.packages{grid-template-columns:1fr}}
+  @media(max-width:480px){.svc{flex-direction:column;gap:14px;padding:20px}.pkg{padding:24px 20px}}
+
+  /* ===== How it works ===== */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none}
+  .step{background:#fff;border:1px solid var(--paper-line);border-radius:var(--radius);padding:26px 22px}
+  .step-num{font-family:var(--display);font-size:52px;line-height:1;color:var(--accent-dark)}
+  .step h3{font-size:19px;font-weight:700;margin:10px 0 6px;line-height:1.25}
+  .step p{color:var(--paper-muted);font-size:16px}
+  .needs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+  .need{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--paper-line);border-radius:var(--radius);padding:20px}
+  .need svg{width:24px;height:24px;color:var(--accent-dark);margin-top:2px}
+  .need b{display:block;font-size:16px}
+  .need span{color:var(--paper-muted);font-size:15px}
+  @media(max-width:960px){.steps{grid-template-columns:1fr 1fr}.needs{grid-template-columns:1fr}}
+  @media(max-width:540px){.steps{grid-template-columns:1fr}}
+
+  /* ===== About ===== */
+  .about{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+  .about p{color:var(--muted);margin-top:16px;font-size:18px;max-width:560px}
+  .about p b{color:var(--text);font-weight:600}
+  .follow{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .follow .btn{font-size:16px}
+  .area-card{position:relative;background:linear-gradient(160deg,#0f2a31,var(--surface) 60%);border:1px solid var(--line);border-radius:22px;padding:32px 28px}
+  .area-card::before{content:"";position:absolute;inset:-1px;border-radius:22px;padding:1px;background:linear-gradient(160deg,rgba(34,211,238,.6),transparent 45%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+  .areas-title{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text)}
+  .areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;list-style:none}
+  .areas li{display:inline-flex;align-items:center;gap:6px;font-size:15px;border:1px solid var(--line);background:var(--surface);padding:7px 13px;border-radius:999px}
+  .areas li svg{width:14px;height:14px;color:var(--accent)}
+  .about .areas-note{font-size:15px;margin-top:18px}
+  @media(max-width:880px){.about{grid-template-columns:1fr;gap:36px}}
+  @media(max-width:480px){.area-card{padding:26px 20px}.follow .btn{flex:1 1 auto}}
+
+  /* ===== FAQ ===== */
+  .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+  .faq-aside p{color:var(--paper-muted);margin-top:14px;font-size:18px}
+  .faq-aside a{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-weight:700;color:var(--accent-dark);min-height:44px}
+  .faq-aside a:hover{text-decoration:underline}
+  .faq-aside a svg{width:20px;height:20px}
+  details{border-bottom:1px solid var(--paper-line)}
+  details:first-child{border-top:1px solid var(--paper-line)}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-weight:700;font-size:18px;min-height:44px}
+  summary::-webkit-details-marker{display:none}
+  summary .pm{position:relative;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--paper-line);flex-shrink:0;transition:background-color .2s,border-color .2s}
+  summary .pm::before,summary .pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--accent-dark);transform:translate(-50%,-50%);transition:transform .2s}
+  summary .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+  details[open] summary .pm{background:var(--accent-dark);border-color:var(--accent-dark)}
+  details[open] summary .pm::before,details[open] summary .pm::after{background:#fff}
+  details[open] summary .pm::after{transform:translate(-50%,-50%) rotate(0)}
+  summary:hover{color:var(--accent-dark)}
+  details p{color:var(--paper-muted);padding:0 48px 22px 0;font-size:17px}
+  @media(max-width:880px){.faq-grid{grid-template-columns:1fr;gap:28px}details p{padding-right:0}}
+
+  /* ===== Booking ===== */
+  .book{position:relative;overflow:hidden;border-radius:26px;border:1px solid var(--line);background:linear-gradient(135deg,#0d2a31,#111a24 55%);padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;isolation:isolate}
+  .book::after{content:"";position:absolute;z-index:-1;right:-160px;bottom:-200px;width:520px;height:520px;background:radial-gradient(circle,rgba(34,211,238,.22),transparent 60%)}
+  .book p{color:var(--muted);margin-top:16px;font-size:18px;max-width:520px}
+  .text-tip{margin-top:22px;background:rgba(10,14,19,.5);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:15px;color:var(--muted)}
+  .text-tip b{color:var(--text);display:block;margin-bottom:4px}
+  .contact{display:grid;gap:12px}
+  .contact a{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:14px;background:rgba(231,237,243,.04);border:1px solid var(--line);transition:border-color .2s,background-color .2s}
+  .contact a:hover{border-color:var(--accent)}
+  .contact a.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+  .contact a.primary:hover{background:var(--accent-hover)}
+  .contact .ci{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(34,211,238,.12);color:var(--accent)}
+  .contact a.primary .ci{background:rgba(4,34,42,.12);color:var(--accent-ink)}
+  .contact .ci svg{width:22px;height:22px}
+  .contact span{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+  .contact small{font-size:13px;font-weight:600;opacity:.8}
+  .contact b{font-size:17px;overflow-wrap:anywhere}
+  .pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .pay span{font-size:13px;font-weight:600;color:var(--muted);border:1px solid var(--line);padding:4px 10px;border-radius:6px}
+  @media(max-width:880px){.book{grid-template-columns:1fr;padding:36px 22px;gap:30px}}
+
+  /* ===== Footer ===== */
+  footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+  .social{display:flex;gap:10px}
+  .social a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:12px;color:var(--text);transition:border-color .2s,color .2s}
+  .social a:hover{border-color:var(--accent);color:var(--accent)}
+  .social svg{width:20px;height:20px}
+
+  /* ===== Mobile sticky booking bar ===== */
+  .sticky-book{display:none}
+  @media(max-width:760px){
+    .sticky-book{display:flex;gap:10px;position:fixed;z-index:var(--z-sticky);left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:8px;background:rgba(17,23,31,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+    .sticky-book .btn{flex:1;min-height:52px}
+    .sticky-book .call{flex:0 0 52px;padding:0;border:1.5px solid var(--line);color:var(--text)}
+    footer{padding-bottom:120px}
+  }
+
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+
+<!-- Reusable SVG icons (Lucide-style, 24x24, stroke) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7 17.7 10.8a7 7 0 1 1-11.4 0z"/></symbol>
+    <symbol id="i-seat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h6a2 2 0 0 1 2 2l1 9H8L5 5a2 2 0 0 1 2-2z"/><path d="M8 14h11a2 2 0 0 1 2 2v1a2 2 0 0 1-2 2H8"/><path d="M9 19v2M18 19v2"/></symbol>
+    <symbol id="i-shine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-rain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16.6A5 5 0 0 0 18 7h-1.3A8 8 0 1 0 4 15.3"/><path d="M8 19v2M8 13v2M16 19v2M16 13v2M12 21v2M12 15v2"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8z"/></symbol>
+    <symbol id="i-tap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c-4 0-6-2-6-6v-3M4 13h16v-1a8 8 0 0 0-16 0z"/><path d="M12 4V2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.7a2.9 2.9 0 1 1-2-2.7V9.5a6.3 6.3 0 1 0 5.4 6.2V8.8a8.2 8.2 0 0 0 4.8 1.5V6.9l-1-.2z"/></symbol>
+  </defs>
+</svg>
+
+<div class="preview-bar" role="note"><span aria-hidden="true"></span>Website preview built for ELD Mobile Detailing</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="ELD Mobile Detailing, back to top">
+      <span class="logo-mark" aria-hidden="true">ELD</span>
+      <span class="logo-text"><b>Every Little Detail</b><small>Mobile Detailing</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="sms:+14078402456" class="btn btn-primary"><svg aria-hidden="true"><use href="#i-msg"/></svg><span>Text to book</span><span class="sr-only"> (407-840-2456)</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><svg aria-hidden="true"><use href="#i-pin"/></svg>Mobile detailing · Seminole County, FL</span>
+        <h1 id="hero-title">Showroom clean.<br><em>In your driveway.</em></h1>
+        <p class="lead">Interior and exterior detailing that comes to you. <b>No rushing, no skipped steps.</b> Just a car you actually want to get into again.</p>
+        <div class="hero-cta">
+          <a href="sms:+14078402456" class="btn btn-primary"><svg aria-hidden="true"><use href="#i-msg"/></svg>Text to book</a>
+          <a href="#services" class="btn btn-ghost">Services &amp; prices</a>
+        </div>
+        <div class="trust">
+          <div><svg aria-hidden="true"><use href="#i-check"/></svg>No cancellation fee</div>
+          <div><svg aria-hidden="true"><use href="#i-check"/></svg>Free reschedule if it rains</div>
+          <div><svg aria-hidden="true"><use href="#i-check"/></svg>Price agreed before work starts</div>
+        </div>
+      </div>
+
+      <aside class="ticket" aria-label="Starting price">
+        <div class="ticket-label">Details start at</div>
+        <div class="ticket-price" aria-label="70 dollars"><span class="cur">$</span><span class="num">70</span></div>
+        <div class="ticket-sub">Basic Wash or Standard Interior Detail</div>
+        <dl>
+          <div><dt>Exterior</dt><dd>About 1 hour</dd></div>
+          <div><dt>Interior</dt><dd>1 to 1.5 hours</dd></div>
+          <div><dt>Where</dt><dd>At your home</dd></div>
+          <div><dt>Pay with</dt><dd>Zelle, Cash App, PayPal, cash, check</dd></div>
+        </dl>
+        <a href="sms:+14078402456" class="btn btn-primary"><svg aria-hidden="true"><use href="#i-msg"/></svg>Text 407-840-2456</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="head">
+        <div class="kicker">Services &amp; prices</div>
+        <h2 id="services-title">Pick the clean your car needs</h2>
+        <p>Not sure which one? Text a photo of your car and you'll get a recommendation.</p>
+      </div>
+
+      <div class="menu">
+        <article class="svc">
+          <div class="svc-icon"><svg aria-hidden="true"><use href="#i-drop"/></svg></div>
+          <div class="svc-body">
+            <div class="svc-top"><h3>Basic Wash</h3><div class="price"><small>from</small>$70</div></div>
+            <p>A careful exterior wash using a method designed to avoid putting new swirl marks in your paint.</p>
+            <span class="tag">About 1 hour</span>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="svc-icon"><svg aria-hidden="true"><use href="#i-seat"/></svg></div>
+          <div class="svc-body">
+            <div class="svc-top"><h3>Standard Interior Detail</h3><div class="price"><small>from</small>$70</div></div>
+            <p>A thorough clean of the cabin so it looks and feels fresh again.</p>
+            <span class="tag">1 to 1.5 hours</span>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="svc-icon"><svg aria-hidden="true"><use href="#i-shine"/></svg></div>
+          <div class="svc-body">
+            <div class="svc-top"><h3>Contact Wash &amp; Wax</h3><div class="price quote">Ask for a quote</div></div>
+            <p>A contact wash finished with carnauba wax for gloss and water beading.</p>
+            <span class="tag">4 to 6 weeks protection</span>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="svc-icon"><svg aria-hidden="true"><use href="#i-shield"/></svg></div>
+          <div class="svc-body">
+            <div class="svc-top"><h3>Paint Decontamination &amp; Sealant</h3><div class="price quote">Ask for a quote</div></div>
+            <p>Clay bar treatment to pull bonded contamination off the paint, then a ceramic sealant on top.</p>
+            <span class="tag">About 3 months protection</span>
+          </div>
+        </article>
+        <article class="svc" style="grid-column:1/-1">
+          <div class="svc-icon"><svg aria-hidden="true"><use href="#i-spark"/></svg></div>
+          <div class="svc-body">
+            <div class="svc-top"><h3>Interior Revival &amp; Reconditioning</h3><div class="price">$150</div></div>
+            <p>The deep reset for interiors that need more than a standard clean.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="packages">
+        <article class="pkg">
+          <h3>Full Detail</h3>
+          <div class="formula"><span>Contact Wash &amp; Wax</span><i aria-hidden="true">+</i><span>Standard Interior Detail</span></div>
+          <div class="pkg-foot">
+            <div class="price quote">Ask for a quote</div>
+            <a href="sms:+14078402456">Text for a price <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="pkg plus">
+          <span class="pkg-badge">Most complete</span>
+          <h3>Full Detail+</h3>
+          <div class="formula"><span>Interior Revival &amp; Reconditioning</span><i aria-hidden="true">+</i><span>Paint Decontamination &amp; Sealant</span></div>
+          <div class="pkg-foot">
+            <div class="price quote">Ask for a quote</div>
+            <a href="sms:+14078402456">Text for a price <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="extras">
+        <b>Add-ons:</b><span>Spot stain removal</span><span>Pet hair removal</span><span>Odor elimination</span>
+      </div>
+      <p class="note"><svg aria-hidden="true"><use href="#i-check"/></svg>Very dirty interiors can cost a bit more. Any extra charge is agreed with you before the work starts, never after.</p>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="light" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="head">
+        <div class="kicker">How it works</div>
+        <h2 id="how-title">Booked by text. Done where you park.</h2>
+        <p>Being home for a quick look before and after is best, but if you can't be there, it can be done over the phone.</p>
+      </div>
+      <ol class="steps">
+        <li class="step"><div class="step-num">01</div><h3>Send a text</h3><p>Tell Trent your car, your area and the service you want.</p></li>
+        <li class="step"><div class="step-num">02</div><h3>Agree on a time and price</h3><p>No cancellation fee, and rescheduling is free.</p></li>
+        <li class="step"><div class="step-num">03</div><h3>Trent comes to you</h3><p>Every step done properly. Interiors take 1 to 1.5 hours, exteriors about 1 hour.</p></li>
+        <li class="step"><div class="step-num">04</div><h3>Check it and pay</h3><p>Zelle, Cash App, PayPal, cash or check.</p></li>
+      </ol>
+      <div class="needs">
+        <div class="need"><svg aria-hidden="true"><use href="#i-tap"/></svg><div><b>A water hookup</b><span>An outdoor spigot at your home works.</span></div></div>
+        <div class="need"><svg aria-hidden="true"><use href="#i-plug"/></svg><div><b>A power outlet</b><span>Within reach of where the car is parked.</span></div></div>
+        <div class="need"><svg aria-hidden="true"><use href="#i-rain"/></svg><div><b>Raining?</b><span>Free reschedule. No fee, no hassle.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div>
+        <div class="kicker">About</div>
+        <h2 id="about-title" class="h2">Hi, I'm Trent.</h2>
+        <p>ELD started as a summer side business. More customers kept calling, and the work kept growing. Today I run it part time while studying at <b>Seminole State College</b>.</p>
+        <p>The name says it: <b>Every Little Detail.</b> No rushing and no skipped steps, whatever you drive.</p>
+        <div class="follow">
+          <a class="btn btn-ghost" href="https://www.instagram.com/eld_detailingfl/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>@eld_detailingfl</a>
+          <a class="btn btn-ghost" href="https://www.tiktok.com/@eld_detailing" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tiktok"/></svg>@eld_detailing</a>
+        </div>
+      </div>
+      <div class="area-card">
+        <div class="areas-title">Where I detail</div>
+        <ul class="areas" aria-label="Service areas">
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Winter Springs</li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Oviedo</li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Casselberry</li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Lake Mary</li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Longwood</li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Altamonte Springs</li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Sanford</li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Winter Park</li>
+        </ul>
+        <p class="areas-note">Mostly Seminole County, plus some Orange County cities. Not on the list? Text and ask.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="light" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div class="faq-aside">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title" class="h2">Good to know before you book</h2>
+        <p>Still have a question? Just ask by text.</p>
+        <a href="sms:+14078402456"><svg aria-hidden="true"><use href="#i-msg"/></svg>Text 407-840-2456</a>
+      </div>
+      <div>
+        <details open><summary>How long will my detail take?<span class="pm" aria-hidden="true"></span></summary><p>Interior services usually take an hour to an hour and a half. Exterior services take about an hour. Steps are never rushed or skipped.</p></details>
+        <details><summary>What if it rains?<span class="pm" aria-hidden="true"></span></summary><p>Your appointment gets rescheduled for free. There's never a cancellation or rescheduling fee.</p></details>
+        <details><summary>Do I need to provide water or electricity?<span class="pm" aria-hidden="true"></span></summary><p>Yes. Please have a water hookup and a power outlet available where the car is parked.</p></details>
+        <details><summary>Do I need to be home?<span class="pm" aria-hidden="true"></span></summary><p>It's preferred so we can look over the car together before and after. If you can't be there, the inspection can be done over the phone.</p></details>
+        <details><summary>What's the difference between wax and ceramic sealant?<span class="pm" aria-hidden="true"></span></summary><p>Carnauba wax adds gloss and water beading for about 4 to 6 weeks. The ceramic sealant (applied after a clay bar decontamination) lasts around 3 months.</p></details>
+        <details><summary>Will detailing remove scratches or swirl marks?<span class="pm" aria-hidden="true"></span></summary><p>No. Existing scratches and swirls aren't removed. The wash method is designed to avoid adding new ones.</p></details>
+        <details><summary>Can you get out stains, pet hair and odors?<span class="pm" aria-hidden="true"></span></summary><p>Yes. Spot stain removal, pet hair removal and odor elimination are available as extras.</p></details>
+        <details><summary>Why might the interior price go up?<span class="pm" aria-hidden="true"></span></summary><p>Very dirty vehicles take more time, so there can be an upcharge. It's always agreed with you before any work starts.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <div class="book">
+        <div>
+          <div class="kicker">Book a detail</div>
+          <h2 id="book-title" class="h2">Ready for a car that feels new again?</h2>
+          <p>Text is the fastest way to book. You'll get a reply with availability and a price before anything is set.</p>
+          <div class="text-tip"><b>What to include in your text</b>Your car, your city, the service you want, and a day that works for you.</div>
+        </div>
+        <div class="contact">
+          <a class="primary" href="sms:+14078402456"><span class="ci"><svg aria-hidden="true"><use href="#i-msg"/></svg></span><span><small>Text to book (fastest)</small><b>407-840-2456</b></span></a>
+          <a href="tel:+14078402456"><span class="ci"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Call</small><b>407-840-2456</b></span></a>
+          <a href="mailto:ooftrenton@gmail.com"><span class="ci"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span><small>Email</small><b>ooftrenton@gmail.com</b></span></a>
+          <div class="pay" aria-label="Payment methods"><span>Zelle</span><span>Cash App</span><span>PayPal</span><span>Cash</span><span>Check</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© ELD Mobile Detailing · Every Little Detail<br>Orlando &amp; Seminole County, FL</div>
+    <div class="social">
+      <a href="https://www.instagram.com/eld_detailingfl/" target="_blank" rel="noopener" aria-label="Instagram @eld_detailingfl"><svg aria-hidden="true"><use href="#i-insta"/></svg></a>
+      <a href="https://www.tiktok.com/@eld_detailing" target="_blank" rel="noopener" aria-label="TikTok @eld_detailing"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a>
+      <a href="tel:+14078402456" aria-label="Call 407-840-2456"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-book">
+  <a href="sms:+14078402456" class="btn btn-primary"><svg aria-hidden="true"><use href="#i-msg"/></svg>Text to book</a>
+  <a href="tel:+14078402456" class="btn call" aria-label="Call 407-840-2456"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+</div>
+
+</body>
+</html>
