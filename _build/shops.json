@@ -1678,5 +1678,295 @@
    ]
   ],
   "address": "2001 N Broadway Suite D, Knoxville, TN 37917"
+ },
+ {
+  "slug": "lash-therapy-by-julissa",
+  "name": "Lash Therapy by Julissa",
+  "short": "Lash Therapy",
+  "city": "Sugar Land",
+  "state": "TX",
+  "eyebrow": "Lash studio in Sugar Land, Texas",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Eyelash extensions in a private, one on one studio.",
+  "about": "Lash Therapy by Julissa is a private one on one studio on Southwest Fwy in Sugar Land, offering eyelash extensions and cosmetic teeth whitening at affordable prices. Clients love the clean space and the wide range of lash options.",
+  "about_title": "About the studio",
+  "rating": "5.0",
+  "reviews": "19",
+  "extra_rating": "",
+  "phone": "(832) 643-1942",
+  "booking": "https://lash-therapy-by-julissa.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Julissa"
+  ],
+  "services": [],
+  "services_note": "Classic, hybrid and volume lash extensions, fills and teeth whitening. See every service and price when you book.",
+  "quotes": [
+   "Wonderful service, clean environment great prices love Julissa",
+   "Her work speaks for itself and she is super friendly and easy to talk to!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "1 PM - 8 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "1 PM - 8 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 2 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "14905 Southwest Fwy Ste 218, Sugar Land, TX 77478",
+  "visit_title": "Hours and location",
+  "cta_title": "Ready for fresh lashes?"
+ },
+ {
+  "slug": "dream-nail-and-lash",
+  "name": "Dream Nail & Lash",
+  "short": "Dream",
+  "city": "Spring",
+  "state": "TX",
+  "eyebrow": "Nail and lash studio in Spring, Texas",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "The nail and lash place that feels like home.",
+  "about": "Dream Nail & Lash on Stuebner Airline Rd is a beauty boutique for eyelash extensions, manicures, pedicures, gel nail art and hard gel extensions. Simple, affordable and comfortable.",
+  "about_title": "About the studio",
+  "rating": "4.7",
+  "reviews": "41",
+  "extra_rating": "",
+  "phone": "(832) 559-1620",
+  "booking": "https://dream-nailandlash-springtx.square.site/s/appointments",
+  "booking_label": "Book an appointment",
+  "barbers": [],
+  "services": [],
+  "services_note": "Lash extensions with Chloey, manicures, pedicures, gel art and waxing. See every service and price when you book.",
+  "quotes": [
+   "The atmosphere, the employees, sweet personalities.",
+   "Wonderful service by awesome people."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "16150 Stuebner Airline Rd Ste B, Spring, TX 77379",
+  "cta_title": "Ready for fresh nails or lashes?"
+ },
+ {
+  "slug": "murphys-barber-company",
+  "name": "Murphy's Barber Company",
+  "short": "Murphy's",
+  "city": "Mansfield",
+  "state": "OH",
+  "eyebrow": "Barbershop on W Main St, Mansfield, Ohio",
+  "tagline": "Classic cuts, fresh fades. Walk-ins welcome.",
+  "about": "Murphy's Barber Company offers classic cuts, fresh fades, hot towel shaves and beard trims: old school barber service at a modern pace.",
+  "rating": "5.0",
+  "reviews": "19",
+  "extra_rating": "",
+  "phone": "(419) 884-0013",
+  "booking": "https://murphys-barber-company-llc.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [],
+  "services": [],
+  "services_note": "Cuts, fades, hot towel shaves and beard trims. See every service and price when you book.",
+  "quotes": [
+   "Just an all around great atmosphere and the best haircut I have ever received!",
+   "Everyone was so friendly and there was an incredible vibe to the place."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "Closed"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 4 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "21 W Main St, Mansfield, OH 44904"
+ },
+ {
+  "slug": "salty-dog-spaw",
+  "name": "The Salty Dog Spaw",
+  "short": "Salty Dog",
+  "city": "Heathsville",
+  "state": "VA",
+  "eyebrow": "Dog grooming in Heathsville, Virginia",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Luxury dog grooming in the Northern Neck.",
+  "about": "The Salty Dog Spaw is a luxury dog grooming salon on Northumberland Hwy in Heathsville. Owners like the easy scheduling, the range of grooming options and the fair prices.",
+  "about_title": "About us",
+  "rating": "4.6",
+  "reviews": "34",
+  "extra_rating": "",
+  "phone": "(804) 220-2222",
+  "booking": "https://thesaltydogspaw.square.site/s/appointments",
+  "booking_label": "Book a groom",
+  "barbers": [],
+  "services": [],
+  "services_note": "Full grooms, baths and nail trims. See every service and price when you book.",
+  "quotes": [
+   "Easy scheduling, lots of grooming options, and affordable prices.",
+   "The prices are very reasonable when compared to other groomers in the area."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 5:30 PM"
+   ],
+   [
+    "Tuesday",
+    "9:30 AM - 5:30 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 5:30 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 5:30 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 5:30 PM"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "14824 Northumberland Hwy, Heathsville, VA 22473",
+  "cta_title": "Ready for a fresh groom?"
+ },
+ {
+  "slug": "nails-by-tracy",
+  "name": "Nails By Tracy",
+  "short": "Nails By Tracy",
+  "city": "Spanish Fort",
+  "state": "AL",
+  "eyebrow": "Nail studio in Spanish Fort, Alabama",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Relaxing nail care in a private studio.",
+  "about": "Nails By Tracy is a private studio in Sola Salons, Suite 15, on Eastern Shore Blvd in Spanish Fort. Book online or call or text, seven days a week.",
+  "about_title": "About the studio",
+  "rating": "5.0",
+  "reviews": "65",
+  "extra_rating": "",
+  "phone": "(832) 418-6693",
+  "booking": "https://nails-by-tracy.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Tracy"
+  ],
+  "services": [],
+  "services_note": "Hybrid gel, manicures and gel pedicures. See every service and price when you book.",
+  "quotes": [
+   "I love my nails, but mostly I loved the good and relaxing service I received."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8:30 AM - 8 PM"
+   ],
+   [
+    "Tuesday",
+    "8:30 AM - 8 PM"
+   ],
+   [
+    "Wednesday",
+    "8:30 AM - 8 PM"
+   ],
+   [
+    "Thursday",
+    "8:30 AM - 8 PM"
+   ],
+   [
+    "Friday",
+    "8:30 AM - 8 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Sunday",
+    "8:30 AM - 8 PM"
+   ]
+  ],
+  "address": "10200 Eastern Shore Blvd Ste 300 #15, Spanish Fort, AL 36527",
+  "cta_title": "Ready for fresh nails?"
  }
 ]
