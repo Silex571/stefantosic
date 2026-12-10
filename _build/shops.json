@@ -1968,5 +1968,438 @@
   ],
   "address": "10200 Eastern Shore Blvd Ste 300 #15, Spanish Fort, AL 36527",
   "cta_title": "Ready for fresh nails?"
+ },
+ {
+  "slug": "lash-alchemy",
+  "name": "Lash Alchemy",
+  "short": "Lash Alchemy",
+  "city": "Tempe",
+  "state": "AZ",
+  "eyebrow": "Lash and brow studio in Tempe, Arizona",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Lash extensions with great retention, done with care.",
+  "about": "Lash Alchemy is a lash and brow studio at 2525 S Rural Rd in Tempe. Classic, hybrid, volume and wet set lashes, fills, and waxing. Book online in a minute.",
+  "about_title": "About the studio",
+  "rating": "5.0",
+  "reviews": "15",
+  "extra_rating": "",
+  "phone": "(602) 422-6558",
+  "booking": "https://lash-alchemy-101755.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Maria"
+  ],
+  "services": [
+   [
+    "Classic Full Set",
+    "Soft, natural everyday look",
+    "$110"
+   ],
+   [
+    "Hybrid Full Set",
+    "Classic lashes blended with volume fans",
+    "$150"
+   ],
+   [
+    "Volume Full Set",
+    "Fuller, fluffier lashes with handmade fans",
+    "$170"
+   ],
+   [
+    "Wet Set Full Set",
+    "Wispy, textured wet mascara look",
+    "$130"
+   ],
+   [
+    "Classic Regular Fill",
+    "Within 2 to 3 weeks",
+    "$70"
+   ],
+   [
+    "Eyelash Removal",
+    "Gentle, safe removal",
+    "$30"
+   ]
+  ],
+  "services_note": "See every service and price when you book.",
+  "quotes": [
+   "I have loved my lashes every single time!",
+   "Maria is truly such an incredible lash tech!",
+   "I have been seeing Maria for about 3 years now, love her work and her suggestions!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 4 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 12 PM"
+   ],
+   [
+    "Wednesday",
+    "Closed"
+   ],
+   [
+    "Thursday",
+    "1 PM - 6 PM"
+   ],
+   [
+    "Friday",
+    "10:30 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "2525 S Rural Rd Ste 6S, Tempe, AZ 85282",
+  "cta_title": "Ready for fresh lashes?"
+ },
+ {
+  "slug": "fellowship-barbershop",
+  "name": "Fellowship Barbershop",
+  "short": "Fellowship",
+  "city": "Indianapolis",
+  "state": "IN",
+  "eyebrow": "Barbershop in Indianapolis, Indiana",
+  "tagline": "An exceptional cut for a great price.",
+  "about": "Fellowship Barbershop is Nate's private room at 711 S East St in Indianapolis. Enter through the south entrance, go up the stairs, turn left, last door on the right. Monday to Thursday, 9 AM to 5 PM. Cash only.",
+  "rating": "5.0",
+  "reviews": "21",
+  "extra_rating": "",
+  "phone": "(317) 518-6564",
+  "booking": "https://fellowship-barber.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Nate"
+  ],
+  "services": [],
+  "services_note": "Haircuts and beard trims. Cash only. Pick your time online.",
+  "quotes": [
+   "He offers an exceptional cut for a great price.",
+   "Nate is one of the best in the business.",
+   "No need to keep jumping from barber to barber."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "Closed"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "711 S East St, Indianapolis, IN 46225"
+ },
+ {
+  "slug": "copper-and-ash-barbershop",
+  "name": "The Barbershop at Copper and Ash",
+  "short": "Copper and Ash",
+  "city": "Lizton",
+  "state": "IN",
+  "eyebrow": "Classic barbershop in Lizton, Indiana",
+  "tagline": "A classic barbershop with a relaxed, friendly feel.",
+  "about": "The Barbershop at Copper and Ash is a classic barbershop at 503 S State St in Lizton. Haircuts for men and kids, and straight razor shaves. Book online or call.",
+  "rating": "5.0",
+  "reviews": "39",
+  "extra_rating": "",
+  "phone": "(317) 480-2596",
+  "booking": "https://the-barbershop-at-copper-and-ash.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Wade"
+  ],
+  "services": [],
+  "services_note": "Haircuts, kids cuts and straight razor shaves. See every service and price when you book.",
+  "quotes": [
+   "Best place to get your haircut, hands down.",
+   "Great prices, friendly environment.",
+   "Great atmosphere, relaxed, clean, and well decorated."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 1:30 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "503 S State St, Lizton, IN 46149"
+ },
+ {
+  "slug": "little-ladys-pet-grooming",
+  "name": "Little Lady's Pet Grooming",
+  "short": "Little Lady's",
+  "city": "Panama City",
+  "state": "FL",
+  "eyebrow": "Dog and cat grooming in Panama City, Florida",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Patient, careful grooming by a groomer with 17+ years of experience.",
+  "about": "Jennifer Waters has been grooming for over 17 years and now runs her own shop on Smith Road in the Bayou George area. Baths, haircuts, nail trims, cat grooming and pet massage.",
+  "about_title": "About Jennifer",
+  "rating": "5.0",
+  "reviews": "87",
+  "extra_rating": "",
+  "phone": "(850) 832-6843",
+  "booking": "https://booking.moego.pet/ol/LittleLadysPetGroomingLLC/book",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Jennifer"
+  ],
+  "services": [
+   [
+    "Small dog bath",
+    "1-20 lbs. Nails, teeth, ears and glands included",
+    "$40+"
+   ],
+   [
+    "Medium dog bath",
+    "21-50 lbs",
+    "$60+"
+   ],
+   [
+    "Large dog bath",
+    "51-90 lbs",
+    "$75+"
+   ],
+   [
+    "Small dog haircut",
+    "1-20 lbs. Everything in the bath plus the cut",
+    "$60+"
+   ],
+   [
+    "Medium dog haircut",
+    "21-50 lbs",
+    "$80+"
+   ],
+   [
+    "Large dog haircut",
+    "51-90 lbs",
+    "$120+"
+   ],
+   [
+    "Cat bath",
+    "Bath, ears and nails",
+    "$75"
+   ],
+   [
+    "Nail trim",
+    "Clip",
+    "$15"
+   ],
+   [
+    "Massage therapy",
+    "Helps stiff joints and older pets",
+    "$60"
+   ]
+  ],
+  "services_note": "Prices are estimates and can change with coat condition.",
+  "quotes": [
+   "This is the place to bring your dogs for grooming.",
+   "Jennifer is patient! And she really listens to what I want.",
+   "She’s fast, reliable, affordable and does a spectacular job!"
+  ],
+  "hours": [],
+  "address": "6625 Smith Rd, Panama City, FL 32404",
+  "cta_title": "Ready for a fresh groom?",
+  "visit_title": "Location"
+ },
+ {
+  "slug": "whos-next-barbershop",
+  "name": "Who's Next Barbershop",
+  "short": "Who's Next",
+  "city": "Little Elm",
+  "state": "TX",
+  "eyebrow": "Barbershop in Little Elm, Texas",
+  "tagline": "Clean fades, sharp lines, family atmosphere.",
+  "about": "Who's Next is a local barbershop in the Frisco and Little Elm area, built on passion and family. Multi-cultural and inspired by the 717 legacy. We take pride in every client that walks through our doors.",
+  "rating": "5.0",
+  "reviews": "63",
+  "extra_rating": "",
+  "phone": "(469) 237-9094",
+  "booking": "",
+  "booking_label": "",
+  "barbers": [],
+  "services": [
+   [
+    "Men's Haircut",
+    "",
+    "$35-$40"
+   ],
+   [
+    "Haircut / Beard Trim",
+    "",
+    "$40-$50"
+   ],
+   [
+    "Kid's Haircut",
+    "12 and under",
+    "$25-$30"
+   ],
+   [
+    "Haircut / Shave",
+    "",
+    "$50"
+   ],
+   [
+    "Golden Ager",
+    "65+",
+    "$25"
+   ],
+   [
+    "Beard Trim",
+    "",
+    "$15"
+   ],
+   [
+    "Line Up",
+    "",
+    "$15"
+   ]
+  ],
+  "services_note": "Prices vary per barber.",
+  "quotes": [
+   "The fades are clean, the lines are sharp, and the customer service is top-notch.",
+   "Super cool guys for an amazing service and great price.",
+   "Great little find. The barbers are nice also."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "2601 Little Elm Pkwy Ste 402, Little Elm, TX 75068"
+ },
+ {
+  "slug": "debonair-u",
+  "name": "Debonair U",
+  "short": "Debonair U",
+  "city": "Hutto",
+  "state": "TX",
+  "eyebrow": "Barber suites in Hutto, Texas",
+  "tagline": "Dare to be Debonair.",
+  "about": "Debonair U is Hutto's destination for luxury cuts, fades and grooming at 107 Taylor St. Precision, style and a relaxed atmosphere, with head massages and a welcoming shop.",
+  "rating": "5.0",
+  "reviews": "31",
+  "extra_rating": "",
+  "phone": "(512) 889-3889",
+  "booking": "https://book.squareup.com/appointments/qzzuusdvhijl96/location/EM32ES4YX8RDF/services",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Will"
+  ],
+  "services": [],
+  "services_note": "Cuts, fades, lineups and grooming. See every service and price when you book.",
+  "quotes": [
+   "The service and atmosphere are always top tier.",
+   "Highly recommend this barbershop to anyone in the Hutto area.",
+   "Just got a fresh cut from Will in Hutto."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "Closed"
+   ],
+   [
+    "Thursday",
+    "9:30 AM - 6:30 PM"
+   ],
+   [
+    "Friday",
+    "9:30 AM - 6:30 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 4 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "107 Taylor St Ste A, Hutto, TX 78634"
  }
 ]
