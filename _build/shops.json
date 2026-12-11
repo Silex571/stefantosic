@@ -2401,5 +2401,213 @@
    ]
   ],
   "address": "107 Taylor St Ste A, Hutto, TX 78634"
+ },
+ {
+  "slug": "flawless-lashes-by-chels",
+  "name": "Flawless Lashes by Chels",
+  "short": "Flawless Lashes",
+  "city": "Cincinnati",
+  "state": "OH",
+  "eyebrow": "Lash and wax studio in Eastgate, Cincinnati",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Lash extensions, lifts and waxing by an esthetician who loves what she does.",
+  "about": "Chelsea is a licensed esthetician in the Eastgate area of Cincinnati. Lashing is her first love and waxing her second: classic, hybrid and volume sets, fills, lash lifts, tints and full body waxing at 778 Cincinnati-Batavia Pike.",
+  "about_title": "About Chelsea",
+  "rating": "5.0",
+  "reviews": "21",
+  "extra_rating": "",
+  "phone": "(513) 635-8703",
+  "booking": "https://flawless-lashes-by-chels.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Chelsea"
+  ],
+  "services": [
+   [
+    "Full Set of Lash Extensions",
+    "Classic, hybrid or volume",
+    "$155"
+   ],
+   [
+    "Mega Volume Full Set",
+    "Bold, full and still lightweight",
+    "$200"
+   ],
+   [
+    "2 Week Fill In",
+    "Keep your set looking fresh",
+    "$75"
+   ],
+   [
+    "3 Week Fill In",
+    "For lashes at three weeks",
+    "$80"
+   ],
+   [
+    "Lash Lift and Tint",
+    "Curl and color for your natural lashes",
+    "$85"
+   ],
+   [
+    "Brow Wax",
+    "Clean, defined brows",
+    "$20"
+   ]
+  ],
+  "services_note": "See every service and price when you book.",
+  "quotes": [
+   "Love my lashes!",
+   "Chels makes you feel welcomed & comfortable",
+   "She made me feel like I was welcome and that she knew me for a long time."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "10 AM - 2 PM"
+   ],
+   [
+    "Tuesday",
+    "9:30 AM - 2:30 PM"
+   ],
+   [
+    "Wednesday",
+    "9:30 AM - 2:30 PM"
+   ],
+   [
+    "Thursday",
+    "9:30 AM - 2:30 PM, 4:30 PM - 9 PM"
+   ],
+   [
+    "Friday",
+    "9:30 AM - 2:30 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "778 Cincinnati-Batavia Pike, Cincinnati, OH 45245",
+  "cta_title": "Ready for fresh lashes?"
+ },
+ {
+  "slug": "carolina-barber-shop",
+  "name": "Carolina Barber Shop",
+  "short": "Carolina Barber Shop",
+  "city": "Columbia",
+  "state": "SC",
+  "eyebrow": "Columbia's classic barber shop since 1937",
+  "tagline": "Straight razors, hot lather and classic cuts since 1937.",
+  "about": "Carolina Barber Shop has been Columbia's true classic barber shop since 1937. After 87 years in Five Points, the shop now sits at 1332 Main Street inside the Arcade Building. Walk in or book ahead, you decide.",
+  "rating": "4.8",
+  "reviews": "122",
+  "extra_rating": "",
+  "phone": "(803) 799-3851",
+  "booking": "https://squareup.com/appointments/book/L94MHW8GAVS3R",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Rick",
+   "Cameron",
+   "Jasmin"
+  ],
+  "services": [],
+  "services_note": "Haircuts, fades and straight razor shaves with hot lather. See every service and price when you book.",
+  "quotes": [
+   "Longtime great Columbia barbershop with a great new location on main street.",
+   "Super fair price, talented staff, comfortable atmosphere.",
+   "The shop is clean, staff is friendly, and I’ve always been beyond satisfied!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "1332 Main St Suite 110, Columbia, SC 29201"
+ },
+ {
+  "slug": "worldstyle-barbershop",
+  "name": "Worldstyle Barbershop",
+  "short": "Worldstyle",
+  "city": "Charlotte",
+  "state": "NC",
+  "eyebrow": "Barbershop on South Tryon in Charlotte",
+  "tagline": "Fresh, crisp and clean cuts, with a wash, warm towel and massage.",
+  "about": "Worldstyle Barbershop is at 11112 South Tryon Street in Charlotte. Fades, beard work and kids cuts, open seven days a week, with a wash, a warm towel and a relaxing massage to finish.",
+  "rating": "5.0",
+  "reviews": "22",
+  "extra_rating": "",
+  "phone": "(704) 264-9439",
+  "booking": "https://worldstylesbarbershop38.booksy.com/",
+  "booking_label": "Book on Booksy",
+  "barbers": [
+   "Zacarias"
+  ],
+  "services": [],
+  "services_note": "Haircuts, fades, beard trims and kids cuts. See every service and price when you book.",
+  "quotes": [
+   "Really great haircut and service.",
+   "The place was clean and welcoming.",
+   "Exceptional is an understatement. It’s phenomenal!!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8 AM - 7 PM"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 8 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 8 PM"
+   ],
+   [
+    "Sunday",
+    "9 AM - 5 PM"
+   ]
+  ],
+  "address": "11112 S Tryon St Suite C, Charlotte, NC 28273"
  }
 ]
