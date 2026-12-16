@@ -2609,5 +2609,230 @@
    ]
   ],
   "address": "11112 S Tryon St Suite C, Charlotte, NC 28273"
+ },
+ {
+  "slug": "size-matters-dog-grooming",
+  "name": "Size Matters Dog Grooming",
+  "short": "Size Matters",
+  "city": "Beavercreek",
+  "state": "OH",
+  "eyebrow": "All-breed dog grooming in Beavercreek, Ohio",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "One-on-one grooming for big dogs, reactive dogs, seniors and cats too.",
+  "about": "Size Matters Dog Grooming is a safety certified, all-breed grooming studio in the Beaver Valley Shopping Mall. Every pet gets one-on-one, customized care, with special attention for large breeds, reactive dogs and senior comfort grooms. Cats are welcome too.",
+  "about_title": "About Size Matters",
+  "rating": "4.6",
+  "reviews": "95",
+  "extra_rating": "4.9 on Facebook",
+  "phone": "(937) 306-8091",
+  "booking": "https://sizemattersdoggrooming.square.site/",
+  "booking_label": "Request an appointment",
+  "barbers": [
+   "Large breeds",
+   "Reactive dogs",
+   "Senior comfort grooms",
+   "Cats"
+  ],
+  "services": [],
+  "services_note": "Baths, full grooms, trims and nail trims for dogs of every size, plus express services. New clients need an up to date rabies vaccine. See every service and price when you book.",
+  "quotes": [
+   "Staff is amazing, trim, bath, and services are amazing, price is fair.",
+   "I would highly recommend this groomer to any of my friends or family!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 5:30 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 5:30 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "3289 Seajay Dr, Beavercreek, OH 45430",
+  "cta_title": "Ready for a fresh groom?",
+  "cta_sub": "Request a time online and the team will confirm by phone, text or email."
+ },
+ {
+  "slug": "cowboys-lawn-care",
+  "name": "Cowboy's Southeastern Lawn Care",
+  "short": "Cowboy's",
+  "city": "Fuquay-Varina",
+  "state": "NC",
+  "eyebrow": "Lawn care in Fuquay-Varina and the Triangle",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "Quality, affordable lawn care that keeps your yard healthy and sharp.",
+  "about": "Cowboy's Southeastern Lawn Care is a local lawn service based in Fuquay-Varina, serving homeowners and businesses across the Triangle area. Mowing, trimming and tree and bush work, with free estimates and clear communication until the job is done.",
+  "about_title": "About Cowboy's",
+  "rating": "5.0",
+  "reviews": "37",
+  "extra_rating": "",
+  "phone": "(919) 951-4555",
+  "booking": "mailto:CowboysSoutheasternLawnCare@gmail.com?subject=Free%20estimate",
+  "booking_label": "Get a free estimate",
+  "barbers": [],
+  "services": [],
+  "services_note": "Lawn mowing and care, plus tree and bush trimming for homes and businesses in the Triangle. Every job starts with a free estimate.",
+  "quotes": [
+   "His prices are unmatched as well for the service he provides.",
+   "Got us into his rotation quickly and still did great work, did not feel rushed.",
+   "Cowboy Lawn Care did a fantastic job trimming my trees and bushes!"
+  ],
+  "hours": [],
+  "address": "Serving Fuquay-Varina and the Triangle area, NC",
+  "directions": false,
+  "visit_title": "Service area",
+  "cta_title": "Want a yard you're proud of?",
+  "cta_sub": "Send a quick note or call for a free estimate."
+ },
+ {
+  "slug": "clean-cut-lawncare",
+  "name": "Clean Cut LawnCare & Landscaping",
+  "short": "Clean Cut",
+  "city": "Waterloo",
+  "state": "IL",
+  "eyebrow": "Lawn care and landscaping in Monroe County, Illinois",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "Mowing, landscaping and hardscapes, done with attention to every detail.",
+  "about": "Clean Cut LawnCare & Landscaping has served the Monroe County area since 2018. From weekly mowing to custom landscape installs, concrete and retaining walls, every project starts with a consultation and ends with a property you can be proud of.",
+  "about_title": "About Clean Cut",
+  "rating": "5.0",
+  "reviews": "22",
+  "extra_rating": "",
+  "phone": "(618) 340-4321",
+  "booking": "mailto:cleancutlawncare618@gmail.com?subject=Free%20quote",
+  "booking_label": "Get a free quote",
+  "barbers": [
+   "Mowing",
+   "Landscape installs",
+   "Concrete",
+   "Retaining walls",
+   "Snow and ice"
+  ],
+  "services": [],
+  "services_note": "Mowing, mulch, hedge and tree trimming, aeration, fertilizing and seeding, spring and fall cleanups, gutter cleaning, custom landscaping, AstroTurf, concrete, excavation and grading, retaining walls, irrigation, holiday lights and snow and ice management.",
+  "quotes": [],
+  "hours": [
+   [
+    "Monday",
+    "7 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "7 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "7 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "7 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "7 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 1 PM"
+   ],
+   [
+    "Sunday",
+    "By appointment"
+   ]
+  ],
+  "address": "Waterloo, Illinois, serving the Monroe County area",
+  "directions": false,
+  "visit_title": "Hours and service area",
+  "cta_title": "Ready to upgrade your yard?",
+  "cta_sub": "Send a quick note or call for a free quote."
+ },
+ {
+  "slug": "mariasues-cleaning",
+  "name": "MariaSue's Cleaning Services",
+  "short": "MariaSue's",
+  "city": "Philadelphia",
+  "state": "PA",
+  "eyebrow": "House cleaning in Philadelphia, Pennsylvania",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Come home to comfort, not chores.",
+  "about": "MariaSue's Cleaning Services is a women owned, BBB accredited house cleaning business led by Maria Ribeiro. With over 20 years in the cleaning industry, the team is responsible, punctual and attentive, for one-time deep cleans or regular visits.",
+  "about_title": "About MariaSue's",
+  "rating": "5.0",
+  "reviews": "86",
+  "extra_rating": "",
+  "phone": "(267) 242-2723",
+  "booking": "mailto:Mariasuescleaningservices@gmail.com?subject=Free%20quote",
+  "booking_label": "Get a free quote",
+  "barbers": [
+   "Women owned",
+   "BBB accredited",
+   "20+ years"
+  ],
+  "services": [],
+  "services_note": "Regular house cleaning and one-time deep cleans, room by room. Every job starts with a free quote.",
+  "quotes": [
+   "Every room was cleaned and treated with care.",
+   "I received such wonderful service from Mariasue and her staff",
+   "And they tie the cutest bows when they finish an area from towels and tissues!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "7 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "7 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "7 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "7 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "7 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "100 Red Lion Rd, Philadelphia, PA 19115",
+  "cta_title": "Ready for a spotless home?",
+  "cta_sub": "Send a quick note or call for a free quote."
  }
 ]
