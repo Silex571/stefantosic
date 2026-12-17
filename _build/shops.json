@@ -3354,5 +3354,137 @@
   "visit_title": "We come to you",
   "cta_title": "Ready for a clean car?",
   "cta_sub": "Book online, or call or text A.P. Mobile Detailing."
+ },
+ {
+  "slug": "rush-cleaning-services",
+  "name": "RUSH Cleaning Services",
+  "short": "RUSH",
+  "city": "Wilmington",
+  "state": "NC",
+  "eyebrow": "Home and commercial cleaning in Wilmington, North Carolina",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Top to bottom cleaning for homes, offices and move outs.",
+  "about": "RUSH Cleaning Services was started in 2019 by owner Terrell Rush, who began by cleaning schools and specializing in floor care. That same care and detail now goes into home and commercial cleaning, with a top to bottom method that maintains over 90 homes, offices and commercial spaces around Wilmington.",
+  "about_title": "About RUSH",
+  "rating": "4.9",
+  "reviews": "70",
+  "extra_rating": "",
+  "phone": "(910) 442-0868",
+  "booking": "mailto:rushservicesonline@gmail.com?subject=Cleaning%20quote",
+  "booking_label": "Ask for a quote",
+  "barbers": [
+   "Next day booking",
+   "Recurring or one time",
+   "Move in and move out",
+   "Since 2019"
+  ],
+  "services": [],
+  "services_note": "Standard home cleaning, deep cleans, move in and move out cleans, vacation rentals, offices, construction cleans, home organization and air purifying.",
+  "quotes": [
+   "RUSH cleaning services came by on a Thursday and accommodated to my schedule and left the residence spotless.",
+   "Their price is fair and the service is exceptional.",
+   "As someone who is very Type A about cleaning, I truly appreciate his attention to detail."
+  ],
+  "hours": [],
+  "address": "Serving Wilmington, North Carolina",
+  "directions": false,
+  "visit_title": "Where we clean",
+  "cta_title": "Ready for a spotless place?",
+  "cta_sub": "Call, text or email RUSH Cleaning Services for next day booking."
+ },
+ {
+  "slug": "up-street-food-truck",
+  "name": "Up Street Food Truck",
+  "short": "Up Street",
+  "city": "Durham",
+  "state": "NH",
+  "eyebrow": "Food truck in Durham, New Hampshire",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "New England comfort food with Portuguese influences.",
+  "about": "Up Street Food Truck was launched by partners Celine Costa and Scott Magnusson in August 2020. Menus change often to keep everything fresh, the seafood is sustainably caught from New England waters, and the truck travels to fairs, festivals and private events all over New Hampshire. Find it at Tideline Public House in Durham.",
+  "about_title": "About the truck",
+  "rating": "4.9",
+  "reviews": "41",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "https://upstreetfoodtruck.wixsite.com/upstreet/menu",
+  "booking_label": "See the menu",
+  "barbers": [
+   "Fresh local seafood",
+   "Tray catering",
+   "Fairs and private events",
+   "Women owned"
+  ],
+  "services": [],
+  "services_note": "Fish tacos, scallop tacos, fish and chips and more, on a menu that changes often. Tray catering for your next event.",
+  "quotes": [
+   "Best fish tacos ever.",
+   "The owners are extremely kind as well.",
+   "Not only is the food delectable, the staff is friendly and helpful!"
+  ],
+  "hours": [],
+  "address": "15 Newmarket Rd, Durham, NH 03824",
+  "visit_title": "Where to find us",
+  "cta_title": "Hungry yet?",
+  "cta_sub": "Check the menu, or email Up Street about tray catering for your event."
+ },
+ {
+  "slug": "abbys-barber-lounge",
+  "name": "Abby's Barber Lounge",
+  "short": "Abby's",
+  "city": "Louisville",
+  "state": "KY",
+  "eyebrow": "Barber lounge in Louisville, Kentucky",
+  "tagline": "Haircuts and shaves for adults and kids in a private suite.",
+  "about": "Abby's Barber Lounge is Abby's private suite inside My Salon Suites at Springhurst Town Center. Professional haircuts and shaves for adults and kids, one client at a time, in a calm and comfortable space.",
+  "rating": "5.0",
+  "reviews": "16",
+  "extra_rating": "",
+  "phone": "(502) 492-2953",
+  "booking": "https://abbys-barber-lounge.square.site/",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Abby"
+  ],
+  "services": [],
+  "services_note": "Haircuts and shaves for adults and kids. Pick your service and time online.",
+  "quotes": [
+   "Abby is absolutely amazing!",
+   "She does such a great job with my 7 year-old and is so patient and kind with kids.",
+   "She consistently does an amazing job with my hair"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "9:30 AM - 5:30 PM"
+   ],
+   [
+    "Wednesday",
+    "9:30 AM - 5:30 PM"
+   ],
+   [
+    "Thursday",
+    "9:30 AM - 5:30 PM"
+   ],
+   [
+    "Friday",
+    "9:30 AM - 5:30 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 2 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "3521 Springhurst Blvd, My Salon Suite 204, Louisville, KY 40241"
  }
 ]
