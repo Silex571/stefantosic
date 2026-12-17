@@ -3072,5 +3072,171 @@
   "visit_title": "Find the truck",
   "cta_title": "Hungry?",
   "cta_sub": "See the menu or call ahead."
+ },
+ {
+  "slug": "jl-wilson-handyman",
+  "name": "James Wilson Handyman",
+  "short": "JL Wilson",
+  "city": "Indianapolis",
+  "state": "IN",
+  "eyebrow": "Handyman services in Indianapolis and nearby towns",
+  "stripe": false,
+  "chip_icon": "&#10004;",
+  "tagline": "Your trusted home repair partner. We take care of your home like it's our own.",
+  "about": "For more than a decade, James Wilson and his crew (JL Wilson LLC) have helped homeowners in Indianapolis and surrounding communities with home repair, carpentry, painting and general handyman work. Locally owned, with free estimates and emergency service when something can't wait.",
+  "about_title": "Locally owned for over a decade",
+  "rating": "5.0",
+  "reviews": "41",
+  "extra_rating": "",
+  "phone": "(317) 832-2142",
+  "booking": "mailto:jlwllc23@gmail.com?subject=Free%20quote",
+  "booking_label": "Send your to-do list",
+  "barbers": [
+   "Plumbing repair",
+   "Electrical",
+   "Carpentry",
+   "Interior and exterior painting",
+   "Drywall repair",
+   "Pressure washing",
+   "Fixture installation",
+   "Emergency service"
+  ],
+  "services": [],
+  "services_note": "From a leaky faucet or an outlet to deck repair, drywall, painting and full home improvement projects. Send the list and get a free quote.",
+  "quotes": [
+   "James and crew are wonderful! Great work and reasonable prices.",
+   "Timely. Very responsive. Follows through. Trustworthy.",
+   "By far one of the best contractors we've worked with!"
+  ],
+  "hours": [],
+  "address": "Serving Indianapolis, Carmel, Fishers, Greenwood and Avon",
+  "directions": false,
+  "visit_title": "Service area",
+  "cta_title": "Got a to-do list?",
+  "cta_sub": "Call or text James for a free quote."
+ },
+ {
+  "slug": "tats-by-m",
+  "name": "Tats by M",
+  "short": "Tats by M",
+  "city": "Nehalem",
+  "state": "OR",
+  "eyebrow": "Tattoo artist in Nehalem, Oregon",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "An artist who creates tattoos. Freehand, abstract, fine line and ethereal work.",
+  "about": "Maisie has a lifelong background in many media, and skin became the canvas that keeps her curious. She specializes in freehand, abstract, fine line and ethereal work, and is all about a unique, non-traditional experience built on connecting with each client. Tats by M is a fully licensed, women-owned studio on the Oregon coast.",
+  "about_title": "The artist and philosophy",
+  "rating": "5.0",
+  "reviews": "37",
+  "extra_rating": "",
+  "phone": "(503) 338-8156",
+  "booking": "https://tatsbym.square.site/contact-us",
+  "booking_label": "How to book",
+  "barbers": [
+   "Freehand",
+   "Fine line",
+   "Abstract",
+   "Ethereal",
+   "Flash",
+   "Custom designs",
+   "Walk-ins when open",
+   "Free touchups on her work"
+  ],
+  "services": [
+   [
+    "Hourly rate",
+    "Includes design time for freehand",
+    "$125"
+   ],
+   [
+    "Tattoo minimum",
+    "Any tattoo",
+    "$80"
+   ],
+   [
+    "Flash",
+    "Pre-drawn designs",
+    "Per design"
+   ],
+   [
+    "Custom drawing fee",
+    "For a design made just for you",
+    "$100"
+   ],
+   [
+    "Deposit",
+    "Goes toward the final price",
+    "$50"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "Her lines are super clean and fine line.",
+   "Wonderful time and a gifted artist.",
+   "She has a light hand."
+  ],
+  "hours": [
+   [
+    "Tuesday",
+    "By appointment"
+   ],
+   [
+    "Friday",
+    "By appointment"
+   ],
+   [
+    "Saturday",
+    "By appointment"
+   ],
+   [
+    "Sun, Mon, Wed, Thu",
+    "Closed"
+   ]
+  ],
+  "address": "36315 N Hwy 101, Nehalem, OR 97131",
+  "visit_title": "Days and location",
+  "cta_title": "Have an idea?",
+  "cta_sub": "Call or text Maisie, or request a time online."
+ },
+ {
+  "slug": "flawless-pressure-washing",
+  "name": "Flawless Soft & Pressure Washing Plus",
+  "short": "Flawless",
+  "city": "Macon area",
+  "state": "GA",
+  "eyebrow": "Soft washing and pressure washing in Middle Georgia",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "Top-notch soft and pressure washing for your home or business.",
+  "about": "Flawless Soft & Pressure Washing Plus is run by Jay, who handles homes, driveways, roofs, gutters, churches and even motorhomes with real attention to detail. Clear communication, fair pricing and free estimates on every job.",
+  "about_title": "About Flawless",
+  "rating": "4.9",
+  "reviews": "16",
+  "extra_rating": "",
+  "phone": "(478) 297-9323",
+  "booking": "mailto:Flawlessplus008@gmail.com?subject=Free%20estimate",
+  "booking_label": "Get a free estimate",
+  "barbers": [
+   "House soft wash",
+   "Driveways",
+   "Roof cleaning",
+   "Gutter cleaning",
+   "RVs and motorhomes",
+   "Churches and businesses"
+  ],
+  "services": [],
+  "services_note": "Soft washing for siding and roofs, pressure washing for driveways and concrete, plus gutter cleaning, for homes and businesses. Every job starts with a free estimate.",
+  "quotes": [
+   "Very detailed house soft wash, roof and gutter cleaning!",
+   "After my house was power washed it looked like a brand new house.",
+   "Great communication, very fair pricing."
+  ],
+  "hours": [],
+  "address": "Serving Middle Georgia",
+  "directions": false,
+  "visit_title": "Service area",
+  "cta_title": "Ready for a flawless finish?",
+  "cta_sub": "Call, text or email Jay for a free estimate."
  }
 ]
