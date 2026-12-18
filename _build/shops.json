@@ -3486,5 +3486,93 @@
    ]
   ],
   "address": "3521 Springhurst Blvd, My Salon Suite 204, Louisville, KY 40241"
+ },
+ {
+  "slug": "winks-personal-training",
+  "name": "Winks Personal Training",
+  "short": "Winks",
+  "city": "Kenvil",
+  "state": "NJ",
+  "eyebrow": "Personal training in Kenvil, New Jersey",
+  "stripe": false,
+  "chip_icon": "&#9679;",
+  "tagline": "One on one strength training with Matt, in his own private studio.",
+  "about": "Matt trained clients for years at a large fitness chain before opening his own studio on North Dell Avenue in Kenvil. Sessions are one on one, built around your goals and your starting point, with a close eye on form so you get stronger without getting hurt.",
+  "about_title": "Meet Matt",
+  "rating": "5.0",
+  "reviews": "16",
+  "extra_rating": "",
+  "phone": "(908) 763-6540",
+  "booking": "https://winks-personal-training.square.site/",
+  "booking_label": "Book a session",
+  "barbers": [
+   "One on one training",
+   "Strength training",
+   "Custom plans",
+   "Focus on form"
+  ],
+  "services": [],
+  "services_note": "Personal training sessions in a private studio. Pick a time online or call Matt.",
+  "quotes": [
+   "Matt is great at gauging your starting point and moving you methodically towards your fitness goals.",
+   "In all the years I’ve trained with him, I’ve never hurt myself while working out.",
+   "Workouts are fun and tough."
+  ],
+  "hours": [],
+  "address": "80 N Dell Ave, Unit 18, Kenvil, NJ 07847",
+  "visit_title": "The studio",
+  "cta_title": "Ready to start?",
+  "cta_sub": "Book a session online or call Matt."
+ },
+ {
+  "slug": "alex-mobile-mechanic",
+  "name": "Alex Mobile Mechanic",
+  "short": "Alex",
+  "city": "Fort Lauderdale",
+  "state": "FL",
+  "eyebrow": "Mobile mechanic in Fort Lauderdale and Davie, Florida",
+  "stripe": false,
+  "chip_icon": "&#9881;",
+  "tagline": "Car repairs at your home or work, seven days a week.",
+  "about": "Alex comes to you with the tools to handle brakes, oil changes, coolant flushes, diagnostics and more, right where your car is parked. Customers keep coming back for the fair prices, quick work and the evening hours.",
+  "about_title": "Repairs where you are",
+  "rating": "4.8",
+  "reviews": "26",
+  "extra_rating": "",
+  "phone": "(786) 919-9914",
+  "booking": "https://alex-mobile-mechanic.square.site/",
+  "booking_label": "Book a repair",
+  "barbers": [
+   "Brakes",
+   "Oil changes",
+   "Coolant flush",
+   "Engine diagnostics",
+   "A/C repair",
+   "Batteries",
+   "Spark plugs",
+   "Suspension"
+  ],
+  "services": [],
+  "services_note": "Tell Alex what your car needs and pick a time online, or call for a quote.",
+  "quotes": [
+   "He is knowledgeable and works quickly but doesn’t cut any corners.",
+   "Alex came through in less than 30 minutes and got me all patched up.",
+   "he did everything that he promised to at a very, very fair price"
+  ],
+  "hours": [
+   [
+    "Monday - Saturday",
+    "9:00 AM - 9:00 PM"
+   ],
+   [
+    "Sunday",
+    "9:00 AM - 6:00 PM"
+   ]
+  ],
+  "address": "Serving Fort Lauderdale, Davie and nearby",
+  "directions": false,
+  "visit_title": "We come to you",
+  "cta_title": "Car trouble?",
+  "cta_sub": "Book online or call Alex for a quote."
  }
 ]
