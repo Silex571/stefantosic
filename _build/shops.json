@@ -3574,5 +3574,137 @@
   "visit_title": "We come to you",
   "cta_title": "Car trouble?",
   "cta_sub": "Book online or call Alex for a quote."
+ },
+ {
+  "slug": "unbroken-lawn-care",
+  "name": "Unbroken Lawn Care",
+  "short": "Unbroken",
+  "city": "Simpsonville",
+  "state": "SC",
+  "eyebrow": "Family owned lawn care in Simpsonville, South Carolina",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "Family owned lawn care from certified landscape professionals.",
+  "about": "Unbroken Lawn Care is run by the Compagna family in Simpsonville. Gabriel holds the Advanced South Carolina Certified Landscape Professional credential with Integrated Pest Management, and the team works with commercial grade equipment. You will know the people at your property by name. Military and public service discounts available.",
+  "about_title": "About the family",
+  "rating": "5.0",
+  "reviews": "32",
+  "extra_rating": "",
+  "phone": "(864) 894-1409",
+  "booking": "mailto:unbrokenlawncare@gmail.com?subject=Free%20quote",
+  "booking_label": "Get a free quote",
+  "barbers": [
+   "Mowing",
+   "Edging and trimming",
+   "Aeration",
+   "Seasonal prep",
+   "Landscaping",
+   "Rain gardens"
+  ],
+  "services": [],
+  "services_note": "Lawn care and landscaping for homes around Simpsonville. Gabriel comes to your property to talk through what your lawn needs, then sends a free quote.",
+  "quotes": [
+   "he was upfront about scheduling and flexible for both the weather conditions and my work schedule.",
+   "He’s incredibly knowledgeable about everything that grows outdoors and truly cares about what he does.",
+   "He takes very good care of our lawn and does everything on time to prepare for the season."
+  ],
+  "hours": [
+   [
+    "Monday - Saturday",
+    "7:00 AM - 8:00 PM"
+   ],
+   [
+    "Sunday",
+    "By appointment"
+   ]
+  ],
+  "address": "Serving Simpsonville and nearby, SC",
+  "directions": false,
+  "visit_title": "Service area",
+  "cta_title": "Want a lawn you're proud of?",
+  "cta_sub": "Send a quick note or call Gabriel for a free quote."
+ },
+ {
+  "slug": "rad-barbershop",
+  "name": "Rad Barbershop",
+  "short": "Rad",
+  "city": "Monroe",
+  "state": "LA",
+  "eyebrow": "Barbershop in Monroe, Louisiana",
+  "tagline": "Haircuts and beards by Parker, done the way you asked for them.",
+  "about": "Rad Barbershop is Parker Dash's shop at 215 Bres Ave, Suite C in Monroe. Haircuts, kids cuts and beard work, plus the Directors Cut: a full hour for a haircut and beard trim, or to try a new style or beard shape.",
+  "rating": "5.0",
+  "reviews": "16",
+  "extra_rating": "",
+  "phone": "(318) 884-5698",
+  "booking": "https://rad-barbershop.square.site/",
+  "booking_label": "Book with Parker",
+  "barbers": [
+   "Parker"
+  ],
+  "services": [
+   [
+    "Mens Haircut",
+    "30 min",
+    "$35"
+   ],
+   [
+    "Kid Cut",
+    "30 min",
+    "$30"
+   ],
+   [
+    "Haircut + Beard Trim",
+    "30 min",
+    "$40"
+   ],
+   [
+    "Directors Cut",
+    "1 hr, haircut and beard trim",
+    "$60"
+   ],
+   [
+    "Beard Trim",
+    "30 min",
+    "$25"
+   ]
+  ],
+  "services_note": "Prices from the shop's booking page.",
+  "quotes": [
+   "He will ask you exactly what you want throughout the cut",
+   "he even keeps notes in his phone on what haircut you liked",
+   "super down to earth, easy to talk to, and clearly knows his craft."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "8:30 AM - 4 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "Mornings, see booking page"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "215 Bres Ave Ste C, Monroe, LA 71201"
  }
 ]
