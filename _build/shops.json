@@ -3706,5 +3706,340 @@
    ]
   ],
   "address": "215 Bres Ave Ste C, Monroe, LA 71201"
+ },
+ {
+  "slug": "pretty-house-cleaning",
+  "name": "Pretty House Cleaning Services",
+  "short": "Pretty House",
+  "city": "Chester County",
+  "state": "PA",
+  "eyebrow": "House cleaning in Chester County, Pennsylvania",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Same cleaner every visit, so your home is done the way you like it.",
+  "about": "Pretty House Cleaning offers standard and deep cleaning, one time or on a weekly, bi-weekly or monthly schedule. You get the same cleaner each time, so you build a real relationship and a consistent clean. Clients mention Lucy by name for her detail, her flexibility and her communication.",
+  "about_title": "About Pretty House",
+  "rating": "5.0",
+  "reviews": "32",
+  "extra_rating": "",
+  "phone": "(484) 433-2037",
+  "booking": "mailto:PrettyHouse17@gmail.com?subject=Cleaning%20quote",
+  "booking_label": "Ask for a quote",
+  "barbers": [
+   "Standard cleaning",
+   "Deep clean",
+   "Move out clean",
+   "Same cleaner every time"
+  ],
+  "services": [],
+  "services_note": "One time, weekly, bi-weekly or monthly visits. Standard cleaning or a deep clean, including before a sale or after a move.",
+  "quotes": [
+   "Lucy does an amazing job cleaning. She is very detailed oriented.",
+   "She is prompt, flexible and her communication has been outstanding",
+   "She leaves our house in perfect condition every time they visit."
+  ],
+  "hours": [],
+  "address": "Serving Chester County, Pennsylvania",
+  "directions": false,
+  "visit_title": "Where we clean",
+  "cta_title": "Ready for a spotless home?",
+  "cta_sub": "Call, text or email Pretty House Cleaning for a quote."
+ },
+ {
+  "slug": "posh-paws-mobile-grooming",
+  "name": "Posh Paws Mobile Grooming",
+  "short": "Posh Paws",
+  "city": "San Antonio",
+  "state": "TX",
+  "eyebrow": "Mobile dog grooming in San Antonio, Texas",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Full grooms and baths at your door, no car ride and no waiting room.",
+  "about": "Posh Paws is a mobile grooming business based in San Antonio. Your dog is bathed and groomed right at your home, with custom styling and creative coloring for owners who want something special. Clients mention Sharod by name for his patience and his work.",
+  "about_title": "About Posh Paws",
+  "rating": "4.6",
+  "reviews": "110",
+  "extra_rating": "",
+  "phone": "(512) 909-1371",
+  "booking": "https://posh-paws-mobile-grooming.square.site/",
+  "booking_label": "Book a groom",
+  "barbers": [
+   "Full grooms",
+   "Baths",
+   "Custom styling",
+   "Creative coloring",
+   "We come to you"
+  ],
+  "services": [],
+  "services_note": "Full grooms and baths in the van at your home. See every service and pick your time when you book.",
+  "quotes": [
+   "The best part is they come to our home.",
+   "Posh Paws does a wonderful job getting our pups clean and smelling great.",
+   "Sharod was extremely patient and understanding"
+  ],
+  "hours": [],
+  "address": "Serving San Antonio, Texas",
+  "directions": false,
+  "visit_title": "We come to you",
+  "cta_title": "Ready for a fresh pup?",
+  "cta_sub": "Book online or call Posh Paws."
+ },
+ {
+  "slug": "jerris-detailing-solutions",
+  "name": "Jerri's Detailing Solutions",
+  "short": "JDS",
+  "city": "Grand Rapids",
+  "state": "MI",
+  "eyebrow": "Mobile car detailing in Grand Rapids, Michigan",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "Built on trust. Driven by detail. Mobile and drop-off detailing in Grand Rapids.",
+  "about": "Jerri's Detailing Solutions is a locally owned, Latino owned detailing business in Grand Rapids. Deep interior resets, glossy ceramic seals and quick maintenance refreshes, done at your place or as a drop-off. They don't leave until you're 100% satisfied.",
+  "about_title": "About J.D.S.",
+  "rating": "5.0",
+  "reviews": "15",
+  "extra_rating": "",
+  "phone": "(616) 634-3457",
+  "booking": "https://jerris-detailing-solutions.square.site/",
+  "booking_label": "Book a detail",
+  "barbers": [
+   "Interior detailing",
+   "Exterior detailing",
+   "Ceramic seal",
+   "Mobile or drop-off",
+   "Satisfaction guarantee"
+  ],
+  "services": [],
+  "services_note": "Interior, exterior and ceramic packages. Not sure what to book? Text or call and they'll match your car with the right package.",
+  "quotes": [
+   "This mobile service was awesome.",
+   "Jerri did a great job bringing it back",
+   "I never thought that my seats could recover from all those deep set stains but JDS got them straight out like magic!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "7 AM - 8 PM"
+   ],
+   [
+    "Tuesday",
+    "7 AM - 8 PM"
+   ],
+   [
+    "Wednesday",
+    "7 AM - 8 PM"
+   ],
+   [
+    "Thursday",
+    "7 AM - 8 PM"
+   ],
+   [
+    "Friday",
+    "7 AM - 8 PM"
+   ],
+   [
+    "Saturday",
+    "7 AM - 8 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "Serving Grand Rapids and the surrounding areas",
+  "directions": false,
+  "visit_title": "Hours and service area",
+  "cta_title": "Ready for a clean car?",
+  "cta_sub": "Book online, or call or text Jerri's Detailing Solutions."
+ },
+ {
+  "slug": "mjs-barbershop",
+  "name": "MJ'S Barbershop",
+  "short": "MJ'S",
+  "city": "Decatur",
+  "state": "AL",
+  "eyebrow": "Barbershop in Decatur, Alabama",
+  "tagline": "Clean fades and classic cuts from Mike, a barber Decatur has trusted for years.",
+  "about": "MJ'S Barbershop is Mike's shop at 203 Commerce Circle, Suite C in Decatur. Some clients have been coming to him since 2016, and parents bring their kids in for the same cut. Book online and walk in to a welcoming shop.",
+  "rating": "5.0",
+  "reviews": "41",
+  "extra_rating": "",
+  "phone": "(256) 566-8296",
+  "booking": "https://mjs-barbershop-105710.square.site/",
+  "booking_label": "Book with Mike",
+  "barbers": [
+   "Mike"
+  ],
+  "services": [],
+  "services_note": "Haircuts, fades and kids cuts. See every service and pick your time when you book.",
+  "quotes": [
+   "He did such a great job on my fade so I made another appointment for my son to get the same haircut later that day.",
+   "I’ve been getting my haircut by Mike since 2016",
+   "I found my new barber."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "10 AM - 5:30 PM"
+   ],
+   [
+    "Tuesday",
+    "Closed"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 5:30 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 5:30 PM"
+   ],
+   [
+    "Friday",
+    "8:30 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "8:30 AM - 4 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "203 Commerce Cir SW Suite C, Decatur, AL 35601"
+ },
+ {
+  "slug": "lady-boss-lash",
+  "name": "Lady Boss Lash Extensions",
+  "short": "Lady Boss",
+  "city": "Las Vegas",
+  "state": "NV",
+  "eyebrow": "Lash extensions in Las Vegas, Nevada",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Lash extensions by Kelly, with lash health always first.",
+  "about": "Lady Boss Lash Extensions is Kelly's private studio on West Charleston Blvd. Clients have trusted her for over five years for lashes that look great, last for weeks and keep their natural lashes healthy. The studio is clean, calm and relaxing.",
+  "about_title": "Meet Kelly",
+  "rating": "4.9",
+  "reviews": "35",
+  "extra_rating": "",
+  "phone": "(949) 813-0271",
+  "booking": "https://ladybosslashextensions.square.site/",
+  "booking_label": "Book with Kelly",
+  "barbers": [
+   "Full sets",
+   "Fills",
+   "Lash health first",
+   "Private studio"
+  ],
+  "services": [],
+  "services_note": "Full sets and fills. See every service and pick your time when you book.",
+  "quotes": [
+   "I can honestly say these are the best lashes I have ever had.",
+   "Very sweet with a GREAT personality!",
+   "after reading reviews I knew I wanted Kelly to do them."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "9:30 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "Closed"
+   ],
+   [
+    "Friday",
+    "9:30 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "8751 W Charleston Blvd #295, Las Vegas, NV 89117",
+  "visit_title": "The studio",
+  "cta_title": "Ready for your dream lashes?",
+  "cta_sub": "Book online or call Kelly."
+ },
+ {
+  "slug": "thinking-of-ink",
+  "name": "Thinking Of Ink Tattoo Studio",
+  "short": "Thinking Of Ink",
+  "city": "Lewis Center",
+  "state": "OH",
+  "eyebrow": "Tattoo studio in Lewis Center, Ohio",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "A private tattoo studio where your story comes first.",
+  "about": "Thinking Of Ink is Abra's private, women owned tattoo studio in the Powell Center in Lewis Center. First tattoos, custom pieces, retouches and repairs, done in a calm one on one setting. Send your idea for a custom quote, or book online.",
+  "about_title": "Meet Abra",
+  "rating": "5.0",
+  "reviews": "25",
+  "extra_rating": "",
+  "phone": "(740) 705-1301",
+  "booking": "https://thinking-of-ink.square.site/",
+  "booking_label": "Book or get a quote",
+  "barbers": [
+   "Custom tattoos",
+   "First tattoos",
+   "Retouch and repair",
+   "Private studio",
+   "Women owned"
+  ],
+  "services": [],
+  "services_note": "Tell Abra your idea and get a custom quote, or book an appointment online.",
+  "quotes": [
+   "Abra does an absolutely amazing job!",
+   "Very professional and I love the private studio!",
+   "She was very welcoming and patient!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "Closed"
+   ],
+   [
+    "Wednesday",
+    "1 PM - 8 PM"
+   ],
+   [
+    "Thursday",
+    "1 PM - 8 PM"
+   ],
+   [
+    "Friday",
+    "2 PM - 10 PM"
+   ],
+   [
+    "Saturday",
+    "2 PM - 10 PM"
+   ],
+   [
+    "Sunday",
+    "2 PM - 10 PM"
+   ]
+  ],
+  "address": "61 Meadow Park Ave Suite 302, Lewis Center, OH 43035",
+  "visit_title": "The studio",
+  "cta_title": "Ready for your next piece?",
+  "cta_sub": "Book online or call the studio."
  }
 ]
