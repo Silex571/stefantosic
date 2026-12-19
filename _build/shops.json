@@ -4357,5 +4357,297 @@
   "visit_title": "Visit the bakery",
   "cta_title": "Need a cake for your big day?",
   "cta_sub": "Send an order request or call Brandy."
+ },
+ {
+  "slug": "tranquil-touch-spa",
+  "name": "Tranquil Touch Spa and Wellness",
+  "short": "Tranquil Touch",
+  "city": "Newport",
+  "state": "PA",
+  "eyebrow": "Massage and spa in Newport, Pennsylvania",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Massage, cupping and full spa care from Trisha and her team on North 4th Street.",
+  "about": "Tranquil Touch Spa and Wellness is owned by Trisha Cohick, a licensed massage therapist. She specializes in relaxation massage, cupping and headache relief, and also offers therapeutic, Thai and warm bamboo massage and reflexology. Her team adds nails, hair, facials, brows and spray tans, so it is a full service spot right in Newport.",
+  "about_title": "Meet Trisha",
+  "rating": "4.8",
+  "reviews": "43",
+  "extra_rating": "",
+  "phone": "(717) 567-7007",
+  "booking": "https://tranquiltouchspa.square.site/",
+  "booking_label": "Book online",
+  "barbers": [
+   "Massage",
+   "Cupping",
+   "Reflexology",
+   "Nails",
+   "Hair",
+   "Facials"
+  ],
+  "services": [],
+  "services_note": "See every service and price and pick your time when you book.",
+  "quotes": [
+   "I would never go anywhere else for a massage. she is the best!!!",
+   "Trish is one of the best massage therapists in the area and it took me years to find her.",
+   "I thoroughly enjoyed a reflexology session today and scheduled a return visit for next month!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 2 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "100 N 4th St, Newport, PA 17074",
+  "visit_title": "Hours and location",
+  "cta_title": "Time to relax?",
+  "cta_sub": "Book online or call the spa."
+ },
+ {
+  "slug": "angela-black-massage",
+  "name": "Angela's Therapeutic Massage",
+  "short": "Angela's",
+  "city": "Williston",
+  "state": "ND",
+  "eyebrow": "Massage therapist in Williston, North Dakota",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Deep tissue, Swedish and sports massage by Angela on Main Street.",
+  "about": "Angela Black is a massage therapist on Main Street in Williston. Clients come to her for deep tissue work that finds the knots they did not know they had, plus Swedish, sports, prenatal and scalp massage. Oil field workers, first timers and busy parents all say she listens and gets them in fast. Veterans and service members get a discount.",
+  "about_title": "Meet Angela",
+  "rating": "4.8",
+  "reviews": "88",
+  "extra_rating": "",
+  "phone": "(850) 819-9769",
+  "booking": "https://angelablackmassagetherapist.square.site/",
+  "booking_label": "Book with Angela",
+  "barbers": [
+   "Deep tissue",
+   "Swedish",
+   "Sports massage",
+   "Prenatal",
+   "Scalp and face"
+  ],
+  "services": [],
+  "services_note": "See every massage and price and pick your time when you book. Evening and weekend times available.",
+  "quotes": [
+   "Hands down the best in the bakken!!",
+   "She listened and targeted my problem areas and found others I didn't even know I had.",
+   "The place is cute and clean with fresh sheets."
+  ],
+  "hours": [],
+  "address": "308 Main St, Williston, ND 58801",
+  "visit_title": "Find Angela",
+  "cta_title": "Ready to feel better?",
+  "cta_sub": "Book online or call Angela."
+ },
+ {
+  "slug": "salon-selah",
+  "name": "Allison The Curl Coach at Salon Selah",
+  "short": "Salon Selah",
+  "city": "Downingtown",
+  "state": "PA",
+  "eyebrow": "Curly hair stylist in Downingtown, Pennsylvania",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Curly cuts and color by Allison, who teaches you how to style your curls at home.",
+  "about": "Salon Selah is Allison's private studio on Quarry Road in Downingtown. She specializes in dry curly cuts shaped to your natural pattern, face frame lightening and color, and she walks you through every step and product so you can recreate it at home. Clients with waves and curls say they finally love their hair.",
+  "about_title": "Meet Allison",
+  "rating": "5.0",
+  "reviews": "31",
+  "extra_rating": "",
+  "phone": "(267) 974-2935",
+  "booking": "https://salon-selah.square.site/",
+  "booking_label": "Book with Allison",
+  "barbers": [
+   "Curly cuts",
+   "Women's cuts",
+   "Men's cuts",
+   "Face frame lightening",
+   "Color"
+  ],
+  "services": [],
+  "services_note": "Come with clean, air dried hair for curly cuts. See every service and pick your time when you book.",
+  "quotes": [
+   "Allison totally changed my relationship to my curls.",
+   "She taught me how to style my curls at home and showed me all the steps",
+   "If you need a curly cut, she's your gal."
+  ],
+  "hours": [],
+  "address": "44 Quarry Rd Suite 201A, Downingtown, PA 19335",
+  "visit_title": "The studio",
+  "cta_title": "Ready to love your curls?",
+  "cta_sub": "Book online or text Allison."
+ },
+ {
+  "slug": "am-handyman-services",
+  "name": "A&M Handyman Services LLC",
+  "short": "A&M Handyman",
+  "city": "Crosby",
+  "state": "TX",
+  "eyebrow": "Handyman in Texas",
+  "stripe": false,
+  "chip_icon": "&#128295;",
+  "tagline": "Repairs, floors, drywall, doors and concrete by Alex and his team.",
+  "about": "A&M Handyman Services is Alex's repair business. He and his team handle drywall, doors, floors, light plumbing, light fixtures, ceiling fans, fences, decks and concrete, from a single fix to getting a whole house ready. Customers say he answers right away, gives a fair price and leaves the work spotless.",
+  "about_title": "Meet Alex",
+  "rating": "5.0",
+  "reviews": "17",
+  "extra_rating": "",
+  "phone": "(409) 519-9824",
+  "booking": "https://am-handyman-services-llc.square.site/",
+  "booking_label": "Book a job",
+  "barbers": [
+   "Drywall",
+   "Doors",
+   "Floors",
+   "Light plumbing",
+   "Fixtures and fans",
+   "Concrete"
+  ],
+  "services": [],
+  "services_note": "Book an estimate or a service online and pick your time.",
+  "quotes": [
+   "Alex's quality was superb.",
+   "He showed up, got the job done in under 30 minutes, and everything was fixed perfectly.",
+   "I had a really big plumbing emergency, and Alex came over right away."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "Texas",
+  "directions": false,
+  "visit_title": "Hours",
+  "cta_title": "Got a to-do list?",
+  "cta_sub": "Book online or call Alex."
+ },
+ {
+  "slug": "esthetics-by-em",
+  "name": "Esthetics by Em",
+  "short": "Esthetics by Em",
+  "city": "Blue Ridge",
+  "state": "GA",
+  "eyebrow": "Esthetician in Blue Ridge, Georgia",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Facials, lash lifts, brows and skin care by Emily in Blue Ridge.",
+  "about": "Esthetics by Em is Emily's spa suite in Blue Ridge. She offers relaxing facials, microneedling, lash extensions and lifts, brow lamination and tinting, waxing and spray tans, and also sees clients at The Collective Med Spa. Clients say her facials are so relaxing they fall asleep, and that she helps them figure out their skin.",
+  "about_title": "Meet Emily",
+  "rating": "4.8",
+  "reviews": "22",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "https://esthetics-by-em-booking.square.site/",
+  "booking_label": "Book with Emily",
+  "barbers": [
+   "Facials",
+   "Microneedling",
+   "Lash lifts",
+   "Brows",
+   "Waxing",
+   "Spray tans"
+  ],
+  "services": [],
+  "services_note": "See every treatment and pick your time when you book.",
+  "quotes": [
+   "Absolutely 100/10 the best facial I have EVER had.",
+   "Emily does the best facials!!",
+   "Clean environment, good vibes, what more could ya want!!"
+  ],
+  "hours": [],
+  "address": "Blue Ridge, Georgia",
+  "directions": false,
+  "visit_title": "Where Emily works",
+  "cta_title": "Ready for your best skin?",
+  "cta_sub": "Book online with Emily."
+ },
+ {
+  "slug": "marc-the-handyman",
+  "name": "Marc The Handyman",
+  "short": "Marc",
+  "city": "Cambridge",
+  "state": "MA",
+  "eyebrow": "Handyman in Cambridge, Massachusetts",
+  "stripe": false,
+  "chip_icon": "&#128295;",
+  "tagline": "Mounting, painting, drywall and small repairs by Marc, often the same week.",
+  "about": "Marc is a fully insured handyman in Cambridge. He hangs mirrors, art and shelves, assembles furniture, paints, repairs drywall, stains decks and takes care of the small jobs on your list. Customers say he is on time, careful with every detail and fair on price, and some have used him for years.",
+  "about_title": "Meet Marc",
+  "rating": "5.0",
+  "reviews": "18",
+  "extra_rating": "",
+  "phone": "(617) 605-8581",
+  "booking": "",
+  "booking_label": "",
+  "barbers": [
+   "Mounting",
+   "Painting",
+   "Drywall repair",
+   "Furniture assembly",
+   "Deck staining"
+  ],
+  "services": [],
+  "services_note": "Tell Marc what is on your list and he will give you a price.",
+  "quotes": [
+   "Marc is the best.",
+   "I have been using his expertise for years for small house projects and repairs.",
+   "He was even so nice and good with our dog!"
+  ],
+  "hours": [],
+  "address": "Cambridge, Massachusetts",
+  "directions": false,
+  "visit_title": "Where Marc works",
+  "cta_title": "Turn your to-do list into done",
+  "cta_sub": "Call or text Marc for a quote."
  }
 ]
