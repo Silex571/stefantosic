@@ -4041,5 +4041,72 @@
   "visit_title": "The studio",
   "cta_title": "Ready for your next piece?",
   "cta_sub": "Book online or call the studio."
+ },
+ {
+  "slug": "nothing-but-nails-by-kelly",
+  "name": "Nothing But Nails by Kelly",
+  "short": "Nothing But Nails",
+  "city": "Zionsville",
+  "state": "IN",
+  "eyebrow": "Nail artist in Zionsville, Indiana",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Creative nail sets by Kelly that hold up for the whole month.",
+  "about": "Nothing But Nails is Kelly's nail studio in Zionsville. Clients come back month after month for sets that last four weeks, creative designs and a nail artist who respects their time. Moms bring their girls too.",
+  "about_title": "Meet Kelly",
+  "rating": "5.0",
+  "reviews": "25",
+  "extra_rating": "",
+  "phone": "(765) 891-9078",
+  "booking": "https://nothing-but-nails-by-kelly.square.site/",
+  "booking_label": "Book with Kelly",
+  "barbers": [
+   "Nail sets",
+   "Nail art",
+   "Fills",
+   "Kids welcome"
+  ],
+  "services": [],
+  "services_note": "See every service and pick your time when you book.",
+  "quotes": [
+   "Kelly is the BEST nail artist around!!",
+   "She is incredibly efficient, always respectful of my time without ever compromising on quality.",
+   "is great with my girls and we all are always thrilled with our nails when we leave!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "Closed"
+   ],
+   [
+    "Friday",
+    "10 AM - 8 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "Zionsville, Indiana",
+  "directions": false,
+  "visit_title": "Hours",
+  "cta_title": "Ready for fresh nails?",
+  "cta_sub": "Book online or call Kelly."
  }
 ]
