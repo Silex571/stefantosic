@@ -4108,5 +4108,254 @@
   "visit_title": "Hours",
   "cta_title": "Ready for fresh nails?",
   "cta_sub": "Book online or call Kelly."
+ },
+ {
+  "slug": "al-toque",
+  "name": "Al Toque",
+  "short": "Al Toque",
+  "city": "Green Forest",
+  "state": "AR",
+  "eyebrow": "Food truck in Green Forest, Arkansas",
+  "stripe": false,
+  "chip_icon": "&#127790;",
+  "tagline": "Pupusas, birria tacos and handmade tortillas, made fresh to order on US-62.",
+  "about": "Al Toque is a family food truck on US-62 in Green Forest. Everything is made fresh to order: Salvadoran pupusas with curtido, quesabirria tacos with consomme, burritos and fresh drinks like horchata. Grab a seat outside and enjoy the view while you eat. People drive in from Eureka Springs for it.",
+  "about_title": "About the truck",
+  "rating": "5.0",
+  "reviews": "48",
+  "extra_rating": "",
+  "phone": "(870) 423-8833",
+  "booking": "https://altoquefoods.square.site/",
+  "booking_label": "Order online",
+  "barbers": [
+   "Pupusas",
+   "Quesabirria tacos",
+   "Burritos",
+   "Horchata",
+   "Catering"
+  ],
+  "services": [],
+  "services_note": "See the full menu and order ahead online. Catering is available too.",
+  "quotes": [
+   "the birria and asada tacos with hand made tortillas are worth the drive from Eureka Springs!",
+   "Always made fresh to order!",
+   "The people are the KINDEST, the food is DELICIOUS and the prices are unmatched."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "11 AM - 9 PM"
+   ],
+   [
+    "Tuesday",
+    "11 AM - 9 PM"
+   ],
+   [
+    "Wednesday",
+    "Closed"
+   ],
+   [
+    "Thursday",
+    "11 AM - 9 PM"
+   ],
+   [
+    "Friday",
+    "11 AM - 9 PM"
+   ],
+   [
+    "Saturday",
+    "11 AM - 9 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "2498 US-62, Green Forest, AR 72638",
+  "visit_title": "Find the truck",
+  "cta_title": "Hungry?",
+  "cta_sub": "Order online or call the truck."
+ },
+ {
+  "slug": "carl-ward-photography",
+  "name": "Carl Ward Photography",
+  "short": "Carl Ward",
+  "city": "Mebane",
+  "state": "NC",
+  "eyebrow": "Photographer in Mebane, North Carolina",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Wedding, engagement and graduation photos by Carl, with your gallery delivered fast.",
+  "about": "Carl Ward is a freelance photographer serving Mebane and the surrounding areas. Couples book him for weddings and engagement sessions, and families for graduations and team photos. Clients say he puts nervous people at ease, gets everyone laughing and turns galleries around quickly.",
+  "about_title": "Meet Carl",
+  "rating": "4.6",
+  "reviews": "81",
+  "extra_rating": "",
+  "phone": "(910) 340-5516",
+  "booking": "https://carl-ward-photography.square.site/",
+  "booking_label": "Book a session",
+  "barbers": [
+   "Weddings",
+   "Engagements",
+   "Graduation",
+   "Teams and events"
+  ],
+  "services": [],
+  "services_note": "See every session type and pick your date when you book.",
+  "quotes": [
+   "Carl absolutely nailed capturing our wedding day at Appalachian View!",
+   "He also got our gallery posted the day after the wedding!",
+   "Carl did an amazing job putting both of us at ease, getting us to laugh"
+  ],
+  "hours": [],
+  "address": "Mebane, North Carolina",
+  "directions": false,
+  "visit_title": "Where Carl works",
+  "cta_title": "Planning a big day?",
+  "cta_sub": "Book online or call Carl."
+ },
+ {
+  "slug": "pm-mobile-auto-repair",
+  "name": "P&M Mobile Auto Repair",
+  "short": "P&M",
+  "city": "Harrisville",
+  "state": "RI",
+  "eyebrow": "Mobile mechanic in Harrisville, Rhode Island",
+  "stripe": false,
+  "chip_icon": "&#128295;",
+  "tagline": "Brakes, diagnostics and repairs by Paul, often the same day you call.",
+  "about": "P&M Mobile Auto Repair is Paul's repair service in Harrisville. He handles brakes, tune-ups, starters, alternators, check engine lights and flat repairs, and he can come to you or pick up your car and bring it back. Customers say he is honest, fair on price and quick to fit them in.",
+  "about_title": "Meet Paul",
+  "rating": "5.0",
+  "reviews": "43",
+  "extra_rating": "",
+  "phone": "(401) 300-9383",
+  "booking": "https://pm-mobile-auto-repair.square.site/",
+  "booking_label": "Book a repair",
+  "barbers": [
+   "Brakes and rotors",
+   "Diagnostics",
+   "Tune-ups",
+   "Starters and alternators",
+   "Flat repair"
+  ],
+  "services": [],
+  "services_note": "See every service and pick your time when you book. Mobile service calls are available.",
+  "quotes": [
+   "Paul bends over backwards for us every time.",
+   "Paul has worked on every car I've ever owned, never disappoints!",
+   "Extremely quick to fit me in the schedule same day for a tire mount and balance."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "Harrisville, Rhode Island",
+  "directions": false,
+  "visit_title": "Hours",
+  "cta_title": "Car trouble?",
+  "cta_sub": "Book online or call Paul."
+ },
+ {
+  "slug": "house-of-layers",
+  "name": "House Of Layers, Cake Co.",
+  "short": "House Of Layers",
+  "city": "Griffin",
+  "state": "GA",
+  "eyebrow": "Custom cakes in Griffin, Georgia",
+  "stripe": false,
+  "chip_icon": "&#127856;",
+  "tagline": "Custom cakes by Madeleine, made to be remembered.",
+  "about": "House Of Layers is Madeleine's custom cake studio in Griffin. She designs wedding cakes, birthday and celebration cakes, smash cakes, dreamscape cakes for kids and cupcake bouquets. Clients say she listens to the idea, keeps them updated and the cake tastes as good as it looks.",
+  "about_title": "Meet Madeleine",
+  "rating": "5.0",
+  "reviews": "36",
+  "extra_rating": "",
+  "phone": "(678) 215-4835",
+  "booking": "https://houseoflayerscakec.wixsite.com/house-of-layers",
+  "booking_label": "Order a cake",
+  "barbers": [
+   "Wedding cakes",
+   "Celebration cakes",
+   "Smash cakes",
+   "Cupcake bouquets"
+  ],
+  "services": [],
+  "services_note": "Tell Madeleine your date and your idea, and she will design it with you.",
+  "quotes": [
+   "The cakes are artfully made and they taste amazing.",
+   "She was able to create the cutest smash cake for my babies first birthday with only a 1 week notice!",
+   "The detail in the flowers was great!"
+  ],
+  "hours": [],
+  "address": "Griffin, Georgia",
+  "directions": false,
+  "visit_title": "Where we bake",
+  "cta_title": "Have a celebration coming up?",
+  "cta_sub": "Order online or call Madeleine."
+ },
+ {
+  "slug": "brandys-custom-cakery",
+  "name": "Brandy's Custom Cakery",
+  "short": "Brandy's",
+  "city": "Parker",
+  "state": "SD",
+  "eyebrow": "Bakery in Parker, South Dakota",
+  "stripe": false,
+  "chip_icon": "&#127856;",
+  "tagline": "Custom cakes, cupcakes and fresh treats from Brandy's bakery on Main Street.",
+  "about": "Brandy's Custom Cakery is Brandy's bakery on Main Street in Parker. She makes wedding and birthday cakes, cupcakes, cheesecakes, cookies, sweet breads from family recipes and seasonal pies. Stop by the bakery or get your order delivered, including to Sioux Falls.",
+  "about_title": "Meet Brandy",
+  "rating": "4.9",
+  "reviews": "31",
+  "extra_rating": "",
+  "phone": "(605) 360-1949",
+  "booking": "https://brandyscustomcakery.square.site/",
+  "booking_label": "Request an order",
+  "barbers": [
+   "Wedding cakes",
+   "Birthday cakes",
+   "Cupcakes",
+   "Cookies",
+   "Seasonal pies"
+  ],
+  "services": [],
+  "services_note": "Please order at least 2 weeks ahead. Allergy-friendly options on request.",
+  "quotes": [
+   "Brandy does a wonderful job with custom cakes at a very affordable price.",
+   "She also stocks super yummy treats in her cute little bakery.",
+   "Plus, she delivers to Sioux Falls too!"
+  ],
+  "hours": [],
+  "address": "235 N Main Ave, Parker, SD 57053",
+  "visit_title": "Visit the bakery",
+  "cta_title": "Need a cake for your big day?",
+  "cta_sub": "Send an order request or call Brandy."
  }
 ]
