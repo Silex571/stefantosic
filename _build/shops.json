@@ -4849,5 +4849,60 @@
   "visit_title": "Location",
   "cta_title": "Ready for a fresh groom?",
   "cta_sub": "Book online or text the shop."
+ },
+ {
+  "slug": "awp-detailing",
+  "name": "Anyway Possible Detailing",
+  "short": "A.W.P",
+  "city": "Fort Wayne",
+  "state": "IN",
+  "eyebrow": "Mobile car detailing in Fort Wayne, Indiana",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "One person, every detail. He comes to you, or you bring the car to him.",
+  "about": "Anyway Possible Detailing is a one person operation run by owner Ashton Barker, who has been passionate about cars since he was a kid. Every vehicle gets his personal attention and quality products, from a basic wash and wax to a full interior and exterior detail, at your place or his.",
+  "about_title": "Meet Ashton",
+  "rating": "5.0",
+  "reviews": "41",
+  "extra_rating": "",
+  "phone": "(260) 750-9492",
+  "booking": "mailto:AwpDetails@gmail.com?subject=Detail%20appointment",
+  "booking_label": "Book a detail",
+  "barbers": [
+   "Mobile detailing",
+   "Interior detailing",
+   "Exterior detailing",
+   "Premium detail"
+  ],
+  "services": [
+   [
+    "Exterior Detail",
+    "Pre wash, hand wash, rims and tires, bug removal, windows, tire shine",
+    "$120"
+   ],
+   [
+    "Interior Detail",
+    "Full vacuum, windows, floor mats, dash and plastics, seats, door panels",
+    "$150"
+   ],
+   [
+    "Full Detail",
+    "Inside and out, deep cleaned seats and mats, all glass, rims, spray wax",
+    "$250"
+   ],
+   [
+    "Premium Detail",
+    "Full detail plus clay bar, paint decontamination, ceramic wax, leather and steam",
+    "$500 - $700"
+   ]
+  ],
+  "services_note": "Pet hair removal is $15 extra. 4 door cars and SUVs add $30, trucks and minivans add $50.",
+  "quotes": [],
+  "hours": [],
+  "address": "Serving Fort Wayne, Indiana",
+  "directions": false,
+  "visit_title": "We come to you",
+  "cta_title": "Ready for a clean car?",
+  "cta_sub": "Email or call Ashton to book your detail."
  }
 ]
