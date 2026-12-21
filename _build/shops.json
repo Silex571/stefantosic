@@ -4649,5 +4649,205 @@
   "visit_title": "Where Marc works",
   "cta_title": "Turn your to-do list into done",
   "cta_sub": "Call or text Marc for a quote."
+ },
+ {
+  "slug": "beauty-fur-dog-grooming",
+  "name": "Beauty-Fur Dog Grooming",
+  "short": "Beauty-Fur",
+  "city": "Greeley",
+  "state": "CO",
+  "eyebrow": "Dog grooming salon and mobile van in Greeley, Colorado",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "All breed dog grooming, in the salon on 10th Street or in the mobile van.",
+  "about": "Beauty-Fur Dog Grooming is an all breed grooming salon on West 10th Street in Greeley, with a mobile grooming van as well. Owner Kyle Markley runs the day to day and a team of groomers, including Jessi, Sammie, Kat, Liz and Levi, takes care of every pup. Ask Liz about nail painting and coloring.",
+  "about_title": "About Beauty-Fur",
+  "rating": "4.9",
+  "reviews": "272",
+  "extra_rating": "",
+  "phone": "(970) 888-3173",
+  "booking": "https://beautyfur-grooming.square.site/",
+  "booking_label": "Book a groom",
+  "barbers": [
+   "Salon grooming",
+   "Mobile grooming van",
+   "All breeds",
+   "Nail painting and coloring"
+  ],
+  "services": [],
+  "services_note": "Baths, full grooms and trims for every breed, in the salon or the mobile van. Pick your groomer and time when you book.",
+  "quotes": [
+   "Friendly service, great price and timely manner for the grooming."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 4 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 3 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "6118 W 10th St, Greeley, CO 80634",
+  "cta_title": "Ready for a fresh groom?",
+  "cta_sub": "Book online or call the salon."
+ },
+ {
+  "slug": "karns-auto-detailing",
+  "name": "Karns Auto Detailing",
+  "short": "Karns",
+  "city": "Knoxville",
+  "state": "TN",
+  "eyebrow": "Auto detailing in Karns and Knoxville, Tennessee",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "Professional, affordable, memorable detailing from a family owned shop.",
+  "about": "Karns Auto Detailing is a family owned business in the Knoxville area. It started back in 2008 in California as a hobby, polishing and waxing his own vehicle, and grew by word of mouth until friends of friends were waiting weeks for a spot. In 2021 the family moved to East Tennessee and, as it happens, landed in Karns.",
+  "about_title": "About Karns Auto Detailing",
+  "rating": "4.6",
+  "reviews": "28",
+  "extra_rating": "",
+  "phone": "(661) 343-3711",
+  "booking": "https://karnsautodetailing.square.site/s/appointments",
+  "booking_label": "Book a detail",
+  "barbers": [
+   "Interior detailing",
+   "Exterior detailing",
+   "Polish and wax",
+   "Family owned"
+  ],
+  "services": [],
+  "services_note": "Interior and exterior detailing, polishing and waxing. See every package and pick your time when you book.",
+  "quotes": [
+   "My car that hadn’t been cleaned for over 3 yrs came back looking brand new!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 3 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "Karns, Knoxville, Tennessee",
+  "directions": false,
+  "visit_title": "Hours and area",
+  "cta_title": "Ready for a clean car?",
+  "cta_sub": "Book online or call Karns Auto Detailing."
+ },
+ {
+  "slug": "impressions-by-kristi",
+  "name": "Impressions by Kristi",
+  "short": "Kristi",
+  "city": "Duluth",
+  "state": "MN",
+  "eyebrow": "Photographer in Duluth, Minnesota",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Family, newborn, maternity and milestone photos by Kristi, in the studio or on location.",
+  "about": "Kristi is a Duluth photographer who loves capturing life's special moments, from newborns, maternity and smash cakes to graduations, family sessions and weddings. She shoots in her studio or on location, and her themed minis, like fairy and princess, aviator and hot air balloon, are a favorite with kids. Photos come back in about two weeks.",
+  "about_title": "Meet Kristi",
+  "rating": "5.0",
+  "reviews": "22",
+  "extra_rating": "",
+  "phone": "(218) 428-6029",
+  "booking": "https://kris2204.wixsite.com/my-site/book-a-session",
+  "booking_label": "Book a session",
+  "barbers": [
+   "Family",
+   "Newborn and maternity",
+   "Smash cakes",
+   "Themed minis",
+   "Weddings"
+  ],
+  "services": [],
+  "services_note": "See every package and mini session and pick your date when you book.",
+  "quotes": [
+   "She captured my little man and me to a T. She got smiles, and detail shots."
+  ],
+  "hours": [],
+  "address": "Duluth, Minnesota",
+  "directions": false,
+  "visit_title": "Where Kristi works",
+  "cta_title": "Ready for your photos?",
+  "cta_sub": "Book online or call Kristi."
+ },
+ {
+  "slug": "le-pucci-bijou",
+  "name": "Le Pucci Bijou Dog Grooming Parlor",
+  "short": "Le Pucci Bijou",
+  "city": "Amarillo",
+  "state": "TX",
+  "eyebrow": "Dog grooming parlor in Amarillo, Texas",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "A mom and daughter grooming team, with Puppy Practice for young and nervous dogs.",
+  "about": "Le Pucci Bijou is run by Tara Green and Tonja Carranza, a mom and daughter team native to Amarillo with a combined 29 years of experience. They work at each dog's own pace to earn its trust, and new puppies start with Puppy Practice, a few gentle visits to get used to the brush, the tub, the dryer and the clippers.",
+  "about_title": "Meet Tara and Tonja",
+  "rating": "5.0",
+  "reviews": "25",
+  "extra_rating": "",
+  "phone": "(806) 310-3459",
+  "booking": "https://lepuccibijoudoggroomingparlor.groomore.com/?direct=1",
+  "booking_label": "Book online",
+  "barbers": [
+   "Puppy Practice",
+   "Senior comfort grooms",
+   "Full grooms",
+   "Bath and brush"
+  ],
+  "services": [],
+  "services_note": "Full grooms, baths and Puppy Practice for young dogs. The best way to reach the shop is a text.",
+  "quotes": [
+   "Amazing groomers/ staff work hard and my 3 babies love them so much!"
+  ],
+  "hours": [],
+  "address": "7639 Canyon Dr, Amarillo, TX",
+  "visit_title": "Location",
+  "cta_title": "Ready for a fresh groom?",
+  "cta_sub": "Book online or text the shop."
  }
 ]
