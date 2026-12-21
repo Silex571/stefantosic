@@ -4904,5 +4904,79 @@
   "visit_title": "We come to you",
   "cta_title": "Ready for a clean car?",
   "cta_sub": "Email or call Ashton to book your detail."
+ },
+ {
+  "slug": "puptunias",
+  "name": "Puptunias Mobile Grooming",
+  "short": "Puptunias",
+  "city": "Phoenix",
+  "state": "AZ",
+  "eyebrow": "Mobile dog and cat grooming in the Phoenix Valley",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "One on one grooming for dogs and cats, right at your door. No cages, no car rides.",
+  "about": "Puptunias was founded by Maria, a certified professional groomer with Pet First Aid and CPR certification. She grooms one pet at a time in her mobile van, so there are no crowded salons and no waiting in a cage. Dogs and cats, first puppy grooms and regulars, across the West Valley, Central Phoenix and select East Valley route days.",
+  "about_title": "Meet Maria",
+  "rating": "5.0",
+  "reviews": "83",
+  "extra_rating": "",
+  "phone": "(623) 272-5553",
+  "booking": "https://tr.ee/4pwn1TEdbX",
+  "booking_label": "Request an appointment",
+  "barbers": [
+   "Luxury full groom",
+   "Bath and brush",
+   "Cat grooming",
+   "Creative grooming"
+  ],
+  "services": [],
+  "services_note": "Full grooms with bath, haircut, blow dry, nails and ears. Bath and brush for breeds that don't need a haircut. Gentle cat grooming, and safe pet friendly color for creative grooms.",
+  "quotes": [
+   "I love that she doesn’t have to wait all day in a cage for her turn!",
+   "Super responsive, professional and most importantly does an amazing job on our two poodles."
+  ],
+  "hours": [],
+  "address": "Serving Buckeye, Goodyear, Surprise, Glendale, Avondale, Litchfield Park, El Mirage, Phoenix and Laveen",
+  "directions": false,
+  "visit_title": "We come to you",
+  "cta_title": "Ready for a stress free groom?",
+  "cta_sub": "Request an appointment or text Maria."
+ },
+ {
+  "slug": "cruz-control-detailing",
+  "name": "Cruz Control Mobile Detailing",
+  "short": "Cruz Control",
+  "city": "New Jersey",
+  "state": "NJ",
+  "eyebrow": "Mobile auto detailing across New Jersey",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "Katie and Jordan bring a fully equipped truck to your driveway. Clean, maintain, protect.",
+  "about": "Cruz Control is a mobile detailing business run by Katie and Jordan, serving New Jersey. They work on every kind of vehicle, from daily drivers and work trucks to luxury cars, trailers, boats and RVs, with proper techniques to clean, restore and protect it, right where it is parked.",
+  "about_title": "Meet Katie and Jordan",
+  "rating": "5.0",
+  "reviews": "22",
+  "extra_rating": "",
+  "phone": "(609) 741-1347",
+  "booking": "mailto:cruzcardetail@gmail.com?subject=Detail%20appointment",
+  "booking_label": "Book a detail",
+  "barbers": [
+   "Full interior and exterior",
+   "Paint correction",
+   "Ceramic coating",
+   "Boats and RVs"
+  ],
+  "services": [],
+  "services_note": "Full interior and exterior details, paint correction, ceramic coating, headlight restoration and engine bay detailing. Weekly, biweekly and monthly maintenance plans available.",
+  "quotes": [
+   "He came to our home with a fully equipped truck and did not require any thing from us.",
+   "We have used Cruz control on numerous occasions to clean our motor home and jeep."
+  ],
+  "hours": [],
+  "address": "Serving New Jersey",
+  "directions": false,
+  "visit_title": "We come to you",
+  "cta_title": "Is your car overdue for a detail?",
+  "cta_sub": "Email or call Jordan to book."
  }
 ]
