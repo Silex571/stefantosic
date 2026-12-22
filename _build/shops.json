@@ -4978,5 +4978,231 @@
   "visit_title": "We come to you",
   "cta_title": "Is your car overdue for a detail?",
   "cta_sub": "Email or call Jordan to book."
+ },
+ {
+  "slug": "leons-prestige-detailing",
+  "name": "Leon's Prestige Auto Detailing",
+  "short": "Leon's Prestige",
+  "city": "Kansas City area",
+  "state": "KS",
+  "eyebrow": "Family owned mobile detailing in the Kansas City area",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "Andres Leon and his family bring the detail to your driveway, from a quick wash to a 10 year ceramic coat.",
+  "about": "Leon's Prestige Auto Detailing is a family owned business run by Andres Leon, together with his wife and their daughters. They live locally in Kansas and treat every customer like family, with meticulous attention to detail on every car, motorcycle and boat they work on.",
+  "about_title": "Meet Andres and the family",
+  "rating": "5.0",
+  "reviews": "37",
+  "extra_rating": "",
+  "phone": "(913) 296-0325",
+  "booking": "https://leons-prestige-detailing.square.site/",
+  "booking_label": "Book a detail",
+  "barbers": [
+   "Full details",
+   "Ceramic coating",
+   "Paint correction",
+   "Motorcycles and boats"
+  ],
+  "services": [],
+  "services_note": "Full interior and exterior details, maintenance details, ceramic coatings from 1 to 10 years, 1 to 3 step paint correction, headlight restoration, window tinting, power washing, plus boats, motorcycles and even private aircraft.",
+  "quotes": [
+   "Andres did an excellent job getting it ready, the car looks and feels brand new!!",
+   "Outstanding work! Interior looks brand new again!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "Mobile across the Kansas City area",
+  "directions": false,
+  "visit_title": "We come to you",
+  "cta_title": "Is your car ready for a real detail?",
+  "cta_sub": "Book online or call Andres."
+ },
+ {
+  "slug": "modern-edge-barbershop",
+  "name": "The Modern Edge Barbershop",
+  "short": "Modern Edge",
+  "city": "Eau Claire",
+  "state": "WI",
+  "tagline": "Classic barbershop traditions with modern style, one chair, one barber who remembers how you like it.",
+  "about": "The Modern Edge is Kali's barbershop on Mondovi Rd in Eau Claire. The owner is the one who cuts your hair, from men's full service cuts to beard trims and straight razor shaves.",
+  "about_title": "Meet Kali",
+  "address": "1106 Mondovi Rd, Suite 224, Eau Claire, WI 54701",
+  "phone": "(715) 571-1993",
+  "rating": "5.0",
+  "reviews": "47",
+  "extra_rating": "",
+  "booking": "https://the-modern-edge-barbershop.square.site/",
+  "booking_label": "Book with Kali",
+  "hours": [
+   [
+    "Monday",
+    "12 PM - 6:30 PM"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 6:30 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 6:30 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 6:30 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 4 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 12 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "barbers": [
+   "Kali"
+  ],
+  "services": [],
+  "services_note": "Men's full service cuts, beard trims and straight razor shaves. See every service and price when you book.",
+  "quotes": [
+   "The business owner is the one who personally cuts the hair, and you can really tell that she takes pride in her business and work.",
+   "Was able to make it work even though she was fully booked.",
+   "Takes a real good mental note on how you like your hair style and perfects it with every visit!!"
+  ]
+ },
+ {
+  "slug": "flex-appeal-training",
+  "name": "Flex Appeal Training & Nutrition",
+  "short": "Flex Appeal",
+  "city": "Ogden",
+  "state": "UT",
+  "eyebrow": "Personal training and nutrition coaching in Ogden",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "Helping real people build real strength. Custom plans, no gimmicks, just results.",
+  "about": "Flex Appeal is Wendy's personal training and nutrition coaching studio on Washington Blvd in Ogden. Stronger bodies, smarter nutrition and lasting change, with a training and nutrition plan built for each client.",
+  "about_title": "Train with Wendy",
+  "address": "747 Washington Blvd, Ogden, UT 84404",
+  "phone": "(801) 668-3194",
+  "rating": "5.0",
+  "reviews": "22",
+  "extra_rating": "",
+  "booking": "https://flex-appeal-training-nutrition.square.site/",
+  "booking_label": "Book a session",
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "9 AM - 5 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "barbers": [
+   "Personal training",
+   "Nutrition coaching",
+   "Custom plans",
+   "Strength training"
+  ],
+  "services": [],
+  "services_note": "One on one personal training and nutrition coaching with custom plans. See every option when you book.",
+  "quotes": [
+   "It's incredibly motivating to know that I’m getting stronger with every workout.",
+   "Her prices are great and her new gym is first rate.",
+   "I’ve worked directly with Wendy for a year and have seen real progress."
+  ],
+  "visit_title": "Find the studio",
+  "cta_title": "Ready to get stronger?",
+  "cta_sub": "Book your first session with Wendy."
+ },
+ {
+  "slug": "sarah-flores-tattoo",
+  "name": "Sarah Flores Tattoo",
+  "short": "Sarah Flores",
+  "city": "Boulder",
+  "state": "CO",
+  "eyebrow": "Fine line tattoos in Boulder",
+  "stripe": false,
+  "chip_icon": "&#9733;",
+  "tagline": "Fine line, illustrative, abstract and ornamental tattoos in a calm new studio.",
+  "about": "Sarah is a fine line tattoo artist specializing in illustrative, abstract and ornamental work. Through her studies of fine art, she brings a unique style to tattooing, along with her own flash pieces and jewelry.",
+  "about_title": "Meet Sarah",
+  "address": "1105 Spruce St, Boulder, CO 80302",
+  "phone": "",
+  "rating": "5.0",
+  "reviews": "21",
+  "extra_rating": "",
+  "booking": "https://saraheflorestattoos.square.site/",
+  "booking_label": "Book your tattoo",
+  "hours": [],
+  "barbers": [
+   "Fine line",
+   "Illustrative",
+   "Abstract",
+   "Ornamental"
+  ],
+  "services": [],
+  "services_note": "Custom fine line pieces and flash. Book your tattoo online and Sarah will be in touch.",
+  "quotes": [
+   "Sarah is such a talented artist, especially with dainty and fine line work!!",
+   "My tattoos are over a year healed and look even more special as time goes on.",
+   "Her space is so welcoming and fills you with the best energy."
+  ],
+  "visit_title": "Visit the new studio",
+  "cta_title": "Have an idea for your next piece?",
+  "cta_sub": "Book online with Sarah."
  }
 ]
