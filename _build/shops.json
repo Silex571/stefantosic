@@ -5357,5 +5357,166 @@
   "visit_title": "Find us",
   "cta_title": "Time for a fresh groom?",
   "cta_sub": "Call Jenny to book your dog's next visit."
+ },
+ {
+  "slug": "tutor-me-albuquerque",
+  "name": "Tutor-Me Albuquerque",
+  "short": "Tutor-Me",
+  "city": "Albuquerque",
+  "state": "NM",
+  "eyebrow": "Tutoring in Albuquerque, New Mexico",
+  "tagline": "One on one tutoring with Sandra for K-12 students, from homework help to ACT and SAT prep.",
+  "about_title": "Meet Sandra",
+  "about": "Tutor-Me is a women-owned tutoring center in Albuquerque led by Sandra Akkad. Each student starts with an assessment, then gets a plan built around what they need, from homework and reading to math, science and test prep. Parents say Sandra is patient, truly cares about every student, and that their kids now look forward to learning.",
+  "address": "5850 Eubank Blvd NE B-21A, Albuquerque, NM 87111",
+  "phone": "(505) 307-4170",
+  "barbers": [
+   "Homework help",
+   "Reading and writing",
+   "Math and science",
+   "ACT, SAT and PSAT prep",
+   "Online sessions"
+  ],
+  "services": [],
+  "services_note": "Call, text or email Sandra to set up a first assessment for your student.",
+  "booking": "mailto:tutormekids@gmail.com?subject=Tutoring%20question",
+  "booking_label": "Email Sandra",
+  "hours": [],
+  "rating": "5.0",
+  "reviews": "33",
+  "extra_rating": "",
+  "quotes": [
+   "This tutoring center has been an exceptional experience for our family.",
+   "Truly cares for the students that she meets with.",
+   "Sandra is an amazing tutor."
+  ],
+  "chip_icon": "&#128218;",
+  "stripe": false,
+  "visit_title": "Find us",
+  "cta_title": "Ready to help your student?",
+  "cta_sub": "Call or text Sandra to get started."
+ },
+ {
+  "slug": "mr-handsome-barbershop",
+  "name": "Mr Handsome Barbershop",
+  "short": "Mr Handsome",
+  "city": "Ferndale",
+  "state": "MI",
+  "tagline": "Sharp cuts and beard work on Nine Mile, with a putting green while you wait.",
+  "about_title": "About the shop",
+  "about": "Mr Handsome Barbershop is on W Nine Mile Rd in Ferndale, open seven days a week. Clients come back for barbers like Danny, who helps you figure out the best cut for you, and for a clean, well kept shop. There is even a small putting area to work on your short game while you wait.",
+  "address": "513 W Nine Mile Rd, Ferndale, MI 48220",
+  "phone": "",
+  "barbers": [
+   "Danny"
+  ],
+  "services": [],
+  "services_note": "Haircuts and beard trims. See every service and price when you book online.",
+  "booking": "https://mr-handsome-barbershop.square.site/s/appointments",
+  "booking_label": "Book online",
+  "hours": [
+   [
+    "Monday",
+    "10 AM - 8 PM"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 8 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 8 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 8 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 8 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 7 PM"
+   ],
+   [
+    "Sunday",
+    "10 AM - 5 PM"
+   ]
+  ],
+  "rating": "5.0",
+  "reviews": "243",
+  "extra_rating": "",
+  "quotes": [
+   "Great experience with Danny at Mr. Handsome Barbershop!",
+   "Danny is a great barber.",
+   "They also have a small putting area to work on your short game while you wait!!"
+  ]
+ },
+ {
+  "slug": "luxury-lash-by-lauryn",
+  "name": "Luxury Lash By Lauryn",
+  "short": "Luxury Lash",
+  "city": "Baraboo",
+  "state": "WI",
+  "eyebrow": "Lash extensions in the Wisconsin Dells area",
+  "tagline": "Classic, hybrid, wet set and volume lashes by Lauryn, a 3x certified lash artist.",
+  "about_title": "Meet Lauryn",
+  "about": "Lauryn is a 3x certified lash artist working from a women-owned studio on the Lake Delton side of the Wisconsin Dells area. She has lashed over 300 pairs of eyes and picks each set to suit your eye and face shape. Clients say she explains everything first, checks for allergies, and keeps her prices fair.",
+  "address": "S2634 County Hwy BD Ste 2, Baraboo, WI 53913",
+  "phone": "(608) 567-9873",
+  "barbers": [
+   "Classic set",
+   "Hybrid set",
+   "Wispy or wet set",
+   "Volume set",
+   "Mega volume"
+  ],
+  "services": [],
+  "services_note": "Not sure which set to pick? Choose any set when you book and Lauryn will help you decide at the start of your appointment.",
+  "booking": "https://luxurylashbylauryn.square.site/s/appointments",
+  "booking_label": "Book with Lauryn",
+  "hours": [
+   [
+    "Monday",
+    "12 PM - 4 PM"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 4:30 PM"
+   ],
+   [
+    "Wednesday",
+    "Closed"
+   ],
+   [
+    "Thursday",
+    "10 AM - 4:30 PM"
+   ],
+   [
+    "Friday",
+    "10 AM - 3 PM"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "rating": "4.8",
+  "reviews": "21",
+  "extra_rating": "",
+  "quotes": [
+   "Lauryn explained everything before she started & made sure to check for any allergens.",
+   "My lashes look gorgeous every time and pricing is very fair.",
+   "Lauryn does fabulous work."
+  ],
+  "chip_icon": "&#10024;",
+  "stripe": false,
+  "cta_title": "Ready for new lashes?",
+  "cta_sub": "Book online, or text Lauryn if you need a different time."
  }
 ]
