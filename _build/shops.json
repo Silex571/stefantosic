@@ -5519,5 +5519,325 @@
   "stripe": false,
   "cta_title": "Ready for new lashes?",
   "cta_sub": "Book online, or text Lauryn if you need a different time."
+ },
+ {
+  "slug": "avila-mobile-mechanic",
+  "name": "Avila Mobile Mechanic",
+  "short": "Avila",
+  "city": "Lakeville",
+  "state": "MN",
+  "eyebrow": "Mobile mechanic in the Twin Cities south metro, Minnesota",
+  "stripe": false,
+  "chip_icon": "&#128295;",
+  "tagline": "Honest diagnostics, maintenance and repairs done at your home or work, open late every day.",
+  "about_title": "A husband and wife business",
+  "about": "Avila Mobile Mechanic is a locally owned, husband and wife business serving the Twin Cities south metro, from Lakeville and Apple Valley to Burnsville, Eagan and Northfield. The mechanic has over a decade of hands-on experience, including Audi, BMW and Volkswagen. No upselling and no unnecessary services, just fair prices and repairs done where your car is parked.",
+  "rating": "5.0",
+  "reviews": "37",
+  "extra_rating": "",
+  "phone": "(507) 861-0971",
+  "booking": "https://avila-mobile-mechanic.square.site/",
+  "booking_label": "Request an appointment",
+  "barbers": [
+   "Diagnostics",
+   "Routine maintenance",
+   "Brakes and repairs",
+   "German makes",
+   "Open late"
+  ],
+  "services": [],
+  "services_note": "Tell us what your car needs and pick text or call. An extra travel fee may apply outside the usual area.",
+  "quotes": [
+   "Friendly, on time, professional and great service.",
+   "He has fair pricing and is very knowledgeable about cars.",
+   "A1 definitely coming back for the rest of the car"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8 AM - 8 PM"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 8 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 8 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 8 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 8 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 8 PM"
+   ],
+   [
+    "Sunday",
+    "8 AM - 8 PM"
+   ]
+  ],
+  "address": "Serving Lakeville, Apple Valley, Burnsville, Eagan and the south metro",
+  "directions": false,
+  "visit_title": "Hours and service area",
+  "cta_title": "Car acting up?",
+  "cta_sub": "Send a request or call or text us."
+ },
+ {
+  "slug": "titos-mobile-mechanic",
+  "name": "Titos Mobile Mechanic LLC",
+  "short": "Titos",
+  "city": "Brandon",
+  "state": "FL",
+  "eyebrow": "Mobile mechanic in Hillsborough and Polk County, Florida",
+  "stripe": false,
+  "chip_icon": "&#128295;",
+  "tagline": "Brakes, diagnostics, A/C and oil changes in your driveway, plus free second opinions on shop estimates.",
+  "about_title": "We come to you",
+  "about": "Titos Mobile Mechanic brings the shop to you across Hillsborough, Polk County and the surrounding areas. From brakes and rotors to A/C recharges, coolant flushes and pre-purchase inspections, the work gets done at your home or job. Got an estimate from another shop? Book a free second opinion and get a straight answer.",
+  "rating": "5.0",
+  "reviews": "67",
+  "extra_rating": "",
+  "phone": "(813) 551-9249",
+  "booking": "https://titos-mobile-mechanic-llc.square.site/",
+  "booking_label": "Book a service",
+  "barbers": [
+   "Brake pads and rotors",
+   "Engine diagnostics",
+   "A/C recharge",
+   "Oil changes",
+   "Second opinions"
+  ],
+  "services": [],
+  "services_note": "See every service and price when you book. A small travel fee applies to all visits.",
+  "quotes": [
+   "He was quick to arrive didn’t wait long at all.",
+   "Called Titos about the front brakes. Got here about an hour later",
+   "got the work completed in little to no time, and the cost of very affordable."
+  ],
+  "hours": [],
+  "address": "Serving Hillsborough, Polk County and surrounding areas",
+  "directions": false,
+  "visit_title": "Service area",
+  "cta_title": "Need a mechanic today?",
+  "cta_sub": "Book online or call or text Titos."
+ },
+ {
+  "slug": "make-your-day-cakes",
+  "name": "Make Your Day Cakes",
+  "short": "Make Your Day",
+  "city": "Sioux Falls",
+  "state": "SD",
+  "eyebrow": "Custom cakes in Sioux Falls, South Dakota",
+  "stripe": false,
+  "chip_icon": "&#127856;",
+  "tagline": "Custom cakes, cupcakes and wedding cakes by Fabre, plus beginner cake decorating classes.",
+  "about_title": "Meet Fabre",
+  "about": "Make Your Day Cakes is Fabre's home-based custom cakery in Sioux Falls. She makes birthday, baby shower and wedding cakes, cupcakes and mini vintage heart cakes, and she teaches beginner-friendly cake decorating classes. Clients say her cakes taste as good as they look, and that her classes are relaxed, fun and hands-on.",
+  "rating": "5.0",
+  "reviews": "45",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "https://makeyourdaycakessf.square.site/order-form",
+  "booking_label": "Request a cake",
+  "barbers": [
+   "Custom cakes",
+   "Cupcakes",
+   "Wedding cakes",
+   "Mini heart cakes",
+   "Decorating classes"
+  ],
+  "services": [],
+  "services_note": "Orders are open up to 6 months ahead. Wedding cakes start with a consultation and a tasting box.",
+  "quotes": [
+   "These were absolutely perfect and of course delicious!",
+   "These cupcakes were perfect for our event, thank you!",
+   "Hands down the best tasting cake Sydnie and I have ever had!"
+  ],
+  "hours": [],
+  "address": "Sioux Falls, South Dakota",
+  "directions": false,
+  "visit_title": "Where we bake",
+  "cta_title": "Planning a celebration?",
+  "cta_sub": "Send an order request and Fabre will get back to you."
+ },
+ {
+  "slug": "baked-by-ten",
+  "name": "Baked by Ten",
+  "short": "Baked by Ten",
+  "city": "Charlotte",
+  "state": "NC",
+  "eyebrow": "Custom cakes in Charlotte, North Carolina",
+  "stripe": false,
+  "chip_icon": "&#127856;",
+  "tagline": "Custom cakes, cupcakes, dipped treats and wedding cakes by Ten, a woman-owned home bakery.",
+  "about_title": "Meet Ten",
+  "about": "Baked by Ten is a woman-owned, home-based bakery in Charlotte run by Teni, known as Ten. Born and raised in Harlem, she launched Baked by Ten in 2024 and now makes birthday, wedding and party cakes for clients who travel in from Atlanta, Raleigh, South Carolina and beyond. Clients say her cakes look stunning, taste even better, and that she is easy to work with.",
+  "rating": "5.0",
+  "reviews": "21",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "https://bakedbyten.square.site/order-forms",
+  "booking_label": "Start an order",
+  "barbers": [
+   "Custom cakes",
+   "Wedding cakes",
+   "Cupcakes",
+   "Mini cakes",
+   "Dipped treats"
+  ],
+  "services": [],
+  "services_note": "Please order 2 to 3 weeks ahead, or about 60 days for weddings. Curbside pickup from 9 AM to 5 PM.",
+  "quotes": [
+   "Our wedding cake was absolutely perfect!",
+   "the cake didn’t just look beautiful it tasted divine.",
+   "Ten is so easy to work with and she’s extremely prompt!!"
+  ],
+  "hours": [],
+  "address": "Charlotte, North Carolina",
+  "directions": false,
+  "visit_title": "Where we bake",
+  "cta_title": "Have a cake in mind?",
+  "cta_sub": "Fill out an order form and Ten will send you a quote."
+ },
+ {
+  "slug": "service-with-spirit",
+  "name": "Service with Spirit",
+  "short": "Service with Spirit",
+  "city": "Western North Carolina",
+  "state": "NC",
+  "eyebrow": "Handyman and property care in Western North Carolina",
+  "stripe": false,
+  "chip_icon": "&#128296;",
+  "tagline": "Repairs, carpentry, gutters, locks and gas logs for homes, cabins and vacation rentals.",
+  "about_title": "Meet Matt",
+  "about": "Service with Spirit is Matt's handyman and property care business, built on years of property maintenance experience and the promise of treating your home like our own. He handles everything from smoke detector batteries to accent walls, log siding, gutters, keypad locks and gas log repairs, for homes and vacation rentals alike. Clients say he shows up when he says he will and keeps his prices fair.",
+  "rating": "5.0",
+  "reviews": "32",
+  "extra_rating": "",
+  "phone": "(828) 209-8911",
+  "booking": "https://servicewithspirit.square.site/",
+  "booking_label": "Book a visit",
+  "barbers": [
+   "General repairs",
+   "Custom carpentry",
+   "Gutters",
+   "Locks and lock boxes",
+   "Gas log repair"
+  ],
+  "services": [],
+  "services_note": "After hours and weekends are on call. Out of state owners welcome.",
+  "quotes": [
+   "He shows up when he says he will and does outstanding work.",
+   "Fast and Reliable service!",
+   "Did a great job replacing several ceiling fans and replaced a gutter down spout."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "On call"
+   ],
+   [
+    "Sunday",
+    "On call"
+   ]
+  ],
+  "address": "Serving homes, cabins and rentals in Western North Carolina",
+  "directions": false,
+  "visit_title": "Hours",
+  "cta_title": "Got a project waiting?",
+  "cta_sub": "Book online or call Matt."
+ },
+ {
+  "slug": "paws-4-thought",
+  "name": "Paws 4 Thought",
+  "short": "Paws 4 Thought",
+  "city": "Hooper",
+  "state": "UT",
+  "eyebrow": "Dog boarding and grooming in Hooper, Utah",
+  "stripe": false,
+  "chip_icon": "&#128062;",
+  "tagline": "Boarding in extra large indoor and outdoor kennels, and grooming from a team that knows every breed.",
+  "about_title": "Always on site",
+  "about": "Paws 4 Thought K-9 Retreat in Hooper is a boarding and grooming home for dogs, and the team lives right on site with them. Each indoor kennel opens onto its own outdoor run, small dogs get heated floors, and grooming comes from people who know how every breed should look. Owners say their dogs are happy, well cared for and excited to come back.",
+  "rating": "4.6",
+  "reviews": "82",
+  "extra_rating": "",
+  "phone": "(801) 985-2275",
+  "booking": "tel:+18019852275",
+  "booking_label": "Call to book",
+  "barbers": [
+   "Dog boarding",
+   "Bath and brush",
+   "Full grooming",
+   "Nail and ear care",
+   "Conformation class"
+  ],
+  "services": [],
+  "services_note": "After hours pickup on weekends and holidays can be arranged for a small extra charge.",
+  "quotes": [
+   "We love Paws 4 Thought!",
+   "They always take such good care of our dogs.",
+   "Kyle and his Paws 4 Thought team came highly recommended, and we couldn't be more grateful."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 12 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "4843 S 4300 W, Hooper, UT 84315",
+  "visit_title": "Hours and location",
+  "cta_title": "Heading out of town?",
+  "cta_sub": "Call to book a stay or a grooming spot."
  }
 ]
