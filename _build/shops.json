@@ -5839,5 +5839,321 @@
   "visit_title": "Hours and location",
   "cta_title": "Heading out of town?",
   "cta_sub": "Call to book a stay or a grooming spot."
+ },
+ {
+  "slug": "urban-escape-salon",
+  "name": "Urban Escape Salon",
+  "short": "Urban Escape",
+  "city": "Joplin",
+  "state": "MO",
+  "eyebrow": "Hair and lash studio in Joplin, Missouri",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Lashes, color, extensions and facials in downtown Joplin, with Skyeler and the Urban Escape team.",
+  "about_title": "About the salon",
+  "about": "Urban Escape Salon sits on W 2nd St in downtown Joplin. Skyeler and the team do lash extensions, hair extensions, color, makeup, facials and waxing. Clients say she is sweet and gentle, specializes in blonde, and always has her clients' best interest in mind.",
+  "rating": "4.8",
+  "reviews": "41",
+  "extra_rating": "",
+  "phone": "(417) 434-6533",
+  "booking": "https://skyeler-michelle-beauty.square.site/",
+  "booking_label": "Book online",
+  "barbers": [
+   "Lash extensions",
+   "Hair extensions",
+   "Color",
+   "Makeup",
+   "Facials",
+   "Waxing"
+  ],
+  "services": [],
+  "services_note": "See every service and price when you book online.",
+  "quotes": [
+   "Skyeler always does The BEST job on my hair and lashes :) she’s sweet and gentle.",
+   "She specializes in blonde and makes my blonder hair look natural.",
+   "Going to get my hair done is so fun!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 7 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 3 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "107 W 2nd St, Joplin, MO 64801",
+  "visit_title": "Hours and location",
+  "cta_title": "Ready for fresh lashes?",
+  "cta_sub": "Pick your service and time online."
+ },
+ {
+  "slug": "white-rabbit-tattoo",
+  "name": "White Rabbit Art & Tattoo Company",
+  "short": "White Rabbit",
+  "city": "Frankfort",
+  "state": "KY",
+  "eyebrow": "Tattoo and piercing studio in Frankfort, Kentucky",
+  "stripe": false,
+  "chip_icon": "&#9998;",
+  "tagline": "Custom tattoos and piercings on Versailles Rd, from a crew that makes first timers feel at home.",
+  "about_title": "About the studio",
+  "about": "White Rabbit Art & Tattoo Company is on Versailles Rd in Frankfort. Clients say the artists love what they do, the piercers explain healing and aftercare clearly, and even people who were nervous about tattoo shops felt welcome here. A deposit of $50 per hour booked holds your appointment and comes off the total of the finished tattoo.",
+  "rating": "4.7",
+  "reviews": "80",
+  "extra_rating": "",
+  "phone": "(859) 407-9779",
+  "booking": "https://white-rabbit-art-tattoo-company.square.site/",
+  "booking_label": "Book a session",
+  "barbers": [
+   "Custom tattoos",
+   "Shop minimum tattoos",
+   "Palm size pieces",
+   "Hourly sessions",
+   "Piercings"
+  ],
+  "services": [],
+  "services_note": "Deposit is $50 per hour booked and comes off the total of the finished tattoo. Reschedule more than 48 hours ahead to keep it.",
+  "quotes": [
+   "My experience with White Rabbit was unforgettable!!",
+   "Jen is knowledgeable, professional and easy to talk to.",
+   "But the people at this shop were welcoming and friendly."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "Closed"
+   ],
+   [
+    "Wednesday",
+    "1 PM - 8 PM"
+   ],
+   [
+    "Thursday",
+    "1 PM - 8 PM"
+   ],
+   [
+    "Friday",
+    "1 PM - 8 PM"
+   ],
+   [
+    "Saturday",
+    "1 PM - 8 PM"
+   ],
+   [
+    "Sunday",
+    "1 PM - 6 PM"
+   ]
+  ],
+  "address": "1410 Versailles Rd Ste 5, Frankfort, KY 40601",
+  "visit_title": "Hours and location",
+  "cta_title": "Got an idea for your next piece?",
+  "cta_sub": "Book online and hold your spot with a deposit."
+ },
+ {
+  "slug": "the-lab-barber-studio",
+  "name": "The Lab Barber Studio",
+  "short": "The Lab",
+  "city": "Kansas City",
+  "state": "MO",
+  "eyebrow": "Barber studio in Kansas City, Missouri",
+  "tagline": "A barber studio for all, inside Sola Salons in the Crossroads.",
+  "about_title": "About the studio",
+  "about": "The Lab Barber Studio is Emmah's private suite in the Sola Salons building on E 19th St, in the Crossroads. Clients call her detail oriented and a fun conversationalist, and one traveler ranks his cut with Emmah in his personal top three worldwide. Park free on the street or in the garage off E 20th St, come in the side door on 19th St, and Suite 932 is two doors down on the right.",
+  "rating": "4.8",
+  "reviews": "23",
+  "extra_rating": "",
+  "phone": "(402) 953-7084",
+  "booking": "https://the-lab-barber-studio.square.site/s/appointments",
+  "booking_label": "Book online",
+  "barbers": [
+   "Emmah"
+  ],
+  "services": [],
+  "services_note": "See every service and price when you book online.",
+  "quotes": [
+   "Great local barber. Emmah did a great job.",
+   "She is very detail oriented and good at her profession.",
+   "I can confidently say that my haircut with Emmah in Kansas City is in my personal top 3."
+  ],
+  "hours": [],
+  "address": "441 E 19th St Ste 932, Kansas City, MO 64108",
+  "visit_title": "Finding the studio",
+  "cta_title": "Ready for a fresh cut?"
+ },
+ {
+  "slug": "jm-barbershop-fargo",
+  "name": "JM Barbershop",
+  "short": "JM Barbershop",
+  "city": "Fargo",
+  "state": "ND",
+  "eyebrow": "Barbershop in Fargo, North Dakota",
+  "tagline": "Meticulous cuts and beard trims on 44th St S, open seven days a week.",
+  "about_title": "About the shop",
+  "about": "JM Barbershop is on 44th St S in Fargo, with 191 five star reviews on Google. Clients say Jeevan takes his time to make sure everything looks right, and even people with hair that is hard to cut leave looking fresh. Men's and kids' cuts, beard trims and veteran and 65+ pricing, open seven days a week.",
+  "rating": "5.0",
+  "reviews": "191",
+  "extra_rating": "",
+  "phone": "(701) 289-5843",
+  "booking": "https://jm-barbershop.square.site/",
+  "booking_label": "Book online",
+  "barbers": [
+   "Jeevan"
+  ],
+  "services": [
+   [
+    "Men's and kids' standard haircut",
+    "30 minutes",
+    "$35"
+   ],
+   [
+    "Men's and kids' specialty haircut",
+    "30 minutes",
+    "$40"
+   ],
+   [
+    "Haircut and beard trim",
+    "40 minutes",
+    "$45"
+   ],
+   [
+    "Veterans and 65+",
+    "30 minutes",
+    "$30"
+   ],
+   [
+    "Simple design",
+    "Add on",
+    "$5"
+   ],
+   [
+    "Hair wash",
+    "Add on",
+    "$5"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "Definitely found my new go-to barber!",
+   "He is meticulous and makes certain he understands what you are looking for.",
+   "I came in with some real shag going on and he got me looking fresh!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "10 AM - 6:30 PM"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 6:30 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 6:30 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 6:30 PM"
+   ],
+   [
+    "Friday",
+    "10 AM - 6:30 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 5 PM"
+   ],
+   [
+    "Sunday",
+    "10 AM - 2 PM"
+   ]
+  ],
+  "address": "5159 44th St S #2C, Fargo, ND 58104",
+  "visit_title": "Hours and location"
+ },
+ {
+  "slug": "heathers-fabulous-dog-training",
+  "name": "Heather's Fabulous Dog Training & Care",
+  "short": "Heather's Fabulous",
+  "city": "Galesburg",
+  "state": "IL",
+  "eyebrow": "Dog training and care in Galesburg, Illinois",
+  "stripe": false,
+  "chip_icon": "&#128062;",
+  "tagline": "Puppy classes, private training, walks and sitting from a certified trainer who treats every dog like her own.",
+  "about_title": "Meet Heather",
+  "about": "Heather Jacobs has worked with dogs for over 30 years and has trained pet dogs since 2017. She is a Certified Dog Trainer through Animal Behavior College, an AKC Certified Test Evaluator, certified in Pet CPR and First Aid, and a handler with the Alliance of Therapy Dogs. As she puts it, dog training is just as much about training the people.",
+  "rating": "5.0",
+  "reviews": "27",
+  "extra_rating": "",
+  "phone": "(309) 351-1025",
+  "booking": "tel:+13093511025",
+  "booking_label": "Call Heather",
+  "barbers": [
+   "S.T.A.R. Puppy classes",
+   "Basic and leash training",
+   "Canine Good Citizen evaluations",
+   "Walks and potty visits",
+   "Dog sitting"
+  ],
+  "services": [
+   [
+    "S.T.A.R. Puppy group class",
+    "6 weeks",
+    "$200"
+   ],
+   [
+    "Sitting or walk visit",
+    "30 minutes",
+    "$30"
+   ],
+   [
+    "Sitting or walk visit",
+    "60 minutes",
+    "$40"
+   ],
+   [
+    "Overnight visit",
+    "9 PM to 7 AM",
+    "$145"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "Have had great experience with Heather as a trainer.",
+   "You can tell she truly loves dogs and wants to help them",
+   "She came highly recommended and I could see why!"
+  ],
+  "hours": [],
+  "address": "Galesburg, IL",
+  "directions": false,
+  "visit_title": "Where Heather works",
+  "cta_title": "Ready to start training?",
+  "cta_sub": "Call or text Heather to talk about your dog."
  }
 ]
