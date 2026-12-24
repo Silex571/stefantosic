@@ -6155,5 +6155,130 @@
   "visit_title": "Where Heather works",
   "cta_title": "Ready to start training?",
   "cta_sub": "Call or text Heather to talk about your dog."
+ },
+ {
+  "slug": "paradise-lawn-care",
+  "name": "Paradise Lawn Care & Pressure Washing",
+  "short": "Paradise Lawn Care",
+  "city": "Atlanta",
+  "state": "GA",
+  "eyebrow": "Lawn care and pressure washing in metro Atlanta",
+  "stripe": false,
+  "chip_icon": "&#127807;",
+  "tagline": "Lawn care, mulch and pressure washing for homes around metro Atlanta, booked online in a minute.",
+  "about_title": "About Paradise",
+  "about": "Paradise Lawn Care & Pressure Washing keeps yards and homes around metro Atlanta looking their best, from regular lawn care and fresh mulch to pressure washing houses and driveways. Clients mention Chris by name for his care, his know-how and the tips he shares on keeping a yard in shape.",
+  "rating": "5.0",
+  "reviews": "21",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "https://paradise-lawn-care-pressure-washing.square.site/",
+  "booking_label": "Book online",
+  "barbers": [
+   "Lawn care",
+   "Mulch",
+   "Pressure washing",
+   "Open 7 days"
+  ],
+  "services": [],
+  "services_note": "Pick a service and a time on the booking page.",
+  "quotes": [
+   "did an amazing job on my lawn and pressure washed my house to perfection!",
+   "Chris is truly an expert in the field",
+   "He brought my yard back to life and is a true professional."
+  ],
+  "hours": [
+   [
+    "Every day",
+    "9 AM to 7 PM"
+   ]
+  ],
+  "address": "Metro Atlanta, GA",
+  "directions": false,
+  "visit_title": "When to reach us",
+  "cta_title": "Ready for a cleaner yard?",
+  "cta_sub": "Book a visit online. It takes less than a minute."
+ },
+ {
+  "slug": "audreys-pampered-pups",
+  "name": "Audrey's Pampered Pups",
+  "short": "Audrey's Pampered Pups",
+  "city": "Treasure Valley",
+  "state": "ID",
+  "eyebrow": "Mobile dog grooming in the Treasure Valley, Idaho",
+  "stripe": false,
+  "chip_icon": "&#128062;",
+  "tagline": "One-on-one grooming at your door, from baths and deshedding to breed haircuts, seven days a week.",
+  "about_title": "Meet Audrey and McKenzie",
+  "about": "Audrey and McKenzie bring experience in competition and show grooming to every appointment. They come to your home seven days a week across the Treasure Valley, so each pup gets one-on-one attention without the noise and waiting of a busy salon.",
+  "rating": "5.0",
+  "reviews": "35",
+  "extra_rating": "",
+  "phone": "(208) 960-4831",
+  "booking": "https://booking.moego.pet/ol/AudreysPampmeredPups/book",
+  "booking_label": "Book online",
+  "barbers": [
+   "Mobile, at your door",
+   "Baths",
+   "Deshedding",
+   "Breed haircuts",
+   "7 days a week"
+  ],
+  "services": [],
+  "services_note": "New clients fill out a short intake form, then pick a time online.",
+  "quotes": [
+   "Having her come to the house is so much less stressful for the dogs.",
+   "she genuinely cares about the emotional state of my dogs during the groom.",
+   "Audrey is absolutely top-notch!"
+  ],
+  "hours": [
+   [
+    "Every day",
+    "8 AM to 6 PM"
+   ]
+  ],
+  "address": "Treasure Valley, ID",
+  "directions": false,
+  "visit_title": "When we groom",
+  "cta_title": "Ready for a spa day at home?",
+  "cta_sub": "Book online or call to talk about your pup."
+ },
+ {
+  "slug": "high-drive-performance-gym",
+  "name": "High Drive Performance Gym",
+  "short": "High Drive",
+  "city": "Edinburg",
+  "state": "TX",
+  "eyebrow": "Private training gym in Edinburg, Texas",
+  "stripe": false,
+  "chip_icon": "&#128170;",
+  "tagline": "Group training for women, strength and conditioning, boxing and one-on-one coaching in a welcoming private gym.",
+  "about_title": "About the gym",
+  "about": "High Drive Performance Gym is a private facility with limited spots in each session, so coaches Vivian and Ricky can watch your form and adjust as you go. Classes run from beginner to advanced, and your first class is free.",
+  "rating": "5.0",
+  "reviews": "49",
+  "extra_rating": "",
+  "phone": "(956) 603-5017",
+  "booking": "https://high-drive-performance-gym.square.site/s/appointments",
+  "booking_label": "Book a session",
+  "barbers": [
+   "Group training for women",
+   "Strength and conditioning",
+   "Boxing fundamentals",
+   "1-on-1 training",
+   "First class free"
+  ],
+  "services": [],
+  "services_note": "See the sessions and book a spot online. Your first class is free.",
+  "quotes": [
+   "Excellent customer care and good quality service from the owner.",
+   "The environment is super welcoming, and I always look forward to my workouts.",
+   "Beginner- Advanced this gym is for everyone!"
+  ],
+  "hours": [],
+  "address": "4623 S Alamo Rd Ste 113, Edinburg, TX 78542",
+  "visit_title": "Find the gym",
+  "cta_title": "Ready for your first class?",
+  "cta_sub": "Your first class is free. Book online or give us a call."
  }
 ]
