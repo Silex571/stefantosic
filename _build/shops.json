@@ -6476,5 +6476,244 @@
   "visit_title": "Find the studio",
   "cta_title": "Ready for your next set?",
   "cta_sub": "Book online in a minute, or call or text Nayelii."
+ },
+ {
+  "slug": "guillotine-barber-co",
+  "name": "Guillotine Barber Co.",
+  "short": "Guillotine",
+  "city": "Oskaloosa",
+  "state": "IA",
+  "eyebrow": "Barbershop in downtown Oskaloosa, Iowa",
+  "tagline": "Sharp fades, clean classics and kids' cuts on South Market Street.",
+  "about_title": "About the shop",
+  "about": "Guillotine Barber Co. is run by owner and barber Andrew Laverty, with apprentice barber Ross Fawcett. Pick your barber, book online in a minute, and walk out feeling sharp. Kids are welcome too, and yes, there is a punching bag.",
+  "rating": "5.0",
+  "reviews": "20",
+  "extra_rating": "",
+  "phone": "(502) 991-1659",
+  "booking": "https://drew-the-barber-103378.square.site/",
+  "booking_label": "Book your cut",
+  "barbers": [
+   "Andrew Laverty, owner and barber",
+   "Ross Fawcett, apprentice barber"
+  ],
+  "services": [],
+  "services_note": "Most cuts run $20 to $40. See the full menu and open times on the booking page.",
+  "quotes": [
+   "Excellent quality and service provided here.",
+   "If you need a haircut in Oskaloosa, it’s the place to be.",
+   "The fade is perfect, super tight and precise on the sides with flawless blending."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "8 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "214 S Market St, Oskaloosa, IA 52577",
+  "cta_title": "Ready for a fresh cut?"
+ },
+ {
+  "slug": "lashtastic-lounge",
+  "name": "LashTastic Lounge",
+  "short": "LashTastic",
+  "city": "Athens",
+  "state": "AL",
+  "eyebrow": "Lash studio in Athens, Alabama",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Custom classic, hybrid and volume lash extensions by Katelyn.",
+  "about_title": "Meet Katelyn",
+  "about": "Katelyn is a certified, licensed and insured lash artist who builds every set around your natural lashes. Appointments are by booking, with after-hours times available on request. Clients come back for her honest advice and for lashes that stay healthy.",
+  "rating": "5.0",
+  "reviews": "41",
+  "extra_rating": "",
+  "phone": "(256) 668-6151",
+  "booking": "https://lashtastic-lounge.square.site/",
+  "booking_label": "Book your lashes",
+  "barbers": [
+   "Classic lash extensions",
+   "Hybrid lash extensions",
+   "Volume and 3D volume",
+   "Custom sets",
+   "Color add-ons"
+  ],
+  "services": [],
+  "services_note": "A $40 booking fee secures each lash application and goes toward your total. Full menu and prices on the booking page.",
+  "quotes": [
+   "Katelynn did amazing on my lashes!",
+   "She truly cares not only about how beautiful your lashes look, but also about the health of your natural lashes.",
+   "my lashes turned out literally better than I could have imagined!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "10 AM - 5 PM"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 5 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 5 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 5 PM"
+   ],
+   [
+    "Friday",
+    "10 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 2 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "Athens, Alabama",
+  "directions": false,
+  "visit_title": "Hours",
+  "cta_title": "Ready for your next set?",
+  "cta_sub": "Book online in a minute, or call or text Katelyn."
+ },
+ {
+  "slug": "tiffany-murray-photography",
+  "name": "Tiffany Murray Photography",
+  "short": "Tiffany",
+  "city": "Norwalk",
+  "state": "OH",
+  "eyebrow": "Photographer in Norwalk, Ohio",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Wedding, newborn and portrait photography across North Central Ohio.",
+  "about_title": "Meet Tiffany",
+  "about": "Tiffany photographs weddings, engagements, newborns, families and mini sessions from her base on Benedict Ave in Norwalk. Clients mention clear pricing, easy scheduling and photos delivered when promised.",
+  "rating": "5.0",
+  "reviews": "30",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "https://tiffany-murray.square.site/",
+  "booking_label": "See sessions",
+  "barbers": [
+   "Weddings",
+   "Engagement sessions",
+   "Newborns",
+   "Families and portraits",
+   "Mini sessions"
+  ],
+  "services": [
+   [
+    "Mini Session",
+    "Short session, great for families and seasonal photos",
+    "$100"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "She is absolutely amazing to work with and her service is beyond perfection.",
+   "Tiffany's prices are extremely reasonable, and her quality is exceptional.",
+   "Her style and quality of photos is fantastic!"
+  ],
+  "hours": [],
+  "address": "30 Benedict Ave, Norwalk, OH 44857",
+  "visit_title": "Find the studio",
+  "cta_title": "Ready to book your session?",
+  "cta_sub": "See available sessions and book online."
+ },
+ {
+  "slug": "pups-unleashed",
+  "name": "Pups Unleashed",
+  "short": "Pups Unleashed",
+  "city": "Stoughton",
+  "state": "WI",
+  "eyebrow": "Dog daycare and training in Stoughton, Wisconsin",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Stoughton's veteran-owned dog daycare, with puppy and adolescent training classes.",
+  "about_title": "Our story",
+  "about": "Owner Jordan Tilleson opened Pups Unleashed on June 13, 2016, after a year of working with the city to make dog daycare possible in Stoughton. Today the team runs weekday daycare plus training classes, workshops and one on one consults led by trainer Magen Knuth. Pups Unleashed is a proud veteran-owned business.",
+  "rating": "4.7",
+  "reviews": "33",
+  "extra_rating": "",
+  "phone": "(608) 541-8590",
+  "booking": "https://pupsunleashed.gingrapp.com/customer",
+  "booking_label": "Reserve daycare",
+  "barbers": [
+   "Dog daycare",
+   "Pawsomely Social Puppy",
+   "Pawsitively Puppy Skills",
+   "Acing Adolescence",
+   "Nose Work and workshops",
+   "Focused Training Consult"
+  ],
+  "services": [],
+  "services_note": "New dogs start with a short temperament test. Dogs must be at least 4 months old, and spayed or neutered from 6 months.",
+  "quotes": [
+   "The staff is great and the facility is clean and well kept.",
+   "A very caring place for one's dog, 5 stars Plus."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "6:30 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "6:30 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "6:30 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "6:30 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "6:30 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "1115 W Main St, Stoughton, WI 53589",
+  "visit_title": "Hours and location",
+  "cta_title": "Ready for a day of play?",
+  "cta_sub": "Reserve online, or call the team."
  }
 ]
