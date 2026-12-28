@@ -6715,5 +6715,200 @@
   "visit_title": "Hours and location",
   "cta_title": "Ready for a day of play?",
   "cta_sub": "Reserve online, or call the team."
+ },
+ {
+  "slug": "black-heart-art-gallery",
+  "name": "Black Heart Art Gallery",
+  "short": "Black Heart",
+  "city": "Shelton",
+  "state": "CT",
+  "eyebrow": "Private tattoo studio in Shelton, Connecticut",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Custom tattoos and piercing by Bryan Hernandez Rodriguez, in a clean, bright private studio on Howe Ave.",
+  "about_title": "Meet the artist",
+  "about": "Owner, tattoo artist and piercer Bryan Hernandez Rodriguez was born in Havana, Cuba, and has spent the last 14 years tattooing in more than five countries. In 2023 he made Connecticut home and opened Black Heart Art Gallery, a private studio where every piece is built around your idea.",
+  "rating": "5.0",
+  "reviews": "24",
+  "extra_rating": "",
+  "phone": "(217) 418-3932",
+  "booking": "https://black-heart-art-gallery.square.site/s/appointments",
+  "booking_label": "Book a session",
+  "barbers": [
+   "Custom tattoos",
+   "Cover ups and touch ups",
+   "Matching tattoos",
+   "Piercing",
+   "Gift cards"
+  ],
+  "services": [],
+  "services_note": "Book a consultation or session online. Every design is drawn for you.",
+  "quotes": [
+   "My experience at this tattoo shop has been excellent.",
+   "I absolutely loved my experience at Black Heart Gallery with Brian."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "11 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "11 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "11 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "11 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "11 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "11 AM - 6 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "549 Howe Ave Ste F, Shelton, CT 06484",
+  "visit_title": "Hours and location",
+  "cta_title": "Ready for your next piece?",
+  "cta_sub": "Book online, or call the studio."
+ },
+ {
+  "slug": "studio-seven-nail-beauty",
+  "name": "Studio Seven Nail & Beauty",
+  "short": "Studio Seven",
+  "city": "Shippensburg",
+  "state": "PA",
+  "eyebrow": "Nail and beauty salon in Shippensburg, Pennsylvania",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Structured gel, acrylic sets, custom nail art and pedicures on West King Street.",
+  "about_title": "About the studio",
+  "about": "Studio Seven is owned by Sydni Ressler, who has specialized in acrylic enhancements, structured gel sets and custom nail art since 2021. Today the studio is home to a team of nail techs, estheticians and a lash specialist, and was a Nail Salon and Day Spa finalist in Best of the Tristate.",
+  "rating": "5.0",
+  "reviews": "26",
+  "extra_rating": "",
+  "phone": "(717) 360-4304",
+  "booking": "https://studio-seven-beauty.square.site",
+  "booking_label": "Book an appointment",
+  "barbers": [
+   "Structured gel",
+   "Acrylic sets",
+   "Custom nail art",
+   "Pedicures",
+   "Facials and waxing",
+   "Lash services"
+  ],
+  "services": [
+   [
+    "Structured Gel Full Set",
+    "Builds strength on your natural nail, no tips",
+    "from $55"
+   ],
+   [
+    "Acrylic Full Set",
+    "With Sydni, design priced by complexity",
+    "from $55"
+   ],
+   [
+    "Studio Pedicure",
+    "Hammered copper bowls, sugar scrub, gel polish",
+    "from $55"
+   ],
+   [
+    "Studio Gel Manicure",
+    "Glossy, chip resistant gel finish",
+    "from $65"
+   ],
+   [
+    "Nail Consultation",
+    "Talk through your nail goals with a tech",
+    "Free"
+   ]
+  ],
+  "services_note": "Starting prices. Final price depends on design and add ons.",
+  "quotes": [
+   "Sydni is an amazing artist!",
+   "Absolutely in love! Everyone was so kind and welcoming, atmosphere was amazing."
+  ],
+  "hours": [],
+  "address": "25 W King St, Shippensburg, PA 17257",
+  "visit_title": "Find the studio",
+  "cta_title": "Ready for a new set?",
+  "cta_sub": "Book online in a minute, or call the studio."
+ },
+ {
+  "slug": "scotts-mow-and-go",
+  "name": "Scott's Mow & Go Lawn Care",
+  "short": "Scott's Mow & Go",
+  "city": "Thomasville",
+  "state": "NC",
+  "eyebrow": "Lawn care in Thomasville, North Carolina",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Weekly mowing, trimming, edging and seasonal lawn treatments around Thomasville and Randolph County.",
+  "about_title": "About us",
+  "about": "Scott's Mow & Go takes care of lawns around Thomasville and Randolph County, from weekly mowing to weed control, aeration and over seeding. Customers count on the crew to show up, do the job right and leave the yard looking its best. Estimates are free.",
+  "rating": "4.7",
+  "reviews": "27",
+  "extra_rating": "",
+  "phone": "(336) 365-8095",
+  "booking": "",
+  "booking_label": "",
+  "barbers": [
+   "Weekly mowing",
+   "Trimming and edging",
+   "Weed control",
+   "Insect control",
+   "Aeration",
+   "Over seeding"
+  ],
+  "services": [
+   [
+    "Weekly Mowing",
+    "Mowing, trimming, edging and blowing",
+    "from $45"
+   ],
+   [
+    "Weed Control",
+    "",
+    "$65"
+   ],
+   [
+    "Insect Control",
+    "",
+    "$65"
+   ],
+   [
+    "Aeration",
+    "",
+    "$105"
+   ],
+   [
+    "Over Seeding",
+    "",
+    "$120"
+   ]
+  ],
+  "services_note": "Call or text for a free estimate.",
+  "quotes": [
+   "They are efficient, reliable, and truly professional.",
+   "Wonderful people to work with. Amazing job on our yard."
+  ],
+  "hours": [],
+  "address": "Thomasville, NC 27360",
+  "directions": false,
+  "visit_title": "Service area",
+  "cta_title": "Want your lawn handled?",
+  "cta_sub": "Call or text Scott for a free estimate."
  }
 ]
