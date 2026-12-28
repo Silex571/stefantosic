@@ -6910,5 +6910,263 @@
   "visit_title": "Service area",
   "cta_title": "Want your lawn handled?",
   "cta_sub": "Call or text Scott for a free estimate."
+ },
+ {
+  "slug": "strong-arm-mobile-detail",
+  "name": "Strong Arm Mobile Detail & Wash",
+  "short": "Strong Arm",
+  "city": "Euclid",
+  "state": "OH",
+  "eyebrow": "Mobile detailing and power washing in Euclid, Ohio",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Interior and exterior car detailing, plus house, deck and garage power washing around Euclid and Cleveland's east side.",
+  "about_title": "About us",
+  "about": "Strong Arm Mobile Detail & Wash takes care of cars inside and out, and power washes homes, decks and garages. Customers mention the on-time arrival, the clear communication and the extra touches, like an ozone treatment to clear out odors from a car.",
+  "rating": "4.8",
+  "reviews": "116",
+  "extra_rating": "",
+  "phone": "(216) 307-1179",
+  "booking": "https://strong-arm-mobile-detail-and-wash-llc.square.site/s/appointments",
+  "booking_label": "Book online",
+  "barbers": [
+   "Interior detailing",
+   "Exterior detailing",
+   "Odor removal",
+   "House power washing",
+   "Deck and garage washing"
+  ],
+  "services": [],
+  "services_note": "Pick a service and a time online, or call to ask about power washing.",
+  "quotes": [
+   "We recently had our house, deck, and garage power washed and the results were outstanding.",
+   "Strong Arm Mobile Detail is hands down the best in the business!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "10 AM - 4:30 PM"
+   ],
+   [
+    "Wednesday",
+    "10 AM - 4:30 PM"
+   ],
+   [
+    "Thursday",
+    "10 AM - 4:30 PM"
+   ],
+   [
+    "Friday",
+    "10 AM - 5 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM - 5 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "27403 Tungsten Rd Unit B, Euclid, OH 44132",
+  "visit_title": "Hours and location",
+  "cta_title": "Ready for a clean car or a clean house?",
+  "cta_sub": "Book online, or call Strong Arm."
+ },
+ {
+  "slug": "coiffed-hair-barber-studio",
+  "name": "Coiffed Hair Barber Studio",
+  "short": "Coiffed",
+  "city": "Sun City",
+  "state": "AZ",
+  "eyebrow": "Barbershop in Sun City, Arizona",
+  "tagline": "Classic barbershop cuts and scissor cuts by Eli, inside Beauty Square on 99th Ave.",
+  "about_title": "About the studio",
+  "about": "Coiffed Hair Barber Studio is a one-chair studio in room 10 of Beauty Square in Sun City. Eli takes the time to listen to what you want, from a classic barbershop cut to a scissor cut, and clients keep coming back for years.",
+  "rating": "5.0",
+  "reviews": "96",
+  "extra_rating": "",
+  "phone": "(623) 252-5067",
+  "booking": "https://coiffedhairbarberstudio.square.site/s/appointments",
+  "booking_label": "Book a cut",
+  "barbers": [
+   "Classic cuts",
+   "Scissor cuts",
+   "Fades",
+   "Beard trims"
+  ],
+  "services": [],
+  "services_note": "Prices run about $20 to $40. Book your time online.",
+  "quotes": [
+   "Eli always takes the time to listen to exactly what I want and delivers flawlessly.",
+   "He is super nice and does great scissor cut in addition to classic barbershop cuts."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "9 AM - 12 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Saturday",
+    "7 AM - 3 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "18434 N 99th Ave, Room 10, Sun City, AZ 85373",
+  "visit_title": "Hours and location"
+ },
+ {
+  "slug": "silverlining-tattoo",
+  "name": "The SilverLining Tattoo",
+  "short": "SilverLining",
+  "city": "Rexburg",
+  "state": "ID",
+  "eyebrow": "Custom tattoo studio in Rexburg, Idaho",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Illustrative custom tattoos by Diana Dai'lyn, in color, brown or black and grey, on Main Street in Rexburg.",
+  "about_title": "Meet the artist",
+  "about": "Diana Dai'lyn spent 20 years as a professional illustrator before teaching herself to tattoo. That background shapes every piece: designed with flow, intention and meaning, and drawn for you and your story. Her strongest style is illustrative, and she also works in fine line, traditional and lettering.",
+  "rating": "4.9",
+  "reviews": "32",
+  "extra_rating": "",
+  "phone": "(208) 557-4303",
+  "booking": "https://thesilverliningtattoo.square.site/s/appointments",
+  "booking_label": "Request an appointment",
+  "barbers": [
+   "Illustrative",
+   "Fine line",
+   "Traditional",
+   "Lettering",
+   "Color, brown or black and grey"
+  ],
+  "services": [
+   [
+    "Small pieces",
+    "Simple designs, smaller placements",
+    "$150 - $300"
+   ],
+   [
+    "Custom work",
+    "Most projects, moderate detail and size",
+    "$300 - $800"
+   ],
+   [
+    "Large and detailed work",
+    "Larger pieces, may need several sessions",
+    "$800+"
+   ]
+  ],
+  "services_note": "A $150 deposit secures your appointment and goes toward the final cost. You always get a clear quote first.",
+  "quotes": [
+   "She makes you feel right at home.",
+   "She cares, listens closely, takes her time working on you, makes you feel comfortable"
+  ],
+  "hours": [],
+  "address": "57 E Main St, Rexburg, ID 83440",
+  "visit_title": "Location",
+  "cta_title": "Have an idea for your next piece?",
+  "cta_sub": "Send Diana your idea, placement and size, and she'll get back to you."
+ },
+ {
+  "slug": "kyles-auto-mobile-detailing",
+  "name": "Kyle's Auto Mobile Detailing",
+  "short": "Kyle's",
+  "city": "Richmond",
+  "state": "VA",
+  "eyebrow": "Mobile detailing in Richmond, Virginia",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Washes, full details, ceramic coating and headlight restoration, brought to you around Richmond since 2017.",
+  "about_title": "About us",
+  "about": "Kyle's Auto Mobile Detailing has been cleaning cars around Richmond since 2017. From an outside wash and wax to the Executive Gold package and ceramic coating, the work comes to you, Monday through Saturday.",
+  "rating": "4.7",
+  "reviews": "129",
+  "extra_rating": "",
+  "phone": "(804) 267-0710",
+  "booking": "https://kylesautomobiledet.wixsite.com/kylesautomobiledetai/book-online",
+  "booking_label": "Book online",
+  "barbers": [
+   "Wash and wax",
+   "Full details",
+   "Ceramic coating",
+   "Headlight restoration",
+   "Gutter cleaning"
+  ],
+  "services": [
+   [
+    "Wash and Wax",
+    "Outside only, car, SUV or truck",
+    "$75"
+   ],
+   [
+    "Starter Package",
+    "Car / SUV / truck",
+    "$100 / $130 / $150"
+   ],
+   [
+    "Extreme Package",
+    "Car / SUV / truck",
+    "$220 / $275 / $300"
+   ],
+   [
+    "Executive Gold",
+    "Car / SUV / truck",
+    "$350 / $400 / $500"
+   ],
+   [
+    "Ceramic Coating",
+    "",
+    "$1,000"
+   ],
+   [
+    "Headlight Restoration",
+    "",
+    "$80"
+   ]
+  ],
+  "services_note": "Book online or call for a quote.",
+  "quotes": [
+   "Very thorough cleaning inside/out.",
+   "Very professional"
+  ],
+  "hours": [
+   [
+    "Monday - Saturday",
+    "7 AM - 7 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "Richmond, VA",
+  "directions": false,
+  "visit_title": "Hours and service area",
+  "cta_title": "Want your car looking new again?",
+  "cta_sub": "Book online, or call Kyle."
  }
 ]
