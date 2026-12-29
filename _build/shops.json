@@ -7168,5 +7168,44 @@
   "visit_title": "Hours and service area",
   "cta_title": "Want your car looking new again?",
   "cta_sub": "Book online, or call Kyle."
+ },
+ {
+  "slug": "iron-city-handyman",
+  "name": "Iron City Handyman Services",
+  "short": "Iron City",
+  "city": "Birmingham",
+  "state": "AL",
+  "eyebrow": "Handyman and pressure washing in the Birmingham metro",
+  "stripe": false,
+  "chip_icon": "&#128296;",
+  "tagline": "Home repairs, pressure washing, gutter cleaning and deck staining, with clear pricing and on-time visits.",
+  "about_title": "Meet Eddie",
+  "about": "Iron City Handyman Services is a locally owned Birmingham business. Eddie takes care of the small jobs and the bigger ones, from door locks, drains and drywall to furniture assembly, TV mounting, pressure washing and deck staining. Clients say he shows up on time, explains the work and keeps his prices fair.",
+  "rating": "5.0",
+  "reviews": "23",
+  "extra_rating": "",
+  "phone": "(205) 369-3970",
+  "booking": "tel:+12053693970",
+  "booking_label": "Call for a free estimate",
+  "barbers": [
+   "Home repairs",
+   "Pressure washing",
+   "Gutter cleaning",
+   "Deck staining",
+   "Furniture assembly"
+  ],
+  "services": [],
+  "services_note": "Free estimates. Serving Birmingham and the surrounding areas.",
+  "quotes": [
+   "I highly recommend Eddie!",
+   "Very good work for a good price.",
+   "Eddie did a fantastic job for us!"
+  ],
+  "hours": [],
+  "address": "Serving the Birmingham metro, Alabama",
+  "directions": false,
+  "visit_title": "Service area",
+  "cta_title": "Got a repair list waiting?",
+  "cta_sub": "Call or text Eddie for a free estimate."
  }
 ]
