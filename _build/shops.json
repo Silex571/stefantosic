@@ -7525,5 +7525,146 @@
   "hours": [],
   "address": "520 Wicks Lane, Suite 11, Billings, MT 59105",
   "visit_title": "Find the shop"
+ },
+ {
+  "slug": "soca-tattoo-studio",
+  "name": "S.O.C.A. Tattoo Studio",
+  "short": "S.O.C.A.",
+  "city": "South Orange",
+  "state": "NJ",
+  "eyebrow": "Tattoo and piercing studio in South Orange, New Jersey",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Custom tattoos, cover-ups and piercings from a collective of artists on South Orange Avenue. Walk-ins welcome.",
+  "about_title": "About the studio",
+  "about": "The South Orange Collective Arts Tattoo Studio is a team of tattoo artists and piercers on South Orange Avenue. They work across styles, from anime, floral and color realism to black and gray, traditional, neo-traditional and tribal, and they take on cover-ups too. Every custom design starts with your idea.",
+  "rating": "4.8",
+  "reviews": "135",
+  "extra_rating": "",
+  "phone": "(973) 763-1815",
+  "booking": "tel:+19737631815",
+  "booking_label": "Call the studio",
+  "barbers": [
+   "Cash Tatts",
+   "Sheef",
+   "Jay Baby",
+   "Chris Dinero",
+   "Kev",
+   "JB"
+  ],
+  "services": [],
+  "services_note": "Custom tattoos in any style, cover-ups and enhancements, and body piercing. Walk in, or call the studio to talk through your idea.",
+  "quotes": [
+   "The attention to detail and care he puts into his work is unmatched.",
+   "The line work is unbelievably clean and precise",
+   "The staff is very welcoming, professional, clean, and values your opinions."
+  ],
+  "hours": [],
+  "address": "75 S Orange Ave, Suite 206-207, South Orange, NJ 07079",
+  "visit_title": "Find the studio",
+  "cta_title": "Ready for your next piece?",
+  "cta_sub": "Walk in, or call the studio to talk through your idea."
+ },
+ {
+  "slug": "ybnails-studio",
+  "name": "Ybnails Studio",
+  "short": "Ybnails",
+  "city": "Akron",
+  "state": "OH",
+  "eyebrow": "Nail studio in Akron, Ohio",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Structured gel, hard gel and acrylic sets, pedicures and one on one nail education on Akron-Peninsula Road.",
+  "about_title": "About the studio",
+  "about": "Ybnails Studio is a Black-owned, women-owned nail studio built around luxury nail care where beauty meets precision. Clients come for structured gel manicures, hard gel and acrylic full sets, fills and signature pedicures, and new nail techs can book Back2Basics, a one on one class that covers everything from sanitation to e-file work.",
+  "rating": "5.0",
+  "reviews": "48",
+  "extra_rating": "",
+  "phone": "(330) 571-7110",
+  "booking": "https://ybnails.square.site/s/appointments",
+  "booking_label": "Book online",
+  "barbers": [
+   "Structured gel",
+   "Hard gel and acrylic",
+   "Pedicures",
+   "Nail education"
+  ],
+  "services": [
+   [
+    "Structured Gel Mani",
+    "Builder gel, cuticle care, gel color and a mini hand massage",
+    "$65"
+   ],
+   [
+    "Gel Manicure",
+    "Dry mani, cuticle care, gel polish and a mini hand massage",
+    "$65"
+   ],
+   [
+    "Full Set",
+    "Acrylic or hard gel extensions with gel polish, price varies by length",
+    "$80"
+   ],
+   [
+    "2 Week Fill",
+    "Infill and rebalancing with gel polish",
+    "$65"
+   ],
+   [
+    "Signature Pedicure",
+    "Callus treatment, sugar scrub, gel polish and foot massage",
+    "$65"
+   ],
+   [
+    "Royal Pedicure",
+    "Adds a moisturizing mask with a hot towel",
+    "$75"
+   ],
+   [
+    "Back2Basics 1 on 1",
+    "Four hour class for nail techs",
+    "$399"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "Absolutely amazing work and amazing customer service.",
+   "her attention to detail was on point",
+   "Very pleased with my builder gel fill!"
+  ],
+  "hours": [
+   [
+    "Monday",
+    "11 AM - 6 PM"
+   ],
+   [
+    "Tuesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Wednesday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM - 6 PM"
+   ],
+   [
+    "Friday",
+    "9 AM - 3 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM - 1 PM"
+   ],
+   [
+    "Sunday",
+    "10 AM - 4 PM"
+   ]
+  ],
+  "address": "1562 Akron-Peninsula Rd, Suite 102, Akron, OH 44313",
+  "visit_title": "Find the studio",
+  "cta_title": "Ready for new nails?",
+  "cta_sub": "Book online. A deposit holds your spot."
  }
 ]
