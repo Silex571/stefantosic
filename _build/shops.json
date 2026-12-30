@@ -7666,5 +7666,214 @@
   "visit_title": "Find the studio",
   "cta_title": "Ready for new nails?",
   "cta_sub": "Book online. A deposit holds your spot."
+ },
+ {
+  "slug": "simply-clean-spokane",
+  "name": "Simply Clean Spokane",
+  "short": "Simply Clean",
+  "city": "Spokane",
+  "state": "WA",
+  "eyebrow": "House cleaning in Spokane, Washington",
+  "stripe": false,
+  "chip_icon": "&#10024;",
+  "tagline": "Deep cleans, move-in cleans and recurring visits for homes and rentals across Spokane and the Valley.",
+  "about_title": "About the team",
+  "about": "Simply Clean Spokane is a local cleaning team that keeps homes, rentals and Airbnbs spotless on a weekly, every other week or monthly schedule. Clients get a reminder text the night before and a note when the team is done, and new customers can start with a deep clean or a move-in clean before switching to regular visits.",
+  "rating": "4.7",
+  "reviews": "90",
+  "extra_rating": "",
+  "phone": "(509) 203-2178",
+  "booking": "https://book.housecallpro.com/book/Simply-Clean-Spokane/05585cec94564508a7dc77180ae5fe8b",
+  "booking_label": "Book online",
+  "barbers": [
+   "Deep cleans",
+   "Recurring cleaning",
+   "Move-in and move-out",
+   "Airbnb turnovers",
+   "Reminder texts"
+  ],
+  "services": [],
+  "services_note": "Prices depend on the size of the home and what you need cleaned. Book online or call for a quote.",
+  "quotes": [
+   "Easy to schedule and excellent job keeping our home clean!",
+   "our house has never been cleaner!!",
+   "They also have a really great texting system with swift responses and helpful communication."
+  ],
+  "hours": [],
+  "address": "Serving Spokane and Spokane Valley, WA",
+  "directions": false,
+  "visit_title": "Service area",
+  "cta_title": "Ready to come home to a clean house?",
+  "cta_sub": "Book online or call for a quote."
+ },
+ {
+  "slug": "wash-mobile-detailing",
+  "name": "Wash Mobile Detailing",
+  "short": "Wash",
+  "city": "Princeton",
+  "state": "NC",
+  "eyebrow": "Mobile car detailing in Princeton, North Carolina",
+  "stripe": false,
+  "chip_icon": "&#128663;",
+  "tagline": "Hand washes, interior details, wax and weekly or monthly maintenance plans, done at your home or work.",
+  "about_title": "Meet Will",
+  "about": "Wash Mobile Detailing is owned and operated by Will, who brings the full detail to your driveway. He handles everything from pet hair, mold and years of dust to water spots on ceramic coated paint, and many clients keep their cars looking new with a weekly or monthly maintenance plan.",
+  "rating": "5.0",
+  "reviews": "40",
+  "extra_rating": "",
+  "phone": "(919) 621-1123",
+  "booking": "https://wash-mobile-detailing.square.site/",
+  "booking_label": "Book online",
+  "barbers": [
+   "Comes to you",
+   "Interior and exterior",
+   "Maintenance plans",
+   "Headlight restoration",
+   "Decal removal"
+  ],
+  "services": [
+   [
+    "Weekly Maintenance",
+    "Full interior wipe down, vacuum, windows, hand wash, wheels and tires",
+    "$60"
+   ],
+   [
+    "Monthly Maintenance",
+    "Same full interior and exterior care, once a month",
+    "$90"
+   ],
+   [
+    "Interior Package",
+    "Dash, console, all surfaces, carpets, mats and interior windows",
+    "$75"
+   ],
+   [
+    "Silver Package",
+    "Interior and exterior detail",
+    "$100"
+   ],
+   [
+    "Gold Package",
+    "Interior and exterior detail with more extras",
+    "$150"
+   ],
+   [
+    "Platinum Package",
+    "Full detail with interior and exterior dressing and wax",
+    "$300"
+   ],
+   [
+    "Headlight Restoration",
+    "Clear, bright headlights again",
+    "$100"
+   ],
+   [
+    "Steam Clean",
+    "Steam cleaning for the interior",
+    "$100"
+   ]
+  ],
+  "services_note": "Pet hair removal is added when pet hair is in the vehicle.",
+  "quotes": [
+   "My car looks brand new and the smell is completely gone.",
+   "He actually arrived early and was extremely professional and knowledgeable from start to finish.",
+   "Our Corvette’s finish was absolutely flawless!"
+  ],
+  "hours": [],
+  "address": "Princeton, NC and nearby",
+  "directions": false,
+  "visit_title": "Where Will works",
+  "cta_title": "Ready for a car that looks new again?",
+  "cta_sub": "Pick a package and a time online."
+ },
+ {
+  "slug": "at-lash-severna-park",
+  "name": "At Lash Studio and Boutique",
+  "short": "At Lash",
+  "city": "Severna Park",
+  "state": "MD",
+  "eyebrow": "Lash studio in Severna Park, Maryland",
+  "stripe": false,
+  "chip_icon": "&#10047;",
+  "tagline": "Natural looking lash extensions, lash lifts and tints, and brow shaping, with a little boutique on the side.",
+  "about_title": "Meet Elizabeth",
+  "about": "At Lash is a women-owned lash studio and boutique led by Elizabeth. First timers get a calm walkthrough of their options, from full lash extensions to a lash lift and tint, and the studio team also does brow mapping, shaping and waxing. The shop carries greeting cards and beauty finds too.",
+  "rating": "5.0",
+  "reviews": "20",
+  "extra_rating": "",
+  "phone": "(443) 926-4365",
+  "booking": "https://atlashboutique.square.site/s/appointments",
+  "booking_label": "Book online",
+  "barbers": [
+   "Lash extensions",
+   "Lash lift and tint",
+   "Brow shaping and waxing",
+   "Boutique"
+  ],
+  "services": [],
+  "services_note": "Not sure what fits you? Elizabeth will walk you through your options at your first visit.",
+  "quotes": [
+   "Elizabeth is so gentle and considerate",
+   "The studio is clean and well decorated.",
+   "I always look forward to my lash lift and tint!"
+  ],
+  "hours": [],
+  "address": "Severna Park, MD",
+  "directions": false,
+  "visit_title": "Find the studio",
+  "cta_title": "Ready for lashes you don't have to think about?",
+  "cta_sub": "Book your appointment online."
+ },
+ {
+  "slug": "botkin-maintenance",
+  "name": "Botkin Maintenance",
+  "short": "Botkin",
+  "city": "Davenport",
+  "state": "IA",
+  "eyebrow": "Handyman services in the Quad Cities",
+  "stripe": false,
+  "chip_icon": "&#128296;",
+  "tagline": "Repairs, odd jobs and bigger projects inside and out, from leaky faucets to floors, gates and patio lights.",
+  "about_title": "Meet Justin",
+  "about": "Botkin Maintenance is a licensed and insured Davenport business founded in 2020, with more than 10 years of hands-on experience behind it. Justin and his team take on the to-do list that keeps piling up: plumbing and electrical fixes, wall texture, backsplash and flooring, custom metal gates, shed doors, smoke detectors and seasonal yard work.",
+  "rating": "4.7",
+  "reviews": "36",
+  "extra_rating": "",
+  "phone": "(563) 362-8852",
+  "booking": "tel:+15633628852",
+  "booking_label": "Call for an estimate",
+  "barbers": [
+   "General repairs",
+   "Plumbing and electrical",
+   "Floors and backsplash",
+   "Custom metal gates",
+   "Lawn maintenance"
+  ],
+  "services": [],
+  "services_note": "Licensed and insured. Serving Davenport and the Quad Cities.",
+  "quotes": [
+   "He was quick and efficient",
+   "Very friendly, and much care in their work.",
+   "They are prompt and knowledgeable!"
+  ],
+  "hours": [
+   [
+    "Monday - Friday",
+    "8 AM - 4:30 PM"
+   ],
+   [
+    "Saturday",
+    "9:30 AM - 12 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "Davenport, Iowa and the Quad Cities",
+  "directions": false,
+  "visit_title": "Office hours and area",
+  "cta_title": "Got a to-do list that keeps growing?",
+  "cta_sub": "Call Justin's team for an estimate."
  }
 ]
