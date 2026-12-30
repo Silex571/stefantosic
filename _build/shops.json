@@ -7388,5 +7388,142 @@
   "address": "12406 E 11th St, Tulsa, OK 74128",
   "cta_title": "Planning a celebration?",
   "cta_sub": "Call Aracely to order your custom cake."
+ },
+ {
+  "slug": "simply-k9-dog-spa",
+  "name": "Simply K9 Dog Spa",
+  "short": "Simply K9",
+  "city": "Gresham",
+  "state": "OR",
+  "eyebrow": "Mobile dog grooming in Gresham, Oregon",
+  "stripe": false,
+  "chip_icon": "&#128062;",
+  "tagline": "One-on-one, kennel-free grooming right outside your door, from Gresham to Sandy and Estacada.",
+  "about_title": "Meet Serena",
+  "about": "Simply K9 is a mobile dog spa run by Serena. Your pup gets groomed in a self-contained trailer right outside your home, with no car rides, no noisy salon and no crate time. Every dog gets one groomer every time, with a calm, patient approach for anxious and senior dogs and gentle, pet-safe products.",
+  "rating": "4.7",
+  "reviews": "15",
+  "extra_rating": "",
+  "phone": "(971) 306-4883",
+  "booking": "sms:+19713064883",
+  "booking_label": "Text to book",
+  "barbers": [
+   "Mobile, at your door",
+   "One-on-one care",
+   "Anxious and senior dogs",
+   "Pet-safe products",
+   "Same groomer every time"
+  ],
+  "services": [],
+  "services_note": "Message Serena to check if your home is inside the service area.",
+  "quotes": [
+   "Serena has done an amazing job with my two doggos over the past 6 months.",
+   "Simply K-9 far exceeded our expectations!",
+   "The fully self-contained mobile trailer was a game changer."
+  ],
+  "hours": [],
+  "address": "Gresham, Sandy, Estacada and nearby, OR",
+  "directions": false,
+  "visit_title": "Where we groom",
+  "cta_title": "Ready for a calm groom at home?",
+  "cta_sub": "Text Serena to set up your pup's first visit."
+ },
+ {
+  "slug": "rickys-island-style-cafe",
+  "name": "Rickys Island Style Cafe",
+  "short": "Rickys Island",
+  "city": "Evergreen",
+  "state": "CO",
+  "eyebrow": "Island style food truck in Evergreen, Colorado",
+  "stripe": false,
+  "chip_icon": "&#127796;",
+  "tagline": "Jerk chicken, coconut shrimp, breakfast burritos, real fruit smoothies and Illy espresso on Highway 74.",
+  "about_title": "Meet Ricky and Kelly",
+  "about": "Rickys Island Style Cafe is the island food truck at Evergreen Center on Highway 74, run by Ricky and Kelly. Regulars come back for the Trini jerk fried chicken, Kelly's coconut shrimp, breakfast croissants and grab and go breakfast burritos, plus 100% fruit smoothies and espresso drinks made with Illy coffee. Call ahead and your order is ready when you pull in.",
+  "rating": "4.7",
+  "reviews": "157",
+  "extra_rating": "",
+  "phone": "(303) 808-7015",
+  "booking": "https://my-site-102871-105851.square.site/",
+  "booking_label": "Order online",
+  "barbers": [
+   "Trini jerk fried chicken",
+   "Coconut shrimp",
+   "Breakfast burritos",
+   "Fruit smoothies",
+   "Illy espresso"
+  ],
+  "services": [],
+  "services_note": "Order online or call ahead for fast pickup.",
+  "quotes": [
+   "This is honestly my regular spot in Evergreen during the week.",
+   "Amazing food! Prompt service! Splendid vibes!",
+   "Ricky and Kelly are an Evergreen treasure."
+  ],
+  "hours": [],
+  "address": "3719 N Evergreen Center, Hwy 74, Evergreen, CO 80439",
+  "cta_title": "Hungry on Highway 74?",
+  "cta_sub": "Order online or call ahead and it will be ready when you get here."
+ },
+ {
+  "slug": "ruthless-barbershop-billings",
+  "name": "Ruthless Barbershop",
+  "short": "Ruthless",
+  "city": "Billings",
+  "state": "MT",
+  "eyebrow": "Barbershop in the Billings Heights, Montana",
+  "tagline": "Precision haircuts, hot towel straight razor shaves and beard trims on Wicks Lane.",
+  "about_title": "About the shop",
+  "about": "Ruthless Barbershop is your one stop shop in the Billings Heights, run by owner Chelsea and her crew. From a precision haircut to a hot towel straight razor shave, a scalp detox or a full Gentleman's Club Special, every visit comes with a clean shop and a warm welcome. Kids' cuts too.",
+  "rating": "5.0",
+  "reviews": "71",
+  "extra_rating": "",
+  "phone": "(406) 200-7817",
+  "booking": "https://ruthlessbarbershopmt.square.site/",
+  "booking_label": "Book online",
+  "barbers": [
+   "Chelsea and crew"
+  ],
+  "services": [
+   [
+    "Haircut",
+    "30 minutes",
+    "$32"
+   ],
+   [
+    "Haircut and beard trim",
+    "45 minutes",
+    "$48"
+   ],
+   [
+    "Kids cut, 12 and under",
+    "30 minutes",
+    "$27"
+   ],
+   [
+    "Hot face shave",
+    "30 minutes",
+    "$35"
+   ],
+   [
+    "Haircut and hot face shave",
+    "1 hour",
+    "$60"
+   ],
+   [
+    "Gentleman's Club Special",
+    "1 hr 30 min",
+    "$95"
+   ]
+  ],
+  "services_note": "",
+  "quotes": [
+   "Chelsey and her crew at Ruthless are truly spectacular!",
+   "Always making us feel so welcomed, haircuts are on POINT, and it’s always so clean.",
+   "I finally made the switch to Ruthless Barbershop and I'm glad I did."
+  ],
+  "hours": [],
+  "address": "520 Wicks Lane, Suite 11, Billings, MT 59105",
+  "visit_title": "Find the shop"
  }
 ]
