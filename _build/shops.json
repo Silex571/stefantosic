@@ -8159,5 +8159,150 @@
   "visit_title": "Service area",
   "cta_title": "Car won't start, or brakes grinding?",
   "cta_sub": "Call and Ryan will come to you."
+ },
+ {
+  "slug": "peggy-does-cake",
+  "name": "Peggy Does Cake",
+  "short": "Peggy",
+  "city": "Brandon",
+  "state": "MS",
+  "eyebrow": "Custom cake artist in Brandon, Mississippi",
+  "stripe": false,
+  "chip_icon": "&#127856;",
+  "tagline": "Award-winning custom cakes for weddings, birthdays and every celebration in Central Mississippi.",
+  "about_title": "Meet Peggy",
+  "about": "Peggy Lee decorated her first cake in 2010 and has made cakes full time since 2014. From her cottage kitchen in Brandon she designs one-of-a-kind cakes for clients all over Central Mississippi, many of whom come back year after year. Her work has been featured in Cake Masters, Cake! Magazine and Cake Central, and she was named Cake Masters 2013 Personality of the Year.",
+  "rating": "",
+  "reviews": "",
+  "badge": "Award-winning cake artist since 2010",
+  "rating_source": "client",
+  "extra_rating": "",
+  "phone": "",
+  "booking": "mailto:peggydoescake@gmail.com",
+  "booking_label": "Request a cake",
+  "barbers": [
+   "Wedding cakes",
+   "Birthday cakes",
+   "Baby shower cakes",
+   "Graduation cakes",
+   "Sheet cakes"
+  ],
+  "services": [],
+  "services_note": "Send your event date, the number of servings and a short description, and Peggy will reply with ideas and a price estimate. Book early: she is often booked three or four months ahead.",
+  "quotes": [
+   "Any vision I've ever had for a cake, Peggy has brought it to life.",
+   "She is well worth the hour-long drive",
+   "Peggy is a perfectionist!"
+  ],
+  "hours": [],
+  "address": "Brandon, MS (home bakery, pickup by appointment)",
+  "directions": false,
+  "visit_title": "Pickup and delivery",
+  "cta_title": "Need a cake for your big day?",
+  "cta_sub": "Email Peggy with your date and servings."
+ },
+ {
+  "slug": "top-paw-grooming",
+  "name": "Top Paw Grooming",
+  "short": "Top Paw",
+  "city": "Tucson",
+  "state": "AZ",
+  "eyebrow": "Dog grooming in Tucson, Arizona",
+  "stripe": false,
+  "chip_icon": "&#128062;",
+  "tagline": "Patient, professional grooming for puppies, seniors and nervous dogs, in Sunburst Plaza on Kolb Road.",
+  "about_title": "About the salon",
+  "about": "Top Paw Grooming is a dog grooming salon in Sunburst Plaza on North Kolb Road. The team takes extra time with first-time puppies, older dogs and dogs who had a hard time somewhere else, and even shows owners simple ways to get their dog used to grooming at home.",
+  "rating": "4.7",
+  "reviews": "274",
+  "extra_rating": "",
+  "phone": "(520) 296-7297",
+  "booking": "tel:+15202967297",
+  "booking_label": "Call to book",
+  "barbers": [
+   "Full grooms",
+   "Baths",
+   "Puppy first grooms",
+   "Senior dogs",
+   "Matted coats"
+  ],
+  "services": [],
+  "services_note": "Call the salon to book a groom or ask about your dog.",
+  "quotes": [
+   "They were compassionate for my dog and instilled confidence for this insecure dog owner.",
+   "Her cut is beautiful and soft. She looks like a different dog!",
+   "When I picked them up they were squeaky clean and SUPER happy."
+  ],
+  "hours": [],
+  "address": "1033 N Kolb Rd Ste 1033, Tucson, AZ 85710",
+  "visit_title": "Find the salon",
+  "cta_title": "Time for a fresh groom?",
+  "cta_sub": "Call the salon to book your dog's next visit."
+ },
+ {
+  "slug": "esoteric-ink-tattoo",
+  "name": "Esoteric Ink Tattoo Studio",
+  "short": "Esoteric Ink",
+  "city": "Lafayette",
+  "state": "LA",
+  "eyebrow": "Tattoo studio in Lafayette, Louisiana",
+  "stripe": false,
+  "chip_icon": "&#10022;",
+  "tagline": "Many artists, many styles, one classy studio on Johnston Street.",
+  "about_title": "About the studio",
+  "about": "Esoteric Ink Tattoo Studio is a tattoo shop on Johnston Street in Lafayette with a team of artists who cover many styles, from custom pieces to realistic wildlife. Clients describe it as clean, classy and welcoming, and the studio stays open late on Fridays and Saturdays.",
+  "rating": "5.0",
+  "reviews": "24",
+  "extra_rating": "",
+  "phone": "(337) 345-1093",
+  "booking": "tel:+13373451093",
+  "booking_label": "Call the studio",
+  "barbers": [
+   "Custom tattoos",
+   "Realism",
+   "Group sessions",
+   "Open late Fri and Sat"
+  ],
+  "services": [],
+  "services_note": "Call or message the studio to talk through your idea and book a session.",
+  "quotes": [
+   "some of the nicest and most knowledgeable artist in Lafayette",
+   "they called in an extra artist to accommodate us",
+   "The atmosphere is everything, classy and unique in the most amazing ways."
+  ],
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "12 PM - 9 PM"
+   ],
+   [
+    "Wednesday",
+    "12 PM - 9 PM"
+   ],
+   [
+    "Thursday",
+    "12 PM - 9 PM"
+   ],
+   [
+    "Friday",
+    "12 PM - 12 AM"
+   ],
+   [
+    "Saturday",
+    "12 PM - 12 AM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "address": "3302 Johnston St Ste J, Lafayette, LA 70503",
+  "visit_title": "Hours and location",
+  "cta_title": "Ready for your next piece?",
+  "cta_sub": "Call the studio to book a session."
  }
 ]
